@@ -106,7 +106,7 @@ module.exports = {
       "$64.60"
      ],
      "answer": "A",
-     "why": "41.20 x 1.5 = 61.80.",
+     "why": "Forty-one dollars twenty cents times one and a half is sixty-one eighty.",
      "option_words": [
       1,
       1,
@@ -770,7 +770,7 @@ module.exports = {
     "$64.60"
    ],
    "answer": "A",
-   "why": "41.20 x 1.5 = 61.80.",
+   "why": "Forty-one dollars twenty cents times one and a half is sixty-one eighty.",
    "option_words": [
     1,
     1,
