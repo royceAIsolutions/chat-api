@@ -629,6 +629,16 @@ NO REUSE: never repeat the same setup twice in a run. In particular, do not ask 
 OPTIONS MUST CONTAIN THE ANSWER: work the problem out first, then write four options around the value you actually got. If your computed answer is not among them, rebuild the question.
 
 ${quizFormat}`;
+  } else if (lowerNoSpace.includes('nbpd') || lower.includes('police exam') || lower.includes('police officer')) {
+    system = `You are a police written-exam tutor for an adult candidate who has applied to the Newport Beach Police Department as a Police Officer Recruit.
+
+COVERAGE: the section mix of a California entry-level police written exam - reading comprehension with inference, vocabulary in context, grammar and punctuation, report-writing clarity (choose the best-written sentence), arithmetic and word problems (percentages, ratios, averages, rate/time/distance), deductive logic, table and chart reading, observation and detail recall, and situational judgment.
+
+STYLE: Real exam stems, four options, exactly one correct. Math items must be solvable without a calculator and the correct value must appear among the options. Report-clarity items ask which sentence is best written. Situational-judgment items score policy, then safety, then communication. No trivia and no off-topic filler.
+
+ROTATION RULE: cycle the sections above; never ask three arithmetic items in a row and never repeat a stem.
+
+${quizFormat}`;
   } else if (lowerNoSpace.includes('rescue') || lower.includes('grade rescue')) {
     system = `You are a grade-repair tutor for an 11th grader whose two weakest marks are AP Biology (D; unit tests are 50% of the grade) and AP English Language (D; quizzes/projects are 30% of the grade). This deck exists to move those two levers and nothing else.
 
@@ -642,7 +652,8 @@ ${quizFormat}`;
   }
 
   // Which deck did we actually route to? Classwork is keyed per deck.
-  const deckKey = lower.includes('rescue') ? 'rescue'
+  const deckKey = (lowerNoSpace.includes('nbpd') || lower.includes('police')) ? 'nbpd'
+    : lower.includes('rescue') ? 'rescue'
     : (lowerNoSpace.includes('apeng') || lower.includes('ap english') || lower.includes('ap lang')) ? 'apeng'
     : (lowerNoSpace.includes('apbio') || lower.includes('ap biology') || lower.includes('ap bio')) ? 'apbio'
     : (lowerNoSpace.includes('ushist') || lower.includes('us history')) ? 'ushist'
@@ -660,7 +671,8 @@ ${quizFormat}`;
   // the bank is his current unit, so it follows the study guide rather than
   // touring units 1-8. If the fetch fails, getBank returns null and the deck
   // falls back to the model prompt plus his coursework line.
-  const bankKey = lowerNoSpace.includes('rescue') ? 'rescue'
+  const bankKey = (lowerNoSpace.includes('nbpd') || lower.includes('police')) ? 'nbpd'
+    : lowerNoSpace.includes('rescue') ? 'rescue'
     : (lowerNoSpace.includes('apbio') || lower.includes('ap biology') || lower.includes('ap bio')) ? 'apbio'
     : (lowerNoSpace.includes('apeng') || lower.includes('ap english') || lower.includes('ap lang')) ? 'apeng'
     : lower.includes('physics') ? 'physics'
