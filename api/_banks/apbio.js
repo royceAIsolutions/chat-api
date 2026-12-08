@@ -3325,7 +3325,7 @@ module.exports = {
      "n": 32,
      "course": "AP Biology",
      "unit": "Meiosis II nondisjunction",
-     "stem": "Nondisjunction occurs in anaphase II of one meiosis. What gametes result?",
+     "stem": "If sister chromatids fail to separate in anaphase II, what gametes result?",
      "options": [
       "Two gametes with extra chromosomes and two missing one",
       "Four gametes each carrying one extra chromosome copy",
@@ -3995,7 +3995,7 @@ module.exports = {
    "n": 32,
    "course": "AP Biology",
    "unit": "Meiosis II nondisjunction",
-   "stem": "Nondisjunction occurs in anaphase II of one meiosis. What gametes result?",
+   "stem": "If sister chromatids fail to separate in anaphase II, what gametes result?",
    "options": [
     "Two gametes with extra chromosomes and two missing one",
     "Four gametes each carrying one extra chromosome copy",
