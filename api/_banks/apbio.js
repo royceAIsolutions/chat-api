@@ -1,9 +1,9 @@
-// Offline fallback for the AP Bio deck (Unit 5 heredity). The live set is fetched from
+// Offline fallback for the AP Bio deck (Unit 5, her study guide). The live set is fetched from
 // https://royceai.com/tutor/drill/apbio.json; this copy only serves if that fetch fails.
 module.exports = {
  "id": "apbio",
  "title": "AP Biology — Unit 5 Heredity",
- "generated": "2026-12-07",
+ "generated": "2026-12-09",
  "source": "Teacher slide decks Ch 13 (slides 1-51), Ch 14 (1-75), Ch 15 (1-49) plus Carter's Punnett practice page and 'Genetics Practice 4: Pedigrees' worksheet. Unit 5 test: Friday 2026-12-11.",
  "courses": [
   "AP Biology"
@@ -11,7 +11,7 @@ module.exports = {
  "sets": [
   {
    "set": 1,
-   "generated": "2026-12-07",
+   "generated": "2026-12-09",
    "questions": [
     {
      "n": 1,
@@ -496,21 +496,21 @@ module.exports = {
     {
      "n": 25,
      "course": "AP Biology",
-     "unit": "Meiosis in plants",
-     "stem": "In the life cycle of a plant, what does meiosis directly produce?",
+     "unit": "DNA versus chromosomes",
+     "stem": "How does a cell at the start of meiosis II compare with the parent cell?",
      "options": [
-      "Haploid spores that divide by mitosis into a gametophyte",
-      "Haploid gametes that fuse directly to form a sporophyte",
-      "Diploid spores that divide by meiosis into a gametophyte",
-      "Diploid gametes that divide by mitosis into a sporophyte"
+      "Half the DNA and half the chromosome number",
+      "The same DNA and half the chromosome number",
+      "Half the DNA and the same chromosome number",
+      "The same DNA and the same chromosome number"
      ],
      "answer": "A",
-     "why": "Plants put meiosis earlier in the cycle: spores are the meiotic products, and the multicellular gametophyte is made from them by mitosis.",
+     "why": "Meiosis I halves both the DNA content and the chromosome number, so a prophase II cell has n chromosomes with two chromatids.",
      "option_words": [
-      9,
-      9,
-      9,
-      9
+      8,
+      8,
+      8,
+      8
      ]
     },
     {
@@ -556,21 +556,21 @@ module.exports = {
     {
      "n": 28,
      "course": "AP Biology",
-     "unit": "Mitosis limit",
-     "stem": "Which statement about mitosis is correct?",
+     "unit": "2n arithmetic",
+     "stem": "A parent cell has 2n = 24. Give the cells, chromosomes and chromatids at the end of meiosis I.",
      "options": [
-      "It produces genetically varied haploid cells for reproduction",
-      "It pairs homologous chromosomes and exchanges their segments",
-      "It halves the chromosome number in each daughter cell",
-      "It produces genetically identical diploid cells for growth"
+      "Two cells, each with twelve chromosomes and twelve chromatids",
+      "Four cells, each with twelve chromosomes and twenty-four chromatids",
+      "Two cells, each with twenty-four chromosomes and forty-eight chromatids",
+      "Two cells, each with twelve chromosomes and twenty-four chromatids"
      ],
      "answer": "D",
-     "why": "Mitosis is for growth and repair: no homolog pairing, no crossing over, and ploidy is unchanged in the two daughter cells.",
+     "why": "Homologs separate at meiosis I but centromeres do not divide, so each of the two cells keeps 12 two-chromatid chromosomes.",
      "option_words": [
-      8,
-      8,
       9,
-      8
+      9,
+      9,
+      9
      ]
     },
     {
@@ -596,21 +596,21 @@ module.exports = {
     {
      "n": 30,
      "course": "AP Biology",
-     "unit": "Nuclear envelope",
-     "stem": "What happens to the nuclear envelope during prophase I?",
+     "unit": "Diagram identification",
+     "stem": "A diagram shows whole two-chromatid chromosomes separating in pairs. Which division is it?",
      "options": [
-      "It thickens, preventing spindle microtubules from reaching chromosomes",
-      "It breaks down, allowing spindle microtubules to reach chromosomes",
-      "It duplicates, producing a second envelope around each tetrad",
-      "It remains intact until the end of the second division"
+      "Anaphase II of meiosis, where homologous chromosomes separate",
+      "Anaphase I of meiosis, where homologous chromosomes separate",
+      "Anaphase of mitosis, where homologous chromosomes separate",
+      "Anaphase I of meiosis, where sister chromatids separate"
      ],
      "answer": "B",
-     "why": "Envelope breakdown is required for microtubules to attach to kinetochores, and it occurs in prophase of both meiosis I and II.",
+     "why": "Two-chromatid chromosomes moving apart in homolog pairs is anaphase I; single chromatids moving apart would be anaphase II.",
      "option_words": [
       8,
-      9,
-      9,
-      10
+      8,
+      7,
+      8
      ]
     },
     {
@@ -683,7 +683,7 @@ module.exports = {
   },
   {
    "set": 2,
-   "generated": "2026-12-07",
+   "generated": "2026-12-09",
    "questions": [
     {
      "n": 1,
@@ -868,21 +868,21 @@ module.exports = {
     {
      "n": 10,
      "course": "AP Biology",
-     "unit": "Homozygous",
-     "stem": "Which genotype is homozygous?",
+     "unit": "HhTt gametes",
+     "stem": "An HhTt individual makes gametes. Which list is complete and correct?",
      "options": [
-      "Two copies of different alleles at one locus",
-      "Two copies of the same allele at one locus",
-      "One copy of an allele at one locus only",
-      "Two alleles at two different loci on a chromosome"
+      "HT and ht only, keeping the parental combinations",
+      "HT, Ht, hT and ht, one allele from each pair",
+      "HH, Tt, hh and tt, pairing like alleles together",
+      "HhTt and hhtt, keeping both genes together always"
      ],
      "answer": "B",
-     "why": "Homozygous means identical alleles; different alleles at the same locus is the definition of heterozygous.",
+     "why": "Each gamete takes one allele of each gene, so all four combinations appear, and equally often when genes are unlinked.",
      "option_words": [
       8,
+      10,
       9,
-      9,
-      9
+      8
      ]
     },
     {
@@ -1288,61 +1288,61 @@ module.exports = {
     {
      "n": 31,
      "course": "AP Biology",
-     "unit": "Gamete count",
-     "stem": "How many gamete types can an AaBbCc individual produce if all three genes are unlinked?",
+     "unit": "Ratio to parents",
+     "stem": "Offspring from one cross show a 3 to 1 dominant to recessive ratio. What were the parents?",
      "options": [
-      "Six types, from two times three alleles",
-      "Sixteen types, from two to the fourth power",
-      "Eight types, from two to the third power",
-      "Three types, from one allele per gene pair"
+      "One parent heterozygous and one homozygous recessive",
+      "One parent homozygous dominant and one homozygous recessive",
+      "Both parents heterozygous for the gene in question",
+      "Both parents homozygous dominant for the gene in question"
      ],
      "answer": "C",
-     "why": "Three heterozygous pairs give 2^3 = 8 combinations, which is the same rule as independent assortment of chromosomes.",
+     "why": "A 3:1 ratio appears when both parents carry one recessive allele, so each child has a ¼ chance of being homozygous recessive.",
      "option_words": [
       7,
       8,
       8,
-      8
+      9
      ]
     },
     {
      "n": 32,
      "course": "AP Biology",
-     "unit": "True-breeding genotype",
-     "stem": "Which individual is true-breeding for a dominant phenotype?",
+     "unit": "WwGg expected number",
+     "stem": "A WwGg by WwGg cross produces 400 offspring. How many are expected to be wwgg?",
      "options": [
-      "An individual heterozygous for the character",
-      "An individual homozygous recessive for the character",
-      "An individual heterozygous at the locus",
-      "An individual homozygous dominant for the character"
+      "Fifty, because one sixteenth of four hundred",
+      "One hundred, because one sixteenth of four hundred",
+      "Twenty-five, because one eighth of four hundred",
+      "Twenty-five, because one sixteenth of four hundred"
      ],
      "answer": "D",
-     "why": "Only the homozygote breeds true for a dominant trait; a heterozygote selfed will produce recessive offspring.",
+     "why": "Each gene gives a ¼ chance of the recessive homozygote, so ¼ × ¼ = 1/16, and 400 × 1/16 = 25.",
      "option_words": [
-      6,
       7,
-      6,
+      8,
+      7,
       7
      ]
     },
     {
      "n": 33,
      "course": "AP Biology",
-     "unit": "Genotypic meaning",
-     "stem": "A 1:2:1 ratio in the F2 of a monohybrid cross describes which of the following?",
+     "unit": "BbTt cross",
+     "stem": "A BbTt by BBtt cross is made. What phenotype ratio is expected?",
      "options": [
-      "Genotypes, counting homozygous dominant and recessive equally",
-      "The phenotypes, counting dominant and recessive equally",
-      "The gametes, counting maternal and paternal equally",
-      "The chromosomes, counting homologs and chromatids equally"
+      "One to one, because every offspring carries at least one B",
+      "Three to one, because every offspring carries at least one B",
+      "Nine to three to three to one, because two genes are involved",
+      "All the same, because every offspring carries at least one B"
      ],
      "answer": "A",
-     "why": "The 1:2:1 counts AA, Aa and aa, which is why the phenotype ratio collapses to 3:1 when Aa looks like AA.",
+     "why": "Bb × BB makes every offspring B_, while Tt × tt splits half Tt and half tt, so the two phenotypes appear one to one.",
      "option_words": [
-      7,
-      7,
-      7,
-      7
+      11,
+      11,
+      12,
+      11
      ]
     }
    ],
@@ -1355,284 +1355,284 @@ module.exports = {
   },
   {
    "set": 3,
-   "generated": "2026-12-07",
+   "generated": "2026-12-09",
    "questions": [
     {
      "n": 1,
      "course": "AP Biology",
-     "unit": "Incomplete dominance",
-     "stem": "Red and white snapdragons produce pink F1 flowers. What pattern is this?",
+     "unit": "Recessive signature",
+     "stem": "A trait appears in a child whose two parents are unaffected. Which mode does this prove?",
      "options": [
-      "Incomplete dominance, because the heterozygote is intermediate",
-      "Codominance, because both colors are expressed separately",
-      "Complete dominance, because one color masks the other",
-      "Epistasis, because one gene masks a second gene's effect"
+      "Recessive, because the allele hid in both parents",
+      "Dominant, because the allele hid in both parents",
+      "Y-linked, because only one parent carries the allele",
+      "Mitochondrial, because only one parent carries the allele"
      ],
      "answer": "A",
-     "why": "Incomplete dominance gives a blended heterozygote, so red x white produces pink rather than red with white patches.",
+     "why": "A dominant allele cannot hide; when neither parent shows the trait but a child does, both parents must be carriers.",
      "option_words": [
-      7,
-      7,
       8,
-      9
+      8,
+      8,
+      8
      ]
     },
     {
      "n": 2,
      "course": "AP Biology",
-     "unit": "Incomplete dominance",
-     "stem": "What F2 phenotypic ratio follows a cross of two pink snapdragons?",
+     "unit": "Dominant signature",
+     "stem": "Every affected person in a pedigree has an affected parent. Which mode does this fit?",
      "options": [
-      "Three red to one white, with no pink",
-      "One red to two pink to one white",
-      "One red to one white with no intermediate",
-      "Nine red to three pink to four white"
+      "Recessive, because the allele never skips a generation",
+      "Dominant, because the allele never skips a generation",
+      "Mitochondrial, because fathers transmit it to sons",
+      "Y-linked, because every affected parent is male"
      ],
      "answer": "B",
-     "why": "The heterozygote is its own phenotype, so the genotypic 1:2:1 survives as a phenotypic 1:2:1 instead of collapsing to 3:1.",
+     "why": "Continuous vertical transmission is the signature of a dominant allele, which shows whenever it is present.",
      "option_words": [
       8,
       8,
-      8,
-      8
+      7,
+      7
      ]
     },
     {
      "n": 3,
      "course": "AP Biology",
-     "unit": "Codominance",
-     "stem": "A person with AB blood expresses both A and B carbohydrates. What pattern is this?",
+     "unit": "X-linked recessive",
+     "stem": "Only males are affected and no affected father has an affected son. Which mode fits?",
      "options": [
-      "Incomplete dominance, because the phenotype is intermediate",
-      "Complete dominance, because both alleles mask each other",
-      "Codominance, because both alleles affect the phenotype visibly",
-      "Pleiotropy, because one gene affects many phenotypes"
+      "X-linked dominant, transmitted by carrier mothers",
+      "Autosomal recessive, transmitted by carrier mothers",
+      "X-linked recessive, transmitted by carrier mothers",
+      "Autosomal dominant, transmitted by carrier mothers"
      ],
      "answer": "C",
-     "why": "Codominance puts both phenotypes side by side rather than blending them, which is the AB blood group.",
+     "why": "Fathers give sons a Y, so an X-linked allele cannot pass father to son; affected males inherit it from carrier mothers.",
      "option_words": [
-      7,
-      8,
-      8,
-      7
+      6,
+      6,
+      6,
+      6
      ]
     },
     {
      "n": 4,
      "course": "AP Biology",
-     "unit": "Multiple alleles",
-     "stem": "How many alleles for the ABO blood group exist in the human population?",
+     "unit": "X-linked dominant",
+     "stem": "An affected father has four daughters, all affected, and three sons, none affected. Which mode fits?",
      "options": [
-      "Two alleles, written IA and IB only",
-      "Four alleles, written IA, IB, i and O",
-      "Six alleles, one for each possible genotype",
-      "Three alleles, written IA, IB and i"
+      "X-linked recessive, because daughters inherit his only X",
+      "Autosomal dominant, because half the children are affected",
+      "Y-linked, because only his sons could inherit the allele",
+      "X-linked dominant, because daughters inherit his only X"
      ],
      "answer": "D",
-     "why": "The ABO locus has three alleles in the population, although any one person carries only two of them.",
+     "why": "A dominant allele on his single X reaches every daughter, and sons receive the unaffected Y, which is diagnostic.",
      "option_words": [
-      7,
       8,
-      7,
-      7
+      8,
+      9,
+      8
      ]
     },
     {
      "n": 5,
      "course": "AP Biology",
-     "unit": "ABO genotypes",
-     "stem": "Which genotype produces type O blood?",
+     "unit": "Y-linked",
+     "stem": "A trait appears in every son of an affected father and in no daughter. Which mode fits?",
      "options": [
-      "Two recessive i alleles at the ABO locus",
-      "One IA allele and one i allele at the locus",
-      "One IB allele and one i allele at the locus",
-      "One IA allele and one IB allele at the locus"
+      "Y-linked, because only males carry and transmit the Y",
+      "X-linked recessive, because only males show the trait",
+      "Mitochondrial, because fathers transmit it to children",
+      "Autosomal dominant, because every generation is affected"
      ],
      "answer": "A",
-     "why": "Type O requires no functional A or B allele, so the genotype must be ii and both alleles are recessive.",
-     "option_words": [
-      8,
-      10,
-      10,
-      10
-     ]
-    },
-    {
-     "n": 6,
-     "course": "AP Biology",
-     "unit": "ABO genotypes",
-     "stem": "Which genotype produces type AB blood?",
-     "options": [
-      "Two IA alleles carried at the same ABO locus",
-      "One IA allele with one IB allele at that locus",
-      "Two recessive i alleles at the ABO locus",
-      "Two IB alleles carried at the ABO locus"
-     ],
-     "answer": "B",
-     "why": "IA and IB are codominant, so a person carrying both makes both carbohydrates and types as AB.",
+     "why": "The Y passes from father to son only, so a Y-linked allele appears in every son and never in a daughter.",
      "option_words": [
       9,
-      10,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 7,
-     "course": "AP Biology",
-     "unit": "Pleiotropy",
-     "stem": "A single gene that produces several unrelated symptoms shows which pattern?",
-     "options": [
-      "Epistasis, with one gene masking a second gene",
-      "Polygenic inheritance, with many genes affecting one trait",
-      "Pleiotropy, with one gene affecting multiple phenotypes",
-      "Codominance, with two alleles both being expressed"
-     ],
-     "answer": "C",
-     "why": "Pleiotropy is one gene to many traits; the reverse direction, many genes to one trait, is polygenic inheritance.",
-     "option_words": [
-      8,
       8,
       7,
       7
      ]
     },
     {
-     "n": 8,
+     "n": 6,
      "course": "AP Biology",
-     "unit": "Pleiotropy",
-     "stem": "Sickle-cell disease causes pain, anemia and organ damage. This illustrates which concept?",
+     "unit": "Mitochondrial",
+     "stem": "An affected mother passes a disorder to all her children; an affected father passes it to none. Which mode?",
      "options": [
-      "Epistasis, because one gene alters another gene's expression",
-      "Polygenic inheritance, because many genes cause one trait",
-      "Incomplete dominance, because the phenotype is intermediate",
-      "Pleiotropy, because one gene has many phenotypic effects"
+      "X-linked dominant, because mothers pass X to all children",
+      "Mitochondrial, because the egg supplies all the cytoplasm",
+      "Autosomal dominant, because one copy is enough to show",
+      "Y-linked, because only fathers transmit the allele"
      ],
-     "answer": "D",
-     "why": "One hemoglobin allele produces effects across many systems, which is the definition of pleiotropy.",
+     "answer": "B",
+     "why": "Mitochondria come from the egg, so maternal inheritance reaches all children while paternal mitochondria are not inherited.",
+     "option_words": [
+      9,
+      8,
+      9,
+      7
+     ]
+    },
+    {
+     "n": 7,
+     "course": "AP Biology",
+     "unit": "Recessive genotypes",
+     "stem": "Unaffected parents have an affected child. What are the parents' genotypes?",
+     "options": [
+      "Both parents are homozygous for the dominant allele",
+      "One parent is homozygous recessive and one is not",
+      "Both parents are heterozygous carriers of the allele",
+      "One parent is homozygous dominant and one is not"
+     ],
+     "answer": "C",
+     "why": "Each parent must contribute a recessive allele, so both are Aa and neither shows the trait.",
      "option_words": [
       8,
+      9,
       8,
-      7,
-      8
+      9
+     ]
+    },
+    {
+     "n": 8,
+     "course": "AP Biology",
+     "unit": "Carrier probability",
+     "stem": "An unaffected sibling of an affected child in a recessive family. What is the chance this sibling is a carrier?",
+     "options": [
+      "One quarter, because only one genotype class is a carrier",
+      "One half, because half of all offspring are carriers",
+      "One third, because only one class out of three is unaffected",
+      "Two thirds, because unaffected children split one to two"
+     ],
+     "answer": "D",
+     "why": "Among the unaffected children the ratio is 1 AA to 2 Aa, so two of every three unaffected siblings carry the allele.",
+     "option_words": [
+      10,
+      9,
+      11,
+      9
      ]
     },
     {
      "n": 9,
      "course": "AP Biology",
-     "unit": "Epistasis",
-     "stem": "One gene prevents a second gene from being expressed at all. What is this?",
+     "unit": "Carrier mother sons",
+     "stem": "A carrier mother and an unaffected father have sons. What fraction of sons are affected by an X-linked recessive trait?",
      "options": [
-      "Epistasis, where one locus alters another locus's expression",
-      "Pleiotropy, where one locus affects many different traits",
-      "Polygenic inheritance, where many loci affect one trait",
-      "Codominance, where two alleles are both fully expressed"
+      "One half, because half the sons receive her recessive X",
+      "One quarter, because half the sons receive her recessive X",
+      "All sons, because every son receives an X from her",
+      "No sons, because the father contributes the Y chromosome"
      ],
      "answer": "A",
-     "why": "Epistasis is interaction between loci: the masking gene overrides whether the second gene's phenotype appears.",
+     "why": "Each son takes one of the mother's two X chromosomes, so half inherit the allele and show the trait.",
      "option_words": [
-      8,
-      8,
-      8,
-      8
+      10,
+      10,
+      10,
+      9
      ]
     },
     {
      "n": 10,
      "course": "AP Biology",
-     "unit": "Epistasis",
-     "stem": "In Labrador coat color, what does the E gene control?",
+     "unit": "Carrier mother daughters",
+     "stem": "Those same parents have daughters. What fraction of the daughters are affected by the X-linked recessive trait?",
      "options": [
-      "Which pigment color is produced in the hair",
-      "Whether pigment is deposited in the hair at all",
-      "How many pigment genes are carried in the genome",
-      "Whether the dog carries two copies of the B gene"
+      "One half, because each daughter receives a normal X from her father",
+      "None, because each daughter receives a normal X from her father",
+      "All, because each daughter receives a normal X from her father",
+      "One quarter, because each daughter receives a normal X from her father"
      ],
      "answer": "B",
-     "why": "E controls deposition and B controls color, so a bb dog is brown only if E allows pigment into the hair.",
+     "why": "A daughter gets the father's only X, which is normal, so she can be a carrier but never affected in this cross.",
      "option_words": [
-      8,
-      9,
-      9,
-      10
+      12,
+      11,
+      11,
+      12
      ]
     },
     {
      "n": 11,
      "course": "AP Biology",
-     "unit": "Epistasis ratio",
-     "stem": "BbEe x BbEe produces a ratio of nine black to three chocolate to four yellow. What is this?",
+     "unit": "Carrier daughters",
+     "stem": "A carrier mother and unaffected father have daughters. What fraction are carriers?",
      "options": [
-      "An unmodified 9:3:3:1 with no gene interaction at all",
-      "A 1:2:1 ratio caused by incomplete dominance at E",
-      "A modified 9:3:3:1 caused by epistasis at the E locus",
-      "A 3:1 ratio caused by complete dominance at both loci"
+      "One quarter, because each daughter takes one maternal X",
+      "All daughters, because the mother carries the allele",
+      "One half, because each daughter takes one maternal X",
+      "No daughters, because the father's X is normal"
      ],
      "answer": "C",
-     "why": "The ee class collapses two pigment genotypes into one yellow phenotype, turning 3:3:1 into 3:4 and yielding 9:3:4.",
+     "why": "Half the daughters inherit the mother's recessive X and become carriers, while the rest inherit her normal X.",
      "option_words": [
       9,
+      8,
       9,
-      10,
-      10
+      8
      ]
     },
     {
      "n": 12,
      "course": "AP Biology",
-     "unit": "Polygenic inheritance",
-     "stem": "Skin color varies continuously across a population. Which pattern explains this?",
+     "unit": "Affected father",
+     "stem": "An affected father with an X-linked recessive trait has daughters with a homozygous normal woman. What are the daughters?",
      "options": [
-      "Pleiotropy, with one gene adding to many traits",
-      "Epistasis, with one gene masking a second gene",
-      "Codominance, with two alleles both being expressed",
-      "Polygenic inheritance, many genes adding to one trait"
+      "All affected, because they inherit his affected X",
+      "Half carriers, because they inherit his affected X",
+      "None carriers, because they inherit his affected X",
+      "All carriers, because they inherit his affected X"
      ],
      "answer": "D",
-     "why": "Quantitative traits that vary along a continuum come from many genes with additive effects, not one locus with two alleles.",
+     "why": "Daughters receive his only X, which carries the allele, but the mother's normal X keeps them unaffected, so all are carriers.",
      "option_words": [
       8,
       8,
-      7,
+      8,
       8
      ]
     },
     {
      "n": 13,
      "course": "AP Biology",
-     "unit": "Polygenic inheritance",
-     "stem": "Height in humans is best described as which kind of character?",
+     "unit": "X-linked dominant",
+     "stem": "An affected mother with an X-linked dominant trait has children with an unaffected father. What fraction are affected?",
      "options": [
-      "A quantitative character controlled by many genes",
-      "A qualitative character controlled by one gene",
-      "A sex-linked character controlled by the X chromosome",
-      "A cytoplasmic character inherited only from the mother"
+      "One half of all children, sons and daughters alike",
+      "All daughters and no sons, whatever the father is",
+      "One quarter of all children, sons and daughters alike",
+      "All sons and no daughters, whatever the father is"
      ],
      "answer": "A",
-     "why": "Height varies continuously and is influenced by over 180 genes, which makes it the textbook polygenic character.",
+     "why": "She has one affected and one normal X, so each child has a ½ chance regardless of sex; the father contributes the normal X to daughters.",
      "option_words": [
-      7,
-      7,
-      8,
-      8
+      9,
+      9,
+      9,
+      9
      ]
     },
     {
      "n": 14,
      "course": "AP Biology",
-     "unit": "Polygenic ratio",
-     "stem": "In AaBbCc x AaBbCc, what fraction of offspring carry no capital alleles?",
+     "unit": "Y-linked limit",
+     "stem": "Why does a Y-linked trait never appear in a female?",
      "options": [
-      "One sixteenth, from one quarter raised to two",
-      "One sixty-fourth, from one quarter raised to three",
-      "One eighth, from one half raised to three",
-      "One thirty-second, from one half raised to five"
+      "Females have two Y chromosomes that mask the allele",
+      "Females have no Y chromosome to carry the allele",
+      "Females inactivate the Y chromosome in every cell",
+      "Females inherit the allele only from their mothers"
      ],
      "answer": "B",
-     "why": "Each gene contributes a 1/4 chance of the recessive homozygote, so three genes give (1/4)^3 = 1/64 at the extreme.",
+     "why": "The allele exists only on the Y, and a female's sex chromosomes are XX, so she cannot carry or express it.",
      "option_words": [
-      8,
-      8,
+      9,
+      9,
       8,
       8
      ]
@@ -1640,356 +1640,276 @@ module.exports = {
     {
      "n": 15,
      "course": "AP Biology",
-     "unit": "Environment",
-     "stem": "Hydrangea flowers change color with soil pH at the same genotype. What does this show?",
+     "unit": "Mitochondrial limit",
+     "stem": "An affected father has children with an unaffected woman. What fraction inherit his mitochondrial disorder?",
      "options": [
-      "Phenotype depends only on genotype and not environment",
-      "Flower color is inherited through a cytoplasmic factor",
-      "Phenotype depends on environment as well as on genotype",
-      "Flower color is a polygenic character with no environment role"
+      "All, because he passes his mitochondria to every child",
+      "Half, because each child inherits one set of mitochondria",
+      "None, because sperm mitochondria are not passed on",
+      "All daughters but no sons, because daughters inherit cytoplasm"
      ],
      "answer": "C",
-     "why": "A single genotype producing different phenotypes in different soils is the standard demonstration of environmental influence.",
+     "why": "Mitochondria are inherited through the egg, so a father's mitochondrial mutation reaches none of his children.",
      "option_words": [
-      8,
-      8,
       9,
-      10
+      9,
+      8,
+      9
      ]
     },
     {
      "n": 16,
      "course": "AP Biology",
-     "unit": "Multifactorial",
-     "stem": "Heart disease, cancer and diabetes are best described as which kind of trait?",
+     "unit": "ZW system",
+     "stem": "In birds, which sex chromosomes belong to which sex?",
      "options": [
-      "Polygenic, involving many genes and no environment",
-      "Single-gene, involving one locus and no environment",
-      "Sex-linked, involving genes on the X chromosome only",
-      "Multifactorial, involving both genes and environment"
+      "Males are ZW and females are ZZ",
+      "Males are XX and females are XY",
+      "Males are XY and females are XX",
+      "Males are ZZ and females are ZW"
      ],
      "answer": "D",
-     "why": "Multifactorial means genetic predisposition plus environmental triggers, which is why relatives share risk without sharing the disease.",
+     "why": "Birds reverse the mammal pattern: the male is ZZ and the female is ZW, which makes the female the heterogametic sex.",
      "option_words": [
       7,
       7,
-      8,
-      6
+      7,
+      7
      ]
     },
     {
      "n": 17,
      "course": "AP Biology",
-     "unit": "Dominant frequency",
-     "stem": "Polydactyly is caused by a dominant allele yet occurs in about 1 in 400 births. What does this show?",
+     "unit": "ZW inheritance",
+     "stem": "In birds, which parent's gamete determines the sex of the offspring?",
      "options": [
-      "A dominant allele is not necessarily common in a population",
-      "A dominant allele is always the most common in a population",
-      "A recessive allele is always rarer than a dominant one",
-      "A dominant allele cannot be inherited from one parent"
+      "The female's, because she can contribute Z or W",
+      "The male's, because he can contribute Z or W",
+      "Either parent equally, because both are heterogametic",
+      "Neither, because sex is set by incubation temperature"
      ],
      "answer": "A",
-     "why": "Dominance describes masking, not frequency; polydactyly is dominant and rare, which is the standard counterexample.",
+     "why": "The male gives Z to every offspring, so the female's Z egg or W egg decides whether the chick is ZZ or ZW.",
      "option_words": [
-      10,
-      11,
-      10,
-      9
+      9,
+      9,
+      7,
+      8
      ]
     },
     {
      "n": 18,
      "course": "AP Biology",
-     "unit": "Cystic fibrosis",
-     "stem": "Cystic fibrosis is inherited in which pattern and affects which structure?",
+     "unit": "ZW sex ratio",
+     "stem": "A ZZ male is crossed with a ZW female. What sex ratio do the offspring show?",
      "options": [
-      "Dominant, through a defective chloride transport channel",
-      "Recessive, through a defective chloride transport channel",
-      "Recessive, through a defective hemoglobin protein",
-      "Dominant, through an extra copy of chromosome 21"
+      "All male, because the father contributes only Z sperm",
+      "One to one, because the female makes equal Z and W eggs",
+      "All female, because the mother contributes only W eggs",
+      "Three to one male, because Z is dominant over W"
      ],
      "answer": "B",
-     "why": "CF is recessive and chloride channels fail, so chloride accumulates outside cells and mucus thickens in the lungs and gut.",
+     "why": "The female's eggs are half Z and half W, so half the offspring are ZZ sons and half ZW daughters.",
      "option_words": [
-      7,
-      7,
-      6,
-      8
+      9,
+      12,
+      9,
+      10
      ]
     },
     {
      "n": 19,
      "course": "AP Biology",
-     "unit": "Sickle-cell",
-     "stem": "How does sickle-cell disease differ between homozygotes and heterozygotes?",
+     "unit": "ZW recessive",
+     "stem": "A recessive allele sits on the Z chromosome of birds. Why does a daughter express it with only one copy?",
      "options": [
-      "Homozygotes have the trait; heterozygotes have the disease",
-      "Both homozygotes and heterozygotes have the disease",
-      "Homozygotes have the disease; heterozygotes have the trait",
-      "Neither homozygotes nor heterozygotes show any symptoms"
+      "She is ZZ, so she has two Z chromosomes that mask it",
+      "She has no Z chromosome, so the allele is unopposed",
+      "She is ZW, so she has just one Z chromosome",
+      "She inherits two W chromosomes that express the allele"
      ],
      "answer": "C",
-     "why": "Two sickle alleles give sickling disease, while one gives sickle-cell trait with mild or no symptoms at normal oxygen.",
+     "why": "A ZW daughter has a single Z, so one recessive allele is enough, unlike a ZZ son who carries two copies.",
      "option_words": [
-      8,
-      7,
-      8,
-      7
-     ]
-    },
-    {
-     "n": 20,
-     "course": "AP Biology",
-     "unit": "Heterozygote advantage",
-     "stem": "Why is the sickle-cell allele maintained at high frequency in malarial regions?",
-     "options": [
-      "Homozygotes resist malaria, so they survive and reproduce more",
-      "The allele mutates back to normal at a very high rate",
-      "The allele is dominant, so it spreads through every generation",
-      "Heterozygotes resist malaria, so they survive and reproduce more"
-     ],
-     "answer": "D",
-     "why": "Heterozygote advantage keeps a harmful allele common, because carriers have a survival edge where malaria is endemic.",
-     "option_words": [
-      9,
-      11,
+      12,
+      10,
       10,
       9
      ]
     },
     {
-     "n": 21,
+     "n": 20,
      "course": "AP Biology",
-     "unit": "Huntington's",
-     "stem": "Huntington's disease is dominant and lethal, yet the allele persists. Why?",
+     "unit": "ZW daughters",
+     "stem": "A Z^B Z^b male is crossed with a Z^B W female. What phenotypes do the daughters show?",
      "options": [
-      "Symptoms appear around age 35 to 40, after reproduction",
-      "Symptoms appear at birth, before any reproduction occurs",
-      "The allele is recessive, so carriers pass it unnoticed",
-      "The allele is carried on the Y chromosome only"
+      "All dominant, because the father gives a dominant Z",
+      "All recessive, because the mother gives a W chromosome",
+      "Half recessive and half lethal, because W carries no allele",
+      "Half dominant and half recessive, because the mother gives Z or W"
      ],
-     "answer": "A",
-     "why": "Late onset lets carriers have children before the disease appears, which is why a lethal dominant allele is not eliminated.",
+     "answer": "D",
+     "why": "Daughters take the father's Z, which is B or b half the time, plus W; the b daughter has no second Z to mask it.",
      "option_words": [
       9,
-      8,
       9,
+      10,
+      12
+     ]
+    },
+    {
+     "n": 21,
+     "course": "AP Biology",
+     "unit": "ZW sons",
+     "stem": "Which phenotypes appear among the sons of a Z^B Z^b male and a Z^B W female?",
+     "options": [
+      "All dominant, because every son carries at least one Z^B",
+      "Half dominant and half recessive, because they take Z or W",
+      "All recessive, because the mother contributes the allele",
+      "All dominant only if the mother is homozygous dominant"
+     ],
+     "answer": "A",
+     "why": "Sons are ZZ: one Z from the father and one from the mother, and the mother's Z^B is dominant, so all sons show it.",
+     "option_words": [
+      10,
+      11,
+      8,
       9
      ]
     },
     {
      "n": 22,
      "course": "AP Biology",
-     "unit": "Achondroplasia",
-     "stem": "Achondroplasia is caused by a rare dominant allele. What fraction of children from Dd x dd are affected?",
+     "unit": "mtDNA age",
+     "stem": "Why are age-related mitochondrial mutations in females more consequential for the next generation?",
      "options": [
-      "One quarter, because each child inherits D with probability one quarter",
-      "One half, because each child inherits D with probability one half",
-      "Three quarters, because each child inherits D with probability three quarters",
-      "None, because the recessive parent cannot pass the allele"
+      "Her mutations are repaired before fertilization occurs",
+      "Her oocytes pass the mutations to every child she has",
+      "Her mutations affect only her own somatic tissues",
+      "Her mutations are removed by the father's mitochondria"
      ],
      "answer": "B",
-     "why": "Dd x dd puts one D and one d in each gamete pair, so half the children inherit the dominant allele.",
+     "why": "Oocytes are made early and carry their mitochondrial DNA forward, so mutations accumulated by the mother reach all her children.",
      "option_words": [
-      11,
-      11,
-      11,
-      9
+      7,
+      10,
+      8,
+      8
      ]
     },
     {
      "n": 23,
      "course": "AP Biology",
-     "unit": "PKU",
-     "stem": "Phenylketonuria is detected by newborn screening. What is its inheritance pattern?",
+     "unit": "Paternal mtDNA",
+     "stem": "Why does a father's mitochondrial mutation not reach his children?",
      "options": [
-      "Dominant, appearing in heterozygotes for the allele",
-      "X-linked, appearing mostly in affected sons of carriers",
-      "Recessive, appearing only in homozygotes for the allele",
-      "Chromosomal, from an extra copy of chromosome 21"
+      "Sperm mitochondria are destroyed before they mutate",
+      "Sperm mitochondria are inherited only by daughters",
+      "Sperm contribute essentially no mitochondria to the zygote",
+      "Sperm mitochondria are replaced by nuclear genes"
      ],
      "answer": "C",
-     "why": "PKU is recessive and treatable by diet, which is exactly why newborns are screened before symptoms appear.",
+     "why": "The zygote's mitochondria come from the egg, so paternal mitochondrial DNA is effectively excluded from inheritance.",
      "option_words": [
       7,
+      7,
       8,
-      8,
-      8
+      7
      ]
     },
     {
      "n": 24,
      "course": "AP Biology",
-     "unit": "Albinism",
-     "stem": "Albinism appears only when a person carries two copies of the allele. What pattern is this?",
+     "unit": "Rule out X-linked dominant",
+     "stem": "An affected father has an unaffected daughter. Which mode is ruled out?",
      "options": [
-      "Dominant, so carriers are phenotypically affected",
-      "Codominant, so carriers show a blended phenotype",
-      "Polygenic, so carriers show a range of phenotypes",
-      "Recessive, so carriers are phenotypically normal"
+      "X-linked recessive, because all his daughters would be affected",
+      "Autosomal dominant, because half his daughters would be affected",
+      "Mitochondrial, because all his children would be affected",
+      "X-linked dominant, because all his daughters would be affected"
      ],
      "answer": "D",
-     "why": "Recessive disorders show only in homozygotes, and heterozygotes are carriers whose phenotype looks normal.",
+     "why": "A dominant allele on his only X must reach every daughter, so one unaffected daughter rules X-linked dominant out.",
      "option_words": [
-      6,
-      7,
+      9,
+      9,
       8,
-      6
+      9
      ]
     },
     {
      "n": 25,
      "course": "AP Biology",
-     "unit": "Carrier",
-     "stem": "A carrier for a recessive disorder is best described as which of the following?",
+     "unit": "Rule out recessive",
+     "stem": "Both parents are affected and they have an unaffected child. Which mode is ruled out?",
      "options": [
-      "A heterozygote who is phenotypically normal",
-      "A homozygote who is phenotypically affected",
-      "A heterozygote who is phenotypically affected",
-      "A homozygote who is phenotypically normal"
+      "Recessive, because affected parents would give all affected children",
+      "Dominant, because affected parents would give all affected children",
+      "X-linked recessive, because affected parents would give all affected children",
+      "Y-linked, because affected fathers give affected sons always"
      ],
      "answer": "A",
-     "why": "Carriers hold one recessive allele without expressing it, which is why a recessive disorder can appear in a family with no history.",
+     "why": "If the trait were recessive, both parents would be homozygous recessive and every child would have to be affected.",
      "option_words": [
-      6,
-      6,
-      6,
-      6
+      9,
+      9,
+      10,
+      8
      ]
     },
     {
      "n": 26,
      "course": "AP Biology",
-     "unit": "Consanguinity",
-     "stem": "Why do matings between close relatives raise the risk of recessive disorders?",
+     "unit": "Unaffected sibling genotype",
+     "stem": "An unaffected child in a recessive pedigree has two carrier parents. What genotype is possible?",
      "options": [
-      "Both parents are more likely to carry two dominant alleles",
-      "Both parents are more likely to carry the same rare allele",
-      "The children inherit two copies of every chromosome from one parent",
-      "The mutation rate rises sharply in the offspring of relatives"
+      "Only homozygous dominant, because carriers show the trait",
+      "Either homozygous dominant or heterozygous, in a one to two ratio",
+      "Only heterozygous, because one recessive allele is present",
+      "Either homozygous recessive or heterozygous, in a one to two ratio"
      ],
      "answer": "B",
-     "why": "Relatives share recent ancestors, so a rare recessive allele present in that line is likely to appear on both sides of the cross.",
+     "why": "The child has no recessive phenotype, so the genotype is AA or Aa, and those classes occur one to two.",
      "option_words": [
-      10,
+      8,
       11,
-      11,
-      10
+      8,
+      11
      ]
     },
     {
      "n": 27,
      "course": "AP Biology",
-     "unit": "Fetal testing",
-     "stem": "Amniocentesis and chorionic villus sampling differ in which way?",
+     "unit": "Two carrier parents",
+     "stem": "Two carriers of a recessive allele have a child. What is the chance the child is affected?",
      "options": [
-      "Amniocentesis samples placental tissue; CVS samples amniotic fluid",
-      "Amniocentesis samples fetal blood; CVS samples amniotic fluid",
-      "Amniocentesis samples amniotic fluid; CVS samples placental tissue",
-      "Amniocentesis samples fetal tissue; CVS samples fetal blood"
+      "One half, because only the homozygous recessive class is affected",
+      "Three quarters, because only the homozygous recessive class is affected",
+      "One quarter, because only the homozygous recessive class is affected",
+      "None, because both parents are phenotypically normal"
      ],
      "answer": "C",
-     "why": "Both collect fetal cells for karyotyping and biochemical tests, but the sampling site and the timing of the procedure differ.",
+     "why": "Aa × Aa gives ¼ aa, and only that class lacks a dominant allele to prevent the disorder.",
      "option_words": [
-      8,
-      8,
-      8,
-      8
+      10,
+      10,
+      10,
+      7
      ]
     },
     {
      "n": 28,
      "course": "AP Biology",
-     "unit": "Karyotyping",
-     "stem": "What question does karyotyping of fetal cells answer?",
+     "unit": "Two children",
+     "stem": "Two carriers have two children. What is the chance both are affected?",
      "options": [
-      "Whether the fetus carries a recessive allele at one locus",
-      "Whether the parents are heterozygous for a single gene",
-      "Whether the fetus will show a multifactorial disorder",
-      "Whether the fetus has an abnormal chromosome number or structure"
+      "One eighth, because the two conceptions are independent",
+      "One quarter, because the two conceptions are independent",
+      "One half, because the two conceptions are independent",
+      "One sixteenth, because the two conceptions are independent"
      ],
      "answer": "D",
-     "why": "Karyotyping shows whole chromosomes, so it detects trisomies and large structural changes but not point mutations.",
-     "option_words": [
-      10,
-      9,
-      8,
-      10
-     ]
-    },
-    {
-     "n": 29,
-     "course": "AP Biology",
-     "unit": "Recessive pattern",
-     "stem": "A recessive allele is present in a family but no one shows the trait. What explains this?",
-     "options": [
-      "Every carrier is heterozygous and therefore phenotypically normal",
-      "Every carrier is homozygous and therefore phenotypically normal",
-      "The allele is dominant but suppressed by the environment",
-      "The allele is on the X chromosome and stays hidden"
-     ],
-     "answer": "A",
-     "why": "A recessive allele can travel for generations inside heterozygotes, which is why pedigrees sometimes skip generations.",
-     "option_words": [
-      8,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "n": 30,
-     "course": "AP Biology",
-     "unit": "Dominant lethal rarity",
-     "stem": "Why are dominant alleles that cause lethal disease so rare?",
-     "options": [
-      "Affected individuals are sterile but live a normal lifespan",
-      "Affected individuals usually die before passing the allele on",
-      "The alleles mutate into recessive alleles very rapidly",
-      "The alleles are lost during crossing over in meiosis"
-     ],
-     "answer": "B",
-     "why": "Selection removes a lethal dominant allele whenever its carriers fail to reproduce, so it persists only through new mutation or late onset.",
-     "option_words": [
-      9,
-      9,
-      8,
-      9
-     ]
-    },
-    {
-     "n": 31,
-     "course": "AP Biology",
-     "unit": "Recessive persistence",
-     "stem": "Why do recessive disorders remain in populations despite being harmful?",
-     "options": [
-      "Affected individuals reproduce normally and pass it on",
-      "The disorders arise fresh by mutation in every generation",
-      "Carriers reproduce normally and keep passing the allele on",
-      "The alleles are protected from selection by being dominant"
-     ],
-     "answer": "C",
-     "why": "Selection acts on phenotypes, and heterozygotes have no phenotype to select against, so the allele hides in carriers.",
-     "option_words": [
-      8,
-      9,
-      9,
-      9
-     ]
-    },
-    {
-     "n": 32,
-     "course": "AP Biology",
-     "unit": "Not polygenic",
-     "stem": "Which trait is controlled by a single gene rather than many genes?",
-     "options": [
-      "Adult height, determined by many genes adding together",
-      "Skin color, determined by many genes adding together",
-      "Crop yield, determined by many genes adding together",
-      "ABO blood type, determined by one gene locus"
-     ],
-     "answer": "D",
-     "why": "ABO is one locus with three alleles; height, skin color and yield are the classic quantitative, polygenic characters.",
+     "why": "Each child has a ¼ chance and neither outcome changes the other, so the joint probability is 1/16.",
      "option_words": [
       8,
       8,
@@ -1998,23 +1918,103 @@ module.exports = {
      ]
     },
     {
-     "n": 33,
+     "n": 29,
      "course": "AP Biology",
-     "unit": "Phenotype definition",
-     "stem": "Which statement about phenotype is most accurate?",
+     "unit": "Allele source",
+     "stem": "An affected son has an X-linked recessive trait. Where did his allele come from?",
      "options": [
-      "Phenotype reflects genotype together with the environmental history",
-      "Phenotype reflects genotype alone with no environmental input",
-      "Phenotype reflects environment alone with no genetic input",
-      "Phenotype reflects only alleles carried on the X chromosome"
+      "His mother, because his X chromosome is maternal",
+      "His father, because his X chromosome is paternal",
+      "Either parent, because both give him an X chromosome",
+      "A new mutation, because his mother is unaffected"
      ],
      "answer": "A",
-     "why": "Phenotype includes appearance, physiology and behavior, and it is the product of both the genotype and the conditions the organism experienced.",
+     "why": "Sons receive Y from the father and X from the mother, so an X-linked allele always traces through the mother.",
      "option_words": [
       8,
       8,
+      9,
+      8
+     ]
+    },
+    {
+     "n": 30,
+     "course": "AP Biology",
+     "unit": "Mito vs X-linked",
+     "stem": "How does mitochondrial inheritance differ from X-linked inheritance?",
+     "options": [
+      "Fathers pass mitochondria but no X to daughters",
+      "Fathers pass X to daughters but pass no mitochondria",
+      "Mothers pass neither X nor mitochondria to sons",
+      "Mothers pass mitochondria only to their daughters"
+     ],
+     "answer": "B",
+     "why": "Both are maternal in effect for sons, but a father still gives his daughters an X, while he gives no mitochondria to anyone.",
+     "option_words": [
       8,
-      9
+      9,
+      8,
+      7
+     ]
+    },
+    {
+     "n": 31,
+     "course": "AP Biology",
+     "unit": "Y vs X-linked",
+     "stem": "An affected father passes a trait to every son. How do you tell Y-linked from X-linked recessive?",
+     "options": [
+      "Y-linked affects about half the sons; X-linked recessive affects all",
+      "Y-linked is passed through daughters; X-linked recessive is not",
+      "Y-linked affects all sons; X-linked recessive affects about half",
+      "Y-linked shows in both sexes; X-linked recessive only in males"
+     ],
+     "answer": "C",
+     "why": "An X-linked recessive allele from an affected father goes to daughters, not sons, so all sons affected means Y-linked.",
+     "option_words": [
+      10,
+      9,
+      9,
+      10
+     ]
+    },
+    {
+     "n": 32,
+     "course": "AP Biology",
+     "unit": "Dominant probability",
+     "stem": "An affected heterozygote for an autosomal dominant trait has children with an unaffected partner. What fraction of children are affected?",
+     "options": [
+      "One quarter, because each child inherits one allele from each parent",
+      "All children, because the trait is dominant and never skips",
+      "None, because the unaffected parent masks the allele",
+      "One half, because each child inherits one allele from each parent"
+     ],
+     "answer": "D",
+     "why": "The affected parent has one dominant and one recessive allele, so each child has a ½ chance of inheriting the dominant one.",
+     "option_words": [
+      11,
+      10,
+      8,
+      11
+     ]
+    },
+    {
+     "n": 33,
+     "course": "AP Biology",
+     "unit": "Sex bias reading",
+     "stem": "Females are affected about twice as often as males in a pedigree. Which mode does that suggest?",
+     "options": [
+      "X-linked dominant, because affected fathers reach every daughter",
+      "X-linked recessive, because affected fathers reach every daughter",
+      "Y-linked, because affected fathers reach every daughter",
+      "Autosomal recessive, because affected fathers reach every daughter"
+     ],
+     "answer": "A",
+     "why": "An affected father passes an X-linked dominant allele to all daughters and no sons, which skews the sex ratio toward females.",
+     "option_words": [
+      8,
+      8,
+      7,
+      8
      ]
     }
    ],
@@ -2027,584 +2027,584 @@ module.exports = {
   },
   {
    "set": 4,
-   "generated": "2026-12-07",
+   "generated": "2026-12-09",
    "questions": [
     {
      "n": 1,
      "course": "AP Biology",
-     "unit": "Morgan's organism",
-     "stem": "Which feature made Drosophila useful for Morgan's chromosome studies?",
+     "unit": "Linked genes",
+     "stem": "Linked genes are best described as which of the following?",
      "options": [
-      "Only four chromosome pairs and a two-week generation",
-      "Only four chromosome pairs and a two-year generation",
-      "Forty-six chromosome pairs and a two-week generation",
-      "Four chromosome pairs with no visible mutant phenotypes"
+      "Genes sitting close together on the same chromosome",
+      "Genes on different chromosomes that assort freely",
+      "Alleles at one locus on a pair of homologs",
+      "Genes on the X and Y that pair during meiosis"
      ],
      "answer": "A",
-     "why": "Four pairs are few enough to follow under a microscope, and short generations produce the large families a cross needs.",
+     "why": "Physical proximity on one chromosome is what makes them travel together and depart from independent assortment.",
      "option_words": [
       8,
-      8,
       7,
-      8
+      9,
+      10
      ]
     },
     {
      "n": 2,
      "course": "AP Biology",
-     "unit": "White-eye cross",
-     "stem": "Morgan crossed a white-eyed male with a red-eyed female. What did F2 show?",
+     "unit": "Independent assortment fails",
+     "stem": "Why do linked genes fail to assort independently?",
      "options": [
-      "A 3:1 red to white ratio with white eyes only in females",
-      "A 3:1 red to white ratio with white eyes only in males",
-      "A 1:1 red to white ratio with white eyes only in males",
-      "A 9:3:3:1 ratio with white eyes appearing in both sexes"
+      "The genes are too far apart for crossing over to occur",
+      "The chromosome carrying both is inherited as one unit",
+      "The genes sit on two different homologous chromosomes",
+      "The alleles are identical, so no assortment is possible"
      ],
      "answer": "B",
-     "why": "The ratio was near 3:1, but every white-eyed fly was male, which placed the allele on the X chromosome.",
+     "why": "Independent assortment requires genes on separate chromosomes, but linked genes ride the same chromosome into a gamete.",
      "option_words": [
-      12,
-      12,
-      12,
-      10
+      11,
+      9,
+      8,
+      9
      ]
     },
     {
      "n": 3,
      "course": "AP Biology",
-     "unit": "Wild type",
-     "stem": "In Morgan's flies, the wild type refers to which phenotype?",
+     "unit": "Distance effect",
+     "stem": "As the distance between two linked genes increases, what happens to the crossover chance?",
      "options": [
-      "The mutant phenotype produced by a new laboratory cross",
-      "The phenotype of flies carrying two mutant alleles",
-      "The normal phenotype most common in natural populations",
-      "The phenotype shown only by the male offspring"
+      "It decreases, so recombination frequency falls",
+      "It stays the same, so recombination frequency is fixed",
+      "It increases, so recombination frequency rises",
+      "It becomes zero once the genes pass the centromere"
      ],
      "answer": "C",
-     "why": "Wild type is the reference phenotype, and Morgan's first mutant was white eyes instead of the wild-type red.",
+     "why": "More physical room between two loci means more places a crossover can fall, so they recombine more often.",
      "option_words": [
+      6,
       9,
-      8,
-      8,
-      8
+      6,
+      9
      ]
     },
     {
      "n": 4,
      "course": "AP Biology",
-     "unit": "Sex chromosomes",
-     "stem": "Which chromosome combination produces a human male?",
+     "unit": "Recombinant identification",
+     "stem": "In a testcross for two linked genes, how do you identify the recombinant offspring?",
      "options": [
-      "Two X chromosomes in the same zygote",
-      "One X chromosome and no second sex chromosome",
-      "Two Y chromosomes in the same zygote",
-      "One X chromosome and one Y chromosome"
+      "They are the two most numerous phenotype classes",
+      "They are the classes with the dominant phenotype",
+      "They are the classes with equal numbers of males females",
+      "They are the two least numerous phenotype classes"
      ],
      "answer": "D",
-     "why": "The Y carries SRY, so an XY zygote develops testes; XX zygotes develop ovaries.",
+     "why": "Crossing over is a minority event, so parental combinations dominate and the rare classes are the recombinants.",
      "option_words": [
-      7,
       8,
-      7,
-      7
+      8,
+      10,
+      8
      ]
     },
     {
      "n": 5,
      "course": "AP Biology",
-     "unit": "SRY",
-     "stem": "What does the SRY gene on the Y chromosome do?",
+     "unit": "RF formula",
+     "stem": "Which formula gives recombination frequency?",
      "options": [
-      "It triggers development of the testes in the embryo",
-      "It triggers development of the ovaries in the embryo",
-      "It inactivates one X chromosome in each cell",
-      "It determines the number of X chromosomes inherited"
+      "Recombinants divided by total offspring, times 100",
+      "Parentals divided by total offspring, times 100",
+      "Recombinants divided by parentals, times 100",
+      "Total offspring divided by recombinants, times 100"
      ],
      "answer": "A",
-     "why": "SRY is the sex-determining region: its product starts the pathway to testes, and the rest of male development follows from that.",
+     "why": "RF is the proportion of offspring carrying new allele combinations, expressed as a percentage of all offspring.",
      "option_words": [
-      9,
-      9,
-      8,
-      8
+      7,
+      7,
+      6,
+      7
      ]
     },
     {
      "n": 6,
      "course": "AP Biology",
-     "unit": "X and Y genes",
-     "stem": "How do the gene counts of the human X and Y compare?",
+     "unit": "RF calculation",
+     "stem": "A testcross gives 430, 450, 65 and 55 offspring. What is the recombination frequency?",
      "options": [
-      "The X carries about 78 genes and the Y about 1,100",
-      "The X carries about 1,100 genes and the Y about 78",
-      "The X carries about 1,100 genes and the Y about 1,100",
-      "The X carries about 78 genes and the Y about 78"
+      "Twenty-four percent, because 120 divided by 1,000 is 0.24",
+      "Twelve percent, because 120 divided by 1,000 is 0.12",
+      "Six percent, because 120 divided by 1,000 is 0.06",
+      "Fifty percent, because 120 divided by 1,000 is 0.50"
      ],
      "answer": "B",
-     "why": "The Y is small and gene-poor, which is why most sex-linked traits are X-linked rather than Y-linked.",
+     "why": "The rare classes are 65 and 55, so recombinants total 120 of 1,000, which is 12 percent.",
      "option_words": [
-      11,
-      11,
-      11,
-      11
+      9,
+      9,
+      9,
+      9
      ]
     },
     {
      "n": 7,
      "course": "AP Biology",
-     "unit": "Hemizygous",
-     "stem": "A male is described as hemizygous for X-linked genes. What does that mean?",
+     "unit": "Map unit",
+     "stem": "What does one map unit represent?",
      "options": [
-      "He carries two copies of each gene on the X",
-      "He carries one copy of each gene on both X and Y",
-      "He carries only one copy of each gene on the X",
-      "He carries no copies of the genes found on the X"
+      "Ten percent recombination between two loci",
+      "One crossover in every meiosis that occurs",
+      "One percent recombination between two loci",
+      "One percent of a chromosome's physical length"
      ],
      "answer": "C",
-     "why": "With one X, a single recessive allele has no partner to mask it, so the trait appears far more often in males.",
+     "why": "Map units come from recombination data, so 1 map unit equals a 1 percent recombinant frequency.",
      "option_words": [
-      10,
-      12,
-      11,
-      11
+      6,
+      7,
+      6,
+      7
      ]
     },
     {
      "n": 8,
      "course": "AP Biology",
-     "unit": "X-linked recessive",
-     "stem": "Why are X-linked recessive disorders far more common in males?",
+     "unit": "Map unit conversion",
+     "stem": "A recombination frequency of 18 percent corresponds to which map distance?",
      "options": [
-      "Males need two recessive allele copies to express it",
-      "Males inherit two copies of X from their mothers",
-      "Males inactivate the X chromosome carrying that allele",
-      "Males need only one allele copy to express it"
+      "One point eight map units, from ten percent per unit",
+      "Thirty-six map units, because two chromatids are involved",
+      "Nine map units, because half the chromatids cross over",
+      "Eighteen map units, because one percent is one map unit"
      ],
      "answer": "D",
-     "why": "Females need two copies for the trait, but a male's single X is enough, so one carrier mother can affect half her sons.",
+     "why": "The conversion is direct: 1 percent recombination equals 1 map unit, so 18 percent is 18 map units.",
      "option_words": [
-      9,
-      9,
+      10,
       8,
-      9
-     ]
-    },
-    {
-     "n": 9,
-     "course": "AP Biology",
-     "unit": "Sex-linked transmission",
-     "stem": "A father with an X-linked recessive trait has children. Which is true?",
-     "options": [
-      "All his daughters receive the allele; no son receives it",
-      "All his sons receive the allele; no daughter receives it",
-      "All his sons and daughters receive the allele equally",
-      "Neither sons nor daughters can receive the allele from him"
-     ],
-     "answer": "A",
-     "why": "Daughters get his X, sons get his Y, so an X-linked allele passes from father to daughters and never to sons.",
-     "option_words": [
-      10,
-      10,
       9,
       10
      ]
     },
     {
+     "n": 9,
+     "course": "AP Biology",
+     "unit": "Map unit meaning",
+     "stem": "What do map units actually measure?",
+     "options": [
+      "Relative distance and order along a chromosome",
+      "Exact base-pair distance between two loci",
+      "The number of genes between two loci",
+      "The physical length of the chromosome in microns"
+     ],
+     "answer": "A",
+     "why": "Recombination gives relative spacing, not base pairs, which is why a map unit is a genetic rather than physical unit.",
+     "option_words": [
+      7,
+      6,
+      7,
+      8
+     ]
+    },
+    {
      "n": 10,
      "course": "AP Biology",
-     "unit": "X-linked examples",
-     "stem": "Which trio of disorders is X-linked recessive in humans?",
+     "unit": "Gene order",
+     "stem": "Recombination frequencies are A-B 8 percent, B-C 12 percent and A-C 20 percent. What is the order?",
      "options": [
-      "Color blindness, cystic fibrosis and phenylketonuria",
-      "Color blindness, Duchenne dystrophy and hemophilia",
-      "Hemophilia, Huntington's disease and achondroplasia",
-      "Duchenne muscular dystrophy, albinism and PKU"
+      "A then C then B, with C in the middle",
+      "A then B then C, with B in the middle",
+      "B then A then C, with A in the middle",
+      "C then A then B, with A in the middle"
      ],
      "answer": "B",
-     "why": "The three classic X-linked recessives are color blindness, Duchenne and hemophilia; CF, PKU and albinism are autosomal.",
+     "why": "The two smallest distances share B, and 8 plus 12 equals 20, so B sits between A and C.",
      "option_words": [
-      6,
-      6,
-      5,
-      6
+      10,
+      10,
+      10,
+      10
      ]
     },
     {
      "n": 11,
      "course": "AP Biology",
-     "unit": "Barr body",
-     "stem": "A Barr body in a female cell is which of the following?",
+     "unit": "Gene order logic",
+     "stem": "When ordering three genes, which pair should be farthest apart?",
      "options": [
-      "A condensed, inactivated Y chromosome",
-      "A duplicated, active X chromosome",
-      "A condensed, inactivated X chromosome",
-      "A duplicated, active autosome pair"
+      "The two genes closest to the centromere, whatever their distance",
+      "The two genes that are both dominant in the cross",
+      "The two outside genes, whose distance is roughly the sum",
+      "The two genes with the lowest recombination frequency"
      ],
      "answer": "C",
-     "why": "One X is shut down in each female cell and condenses into a Barr body, which balances X gene dosage with males.",
+     "why": "The outside pair spans the other two, so its recombination frequency is the largest of the three pairwise values.",
      "option_words": [
-      5,
-      5,
-      5,
-      5
+      10,
+      10,
+      10,
+      8
      ]
     },
     {
      "n": 12,
      "course": "AP Biology",
-     "unit": "X inactivation",
-     "stem": "A female heterozygous for an X-linked gene is best described as which of the following?",
+     "unit": "Ordering rule",
+     "stem": "Two pairwise distances add up to the third. What does that tell you?",
      "options": [
-      "A homozygote, because both X chromosomes stay active",
-      "A hemizygote, because one X chromosome is missing",
-      "A blend, because both alleles act in every single cell",
-      "A mosaic, because different cells express different alleles"
+      "The middle gene is absent from both smaller distances",
+      "The three genes sit on three different chromosomes",
+      "The largest distance must be wrong and should be discarded",
+      "The middle gene is shared by both smaller distances"
      ],
      "answer": "D",
-     "why": "Inactivation is random per cell, so patches of tissue express one allele and other patches express the other allele.",
+     "why": "Additivity is the signature of a linear order, and the gene appearing in both small distances is the one in the middle.",
      "option_words": [
-      8,
+      9,
       8,
       10,
-      8
+      9
      ]
     },
     {
      "n": 13,
      "course": "AP Biology",
-     "unit": "Tortoiseshell",
-     "stem": "Why does a tortoiseshell cat show patches of orange and black fur?",
+     "unit": "Fifty percent ceiling",
+     "stem": "A recombination frequency of 50 percent between two genes means which of the following?",
      "options": [
-      "Random X inactivation leaves different alleles active in patches",
-      "Both alleles are expressed together in every single hair",
-      "The cat carries an extra chromosome producing both colors",
-      "The cat is a mosaic of two separate embryos that fused"
+      "The genes behave as if they were on separate chromosomes",
+      "The genes are extremely close on the same chromosome",
+      "The genes cannot recombine during meiosis at all",
+      "The genes must be on the same chromosome but inverted"
      ],
      "answer": "A",
-     "why": "The coat alleles are on the X, so each patch of skin reflects whichever X stayed active in the cells that formed it.",
+     "why": "Fifty percent is what independent assortment produces, so at that value linkage is genetically invisible.",
      "option_words": [
+      10,
       9,
-      9,
-      9,
-      11
+      8,
+      10
      ]
     },
     {
      "n": 14,
      "course": "AP Biology",
-     "unit": "Linked genes",
-     "stem": "Linked genes are best described as which of the following?",
+     "unit": "Double crossovers",
+     "stem": "Why can recombination frequency underestimate the distance between two distant genes?",
      "options": [
-      "Genes on different chromosomes that assort freely",
-      "Genes close together on the same chromosome",
-      "Genes at the same locus on homologous chromosomes",
-      "Genes on the sex chromosomes that pair in meiosis"
+      "Double crossovers create extra recombinant classes and inflate the count",
+      "Double crossovers restore the parental combination and go uncounted",
+      "Crossing over cannot occur between genes far apart on a chromosome",
+      "Distant genes are protected from crossing over by the centromere"
      ],
      "answer": "B",
-     "why": "Physical proximity on one chromosome makes linked genes travel together, which is why they depart from independent assortment.",
+     "why": "Two crossovers between the same pair put the original alleles back together, so those offspring look parental.",
      "option_words": [
-      7,
-      7,
-      8,
-      9
+      10,
+      9,
+      11,
+      10
      ]
     },
     {
      "n": 15,
      "course": "AP Biology",
-     "unit": "Morgan's testcross",
-     "stem": "Morgan's testcross gave 965, 944, 206 and 185. What did the two large classes show?",
+     "unit": "Crossing over site",
+     "stem": "Where and when does crossing over occur?",
      "options": [
-      "Recombinant combinations were inherited together far more often",
-      "All four combinations appeared in equal expected numbers",
-      "Parental combinations were inherited together far more often",
-      "The genes were on different chromosomes and assorted freely"
+      "Prophase II, between sister chromatids of one chromosome",
+      "Metaphase I, between homologous chromosomes at the plate",
+      "Prophase I, between non-sister chromatids of homologs",
+      "Anaphase II, between chromatids moving to opposite poles"
      ],
      "answer": "C",
-     "why": "The two large classes are the parental types, and the excess of parental types is the signature of linkage.",
+     "why": "Crossing over happens at chiasmata during synapsis in prophase I, exchanging segments between non-sister chromatids.",
      "option_words": [
       8,
       8,
-      8,
-      9
+      7,
+      8
      ]
     },
     {
      "n": 16,
      "course": "AP Biology",
-     "unit": "Recombination frequency",
-     "stem": "How is recombination frequency calculated?",
+     "unit": "Testcross use",
+     "stem": "Why is a testcross used to measure recombination frequency?",
      "options": [
-      "Recombinants divided by parentals, then times 100",
-      "Parentals divided by total offspring, then times 100",
-      "Total offspring divided by recombinants, then times 100",
-      "Recombinants divided by total offspring, then times 100"
+      "The recessive parent contributes dominant alleles that mask the offspring",
+      "It doubles the number of recombinants so the frequency is easier",
+      "It prevents crossing over from occurring during meiosis",
+      "The recessive parent contributes only recessive alleles, so phenotypes reveal gametes"
      ],
      "answer": "D",
-     "why": "It is the proportion of offspring with new allele combinations, so 206 out of 1,195 gives about 17 percent.",
+     "why": "With a homozygous recessive partner, each offspring's phenotype directly reports the gamete from the heterozygous parent.",
      "option_words": [
-      7,
+      10,
+      11,
       8,
-      8,
-      8
+      11
      ]
     },
     {
      "n": 17,
      "course": "AP Biology",
-     "unit": "Fifty percent",
-     "stem": "A recombination frequency of 50 percent between two genes means which of the following?",
+     "unit": "Recombinant rarity",
+     "stem": "Why are recombinant offspring a minority in a cross between linked genes?",
      "options": [
-      "The genes behave as if they were on different chromosomes",
-      "The genes are extremely close on the same chromosome",
-      "The genes are alleles at one locus on one chromosome",
-      "The genes cannot recombine at all during any meiosis"
+      "A crossover must fall between the two loci to separate them",
+      "Crossing over happens in every meiosis between the loci",
+      "Recombinant gametes are produced but cannot be fertilized",
+      "Recombinant offspring die before they can be counted"
      ],
      "answer": "A",
-     "why": "Fifty percent is the independent-assortment ceiling, so at that value linkage is genetically invisible.",
+     "why": "Only meioses with a crossover in that interval produce recombinants, so the class stays small when the genes are close.",
      "option_words": [
-      10,
+      11,
       9,
-      10,
-      9
+      8,
+      8
      ]
     },
     {
      "n": 18,
      "course": "AP Biology",
-     "unit": "Map unit",
-     "stem": "One map unit in a linkage map corresponds to which value?",
+     "unit": "Sordaria spores",
+     "stem": "How does one Sordaria ascus come to hold eight spores?",
      "options": [
-      "Ten percent recombination frequency between two loci",
-      "One percent recombination frequency between two loci",
-      "One percent of the chromosome's total physical length",
-      "One crossover event in every single meiosis that occurs"
+      "Two mitoses give eight nuclei after the zygote forms",
+      "Meiosis gives four nuclei, then one mitosis doubles them",
+      "Meiosis gives eight nuclei with no mitosis involved",
+      "Two meioses give eight nuclei inside the ascus"
      ],
      "answer": "B",
-     "why": "Map units are defined from recombination data, so 1 cM equals a 1 percent recombinant frequency.",
+     "why": "The zygote undergoes meiosis to four haploid nuclei, and a single mitotic division produces the eight ascospores.",
      "option_words": [
-      7,
-      7,
+      9,
+      9,
       8,
-      9
+      8
      ]
     },
     {
      "n": 19,
      "course": "AP Biology",
-     "unit": "Gene order",
-     "stem": "Recombination frequencies are A-B 12 percent, B-C 5 percent and A-C 17 percent. What is the order?",
+     "unit": "Sordaria 4:4",
+     "stem": "An ascus shows four spores of one color followed by four of the other. What does this mean?",
      "options": [
-      "A then C then B, with C in the middle of the map",
-      "B then A then C, with A in the middle of the map",
-      "A then B then C, with B in the middle of the map",
-      "C then A then B, with A in the middle of the map"
+      "Crossing over occurred between the gene and the centromere",
+      "Two crossovers occurred between the gene and the centromere",
+      "No crossing over occurred between the gene and the centromere",
+      "The gene is located on a different chromosome from the centromere"
      ],
      "answer": "C",
-     "why": "The two shortest distances are the adjacent pairs, so B sits between A and C and 12 plus 5 matches the 17 observed.",
+     "why": "The alleles separated at the first division, so the two blocks stayed intact, which is first-division segregation.",
      "option_words": [
-      13,
-      13,
-      13,
-      13
+      9,
+      9,
+      10,
+      11
      ]
     },
     {
      "n": 20,
      "course": "AP Biology",
-     "unit": "Far apart genes",
-     "stem": "Two genes far apart on the same chromosome show about 50 percent recombination. Why?",
+     "unit": "Sordaria 2:2:2:2",
+     "stem": "An ascus shows pairs in the pattern 2:2:2:2. What does this indicate?",
      "options": [
-      "No crossovers can occur between genes that are far apart",
-      "The genes must actually sit on two different chromosomes",
-      "The chromosome is too short for the spindle to attach",
-      "Multiple crossovers between them cancel out the parental excess"
+      "No crossing over occurred, giving first-division segregation",
+      "The spores were rearranged by the mitotic division",
+      "The gene is not linked to its centromere",
+      "Crossing over occurred, so segregation is second division"
      ],
      "answer": "D",
-     "why": "Double crossovers restore parental combinations, so the observed recombinant frequency saturates near 50 percent.",
+     "why": "Alternating pairs mean the alleles did not separate until meiosis II, which only happens when a crossover split them.",
      "option_words": [
-      10,
-      9,
-      10,
-      9
+      7,
+      8,
+      8,
+      8
      ]
     },
     {
      "n": 21,
      "course": "AP Biology",
-     "unit": "Crossing over",
-     "stem": "How does crossing over create recombinant chromosomes?",
+     "unit": "Sordaria 2:4:2",
+     "stem": "An ascus shows the pattern 2:4:2. What is the correct conclusion?",
      "options": [
-      "It exchanges corresponding segments between two non-sister chromatids",
-      "It duplicates a segment within a single chromatid",
-      "It deletes a segment from each of two homologs",
-      "It separates sister chromatids before the first division"
+      "Crossing over occurred, so this counts as second-division segregation",
+      "No crossing over occurred, so this counts as first-division segregation",
+      "The ascus contains eight spores from two separate meioses",
+      "The spore-color gene is on the same chromosome as the mating type"
      ],
      "answer": "A",
-     "why": "Crossing over is a reciprocal swap at a chiasma, which puts alleles from one homolog onto the other.",
+     "why": "The central block of four is the product of a crossover, so this ascus is scored with the second-division class.",
      "option_words": [
-      8,
-      8,
       9,
-      8
+      10,
+      9,
+      12
      ]
     },
     {
      "n": 22,
      "course": "AP Biology",
-     "unit": "Parental types",
-     "stem": "In a testcross, parental types are which offspring?",
+     "unit": "Segregation terms",
+     "stem": "Which pair of terms matches first-division and second-division segregation?",
      "options": [
-      "Offspring whose phenotype combination is entirely new",
-      "Offspring whose phenotype combination matches a parent",
-      "Offspring produced by crossing over during meiosis",
-      "Offspring that carry two copies of one chromosome"
+      "4:4 is second division; 2:2:2:2 and 2:4:2 are first division",
+      "4:4 is first division; 2:2:2:2 and 2:4:2 are second division",
+      "4:4 and 2:4:2 are first division; 2:2:2:2 is second division",
+      "2:2:2:2 is first division; 4:4 and 2:4:2 are second division"
      ],
      "answer": "B",
-     "why": "Parental types keep the original allele combinations; the new combinations are the recombinants produced by crossing over.",
+     "why": "The clean 4:4 block means the alleles parted at meiosis I, while any split pattern means they parted at meiosis II.",
      "option_words": [
-      7,
-      7,
-      7,
-      8
+      10,
+      10,
+      10,
+      10
      ]
     },
     {
      "n": 23,
      "course": "AP Biology",
-     "unit": "Linkage map",
-     "stem": "A linkage map is best described as which of the following?",
+     "unit": "Centromere distance formula",
+     "stem": "Which formula gives the distance from a spore-color gene to its centromere?",
      "options": [
-      "A photograph of stained chromosomes arranged by size",
-      "A list of phenotypes observed in a family pedigree",
-      "An ordered list of loci based on recombination frequencies",
-      "A count of the genes present on each chromosome"
+      "Second-division asci divided by total asci, times 100",
+      "Half of first-division asci divided by total asci, times 100",
+      "Half of second-division asci divided by total asci, times 100",
+      "First-division asci divided by total asci, times 100"
      ],
      "answer": "C",
-     "why": "Linkage maps give relative order and distance from crossover data, not the physical position in base pairs.",
+     "why": "Only half the products of a crossover are recombinant, so the second-division fraction is halved before converting.",
      "option_words": [
       8,
-      9,
-      9,
-      9
+      10,
+      10,
+      8
      ]
     },
     {
      "n": 24,
      "course": "AP Biology",
-     "unit": "Sturtevant",
-     "stem": "What did Sturtevant contribute to genetics?",
+     "unit": "Centromere calculation",
+     "stem": "Of 200 asci, 64 show second-division segregation. What is the gene-to-centromere distance?",
      "options": [
-      "He discovered that genes sit on chromosomes using fruit flies",
-      "He established that DNA is the hereditary material",
-      "He showed that alleles separate during gamete formation",
-      "He built the first genetic map using recombination frequencies"
+      "Thirty-two map units, from 64 over 200",
+      "Sixty-four map units, from half of 64 over 200",
+      "Eight map units, from half of 64 over 200",
+      "Sixteen map units, from half of 64 over 200"
      ],
      "answer": "D",
-     "why": "Sturtevant turned Morgan's linkage data into ordered maps, reasoning that distance predicts crossover frequency.",
+     "why": "64/200 = 0.32, and halving gives 0.16, which is 16 percent recombination and therefore 16 map units.",
      "option_words": [
-      10,
-      8,
-      8,
+      7,
+      9,
+      9,
       9
      ]
     },
     {
      "n": 25,
      "course": "AP Biology",
-     "unit": "Linkage groups",
-     "stem": "Drosophila genes fell into four linkage groups, matching its four chromosomes. Why was this important?",
+     "unit": "Why the half",
+     "stem": "Why is the second-division fraction halved when computing centromere distance?",
      "options": [
-      "It independently supported genes being located on chromosomes",
-      "It showed genes could not be located on chromosomes",
-      "It proved that all four chromosomes carry identical genes",
-      "It showed that recombination occurs only between homologs"
+      "Only two of the four chromatids take part in a crossover",
+      "Only one of the four chromatids takes part in a crossover",
+      "All four chromatids take part, but only two are counted",
+      "The mitotic division removes half the recombinant spores"
      ],
      "answer": "A",
-     "why": "A one-to-one match between linkage groups and chromosomes is exactly what the chromosome theory predicts.",
+     "why": "A crossover involves two non-sister chromatids, so half of its products are non-recombinant and the raw fraction overstates distance.",
      "option_words": [
-      8,
-      9,
-      9,
+      11,
+      11,
+      10,
       8
      ]
     },
     {
      "n": 26,
      "course": "AP Biology",
-     "unit": "X-linked dominant",
-     "stem": "An affected father has an X-linked dominant trait. Which children are affected?",
+     "unit": "Sordaria lifecycle",
+     "stem": "What is the correct order of events in Sordaria?",
      "options": [
-      "All sons but no daughters, because sons receive his X",
-      "All daughters but no sons, because sons receive his Y",
-      "Half the daughters and half the sons, at random",
-      "Neither daughters nor sons, because the allele is recessive"
+      "Zygote, mitosis, meiosis with crossing over, eight ascospores",
+      "Zygote, meiosis with crossing over, mitosis, eight ascospores",
+      "Meiosis, fertilization, mitosis, four ascospores",
+      "Mitosis, zygote formation, meiosis, eight ascospores"
      ],
      "answer": "B",
-     "why": "An X-linked dominant allele on his only X goes to every daughter, while sons receive the unaffected Y.",
+     "why": "The diploid zygote is the only diploid stage: meiosis follows at once, then one mitosis doubles four nuclei to eight spores.",
      "option_words": [
-      10,
-      10,
-      9,
-      9
+      8,
+      8,
+      5,
+      6
      ]
     },
     {
      "n": 27,
      "course": "AP Biology",
-     "unit": "Carrier mother",
-     "stem": "A carrier mother and an unaffected father have sons. What fraction of sons are affected by an X-linked recessive trait?",
+     "unit": "Which chromatids",
+     "stem": "How does an ascus pattern tell you which chromatids crossed over?",
      "options": [
-      "One quarter, because half the sons inherit the recessive X",
-      "All sons, because the mother carries the allele",
-      "One half, because half the sons inherit the recessive X",
-      "No sons, because the father is unaffected by the trait"
+      "The number of spores records how many crossovers occurred",
+      "The ascus length records the distance to the centromere",
+      "The spore color order records where the allele blocks separated",
+      "The spore size records which parent contributed the allele"
      ],
      "answer": "C",
-     "why": "Each son takes one of the mother's two X chromosomes, so half receive the allele and show the trait.",
+     "why": "Because spores keep their positions, a split pattern shows that two of four chromatids exchanged segments before meiosis II.",
      "option_words": [
+      9,
+      9,
       10,
-      8,
-      10,
-      10
+      9
      ]
     },
     {
      "n": 28,
      "course": "AP Biology",
-     "unit": "Color blindness cross",
-     "stem": "A color-blind man marries a homozygous normal-vision woman. What do their children show?",
+     "unit": "More second division",
+     "stem": "One gene shows 40 percent second-division asci and another shows 10 percent. What follows?",
      "options": [
-      "All sons are affected and all daughters are carriers",
-      "Half the sons are affected and half the daughters are carriers",
-      "All children are affected because the father is affected",
-      "No affected children, but every daughter is a carrier"
+      "The first gene is closer to its centromere than the second",
+      "Both genes are equally distant from their centromeres",
+      "The first gene is not linked to any centromere at all",
+      "The first gene is farther from its centromere than the second"
      ],
      "answer": "D",
-     "why": "Sons get his Y and a normal X from mother, while daughters get his affected X and a normal X from mother.",
+     "why": "Second-division segregation rises with the distance between the gene and the centromere, so 40 percent means farther away.",
      "option_words": [
-      9,
       11,
-      9,
-      9
+      8,
+      11,
+      11
      ]
     },
     {
      "n": 29,
      "course": "AP Biology",
-     "unit": "Y-linked traits",
-     "stem": "Why are Y-linked traits seen only in males?",
+     "unit": "Near centromere",
+     "stem": "A gene sits very close to its centromere. What ascus pattern should dominate?",
      "options": [
-      "Only males carry a Y chromosome to pass along",
-      "Only males express genes located on the X chromosome",
-      "The Y chromosome is inactivated in every female cell",
-      "The Y carries no genes that affect any phenotype"
+      "Mostly 4:4 asci, because crossovers rarely fall in that interval",
+      "Mostly 2:2:2:2 asci, because crossovers often fall in that interval",
+      "Equal numbers of 4:4 and 2:4:2 asci, at random",
+      "No asci can form, because the gene cannot recombine"
      ],
      "answer": "A",
-     "why": "The Y passes from father to son, so a Y-linked allele never enters a female lineage.",
+     "why": "With almost no distance between the gene and the centromere, a crossover rarely separates them, so first-division segregation dominates.",
      "option_words": [
-      9,
-      9,
+      10,
+      10,
       9,
       9
      ]
@@ -2612,81 +2612,81 @@ module.exports = {
     {
      "n": 30,
      "course": "AP Biology",
-     "unit": "Assortment vs linkage",
-     "stem": "Which statement contrasts independent assortment with linkage correctly?",
+     "unit": "RF ceiling logic",
+     "stem": "Why can recombination frequency never exceed 50 percent for two linked genes?",
      "options": [
-      "Unlinked genes recombine below 50 percent; linked genes at it",
-      "Unlinked genes recombine at 50 percent; linked genes below it",
-      "Both unlinked and linked genes recombine at 50 percent",
-      "Neither unlinked nor linked genes ever recombine at all"
+      "Beyond that value the genes must be on separate chromosomes",
+      "Beyond that value the genes are indistinguishable from unlinked genes",
+      "Beyond that value crossing over stops occurring entirely",
+      "Beyond that value the genes are too close to recombine"
      ],
      "answer": "B",
-     "why": "Independent assortment gives the 50 percent ceiling, and linkage pulls the observed value below that ceiling.",
+     "why": "Fifty percent is the random maximum produced by independent assortment, so any higher value is not measurable as linkage.",
      "option_words": [
       10,
       10,
-      9,
-      9
-     ]
-    },
-    {
-     "n": 31,
-     "course": "AP Biology",
-     "unit": "Double crossovers",
-     "stem": "Why can recombination frequency underestimate the true distance between distant genes?",
-     "options": [
-      "Odd numbers of crossovers restore the parental combination",
-      "Crossing over cannot occur between distant loci at all",
-      "Even numbers of crossovers restore the parental combination",
-      "Distant genes are protected from crossing over by the centromere"
-     ],
-     "answer": "C",
-     "why": "A double crossover puts the original alleles back together, so those offspring look parental and go uncounted as recombinants.",
-     "option_words": [
-      8,
-      9,
       8,
       10
      ]
     },
     {
+     "n": 31,
+     "course": "AP Biology",
+     "unit": "Linked versus unlinked",
+     "stem": "Two genes on different chromosomes give what recombination frequency?",
+     "options": [
+      "Twenty-five percent, because there are four gamete types",
+      "Zero percent, because they never recombine together",
+      "Fifty percent, because they assort independently",
+      "One hundred percent, because all gametes are recombinant"
+     ],
+     "answer": "C",
+     "why": "Genes on separate chromosomes produce parental and recombinant classes in equal proportions, which is 50 percent.",
+     "option_words": [
+      8,
+      7,
+      6,
+      8
+     ]
+    },
+    {
      "n": 32,
      "course": "AP Biology",
-     "unit": "Recombination ceiling",
-     "stem": "Why can the observed recombination frequency between two linked genes never exceed 50 percent?",
+     "unit": "Distant linkage",
+     "stem": "Two genes on the same chromosome are very far apart. What is observed?",
      "options": [
-      "At that point all the gametes are recombinant, the random maximum",
-      "At that point no gametes are recombinant, the random minimum",
-      "At that point the genes are physically joined at one centromere",
-      "At that point half the gametes are recombinant, the random maximum"
+      "A recombination frequency near 0 percent, as if identical",
+      "A recombination frequency above 50 percent, as if unlinked",
+      "A recombination frequency that varies with the sex of the parent",
+      "A recombination frequency near 50 percent, as if unlinked"
      ],
      "answer": "D",
-     "why": "Fifty percent is what independent assortment produces, so a value above it would be indistinguishable from no linkage.",
+     "why": "Multiple crossovers scramble the combinations, so distant linked genes saturate near the independent assortment value.",
      "option_words": [
+      9,
+      9,
       11,
-      10,
-      11,
-      11
+      9
      ]
     },
     {
      "n": 33,
      "course": "AP Biology",
-     "unit": "Drosophila chromosomes",
-     "stem": "How many chromosome pairs does Drosophila melanogaster have?",
+     "unit": "Map construction",
+     "stem": "You have A-B 10, B-C 4 and A-C 14 map units. Which map is correct?",
      "options": [
-      "Four pairs, which is why four linkage groups appear",
-      "Two pairs, which is why four linkage groups appear",
-      "Eight pairs, which is why four linkage groups appear",
-      "Twenty-three pairs, matching the human chromosome count"
+      "A at 0, B at 10 and C at 14 map units",
+      "A at 0, C at 10 and B at 14 map units",
+      "B at 0, A at 10 and C at 14 map units",
+      "C at 0, B at 10 and A at 14 map units"
      ],
      "answer": "A",
-     "why": "The fly has four pairs, so Morgan and Sturtevant expected four linkage groups and found exactly that.",
+     "why": "The order is A-B-C from the additivity, so B sits 10 units from A and C sits 4 beyond B, at 14.",
      "option_words": [
-      9,
-      9,
-      9,
-      7
+      12,
+      12,
+      12,
+      12
      ]
     }
    ],
@@ -2699,441 +2699,461 @@ module.exports = {
   },
   {
    "set": 5,
-   "generated": "2026-12-07",
+   "generated": "2026-12-09",
    "questions": [
     {
      "n": 1,
      "course": "AP Biology",
-     "unit": "Pedigree symbols",
-     "stem": "In a pedigree, a shaded square represents which individual?",
+     "unit": "Anaphase I nondisjunction",
+     "stem": "Nondisjunction happens in anaphase I. What gametes come from that meiosis?",
      "options": [
-      "An affected male in the family being traced",
-      "An affected female in the family being traced",
-      "An unaffected male in the family being traced",
-      "An unaffected female in the family being traced"
+      "Two with an extra chromosome and two missing one",
+      "Four gametes each carrying one extra chromosome copy",
+      "Four gametes each missing one chromosome copy",
+      "Two normal gametes and two with an extra chromosome"
      ],
      "answer": "A",
-     "why": "Squares are males and shading marks the trait, so a shaded square is an affected male.",
+     "why": "Both homologs go to one pole, so after meiosis II the products are two n+1 and two n-1 gametes.",
      "option_words": [
+      9,
       8,
-      8,
-      8,
-      8
+      7,
+      9
      ]
     },
     {
      "n": 2,
      "course": "AP Biology",
-     "unit": "Pedigree reasoning",
-     "stem": "Unaffected parents have an affected child. What must be true?",
+     "unit": "Anaphase II nondisjunction",
+     "stem": "Nondisjunction happens in anaphase II of one meiosis. What gametes result?",
      "options": [
-      "The trait is dominant and both parents are carriers",
-      "The trait is recessive and both parents are carriers",
-      "The trait is dominant and one parent is affected",
-      "The trait is X-linked dominant in the mother"
+      "Two with an extra chromosome and two missing one",
+      "Two normal, one with an extra and one missing",
+      "Four gametes each carrying one extra chromosome copy",
+      "Four gametes each missing one chromosome copy"
      ],
      "answer": "B",
-     "why": "A dominant trait cannot skip a generation, so an affected child of unaffected parents requires two hidden recessive alleles.",
+     "why": "Only the affected sister pair misbehaves, so two products are normal and the other two are n+1 and n-1.",
      "option_words": [
       9,
       9,
-      9,
-      8
+      8,
+      7
      ]
     },
     {
      "n": 3,
      "course": "AP Biology",
-     "unit": "Pedigree reasoning",
-     "stem": "Every affected person in a pedigree has an affected parent. Which pattern fits best?",
+     "unit": "Comparing divisions",
+     "stem": "How do gamete counts distinguish anaphase I from anaphase II nondisjunction?",
      "options": [
-      "A recessive trait, because it appears in every generation",
-      "An X-linked recessive trait carried by unaffected mothers",
-      "A dominant trait, because it appears in every generation",
-      "A polygenic trait controlled by many separate genes"
+      "Anaphase I gives two abnormal gametes; anaphase II gives four",
+      "Both divisions give four abnormal gametes, so counts cannot tell",
+      "Anaphase I gives four abnormal gametes; anaphase II gives two",
+      "Anaphase I gives only n+1 gametes; anaphase II gives only n-1"
      ],
      "answer": "C",
-     "why": "Vertical transmission through every generation is the signature of a dominant allele, since it never skips.",
+     "why": "Meiosis I nondisjunction ruins both products of that division, while meiosis II affects only one of the two cells.",
      "option_words": [
-      9,
-      8,
-      9,
-      8
+      10,
+      10,
+      10,
+      11
      ]
     },
     {
      "n": 4,
      "course": "AP Biology",
-     "unit": "X-linked dominant",
-     "stem": "An affected father has only affected daughters and no affected sons. Which pattern fits?",
+     "unit": "Forty-five chromosomes",
+     "stem": "A zygote has 45 chromosomes. What produced it?",
      "options": [
-      "X-linked recessive, because he gives his X to daughters only",
-      "Autosomal dominant, because he gives his X to daughters only",
-      "Autosomal recessive, because he gives his X to daughters only",
-      "X-linked dominant, because he gives his X to daughters only"
+      "A gamete with one extra chromosome fused with a normal gamete",
+      "Two gametes each missing one chromosome fused together",
+      "A zygote lost a chromosome during its first mitosis",
+      "A gamete missing one chromosome fused with a normal gamete"
      ],
      "answer": "D",
-     "why": "A dominant allele on his single X reaches every daughter and no son, which is a distinctive X-linked dominant signature.",
+     "why": "A 22-chromosome gamete plus a normal 23-chromosome gamete gives 45, which is a monosomy.",
      "option_words": [
-      10,
-      10,
-      10,
+      11,
+      8,
+      9,
       10
      ]
     },
     {
      "n": 5,
      "course": "AP Biology",
-     "unit": "X-linked recessive",
-     "stem": "In a pedigree, only males are affected and no affected male has an affected son. Which pattern fits?",
+     "unit": "Forty-seven chromosomes",
+     "stem": "A zygote has 47 chromosomes with three copies of one chromosome. What produced it?",
      "options": [
-      "X-linked recessive, with carrier mothers transmitting the allele",
-      "X-linked dominant, with carrier mothers transmitting the allele",
-      "Autosomal dominant, with carrier mothers transmitting the allele",
-      "Autosomal recessive, with carrier fathers transmitting the allele"
+      "An n+1 gamete fused with a normal n gamete",
+      "An n-1 gamete fused with a normal n gamete",
+      "Two normal gametes fused and then lost a chromosome",
+      "An n+1 gamete fused with another n+1 gamete"
      ],
      "answer": "A",
-     "why": "Males pass Y to sons, so an X-linked allele never travels father to son; it arrives through carrier mothers.",
+     "why": "One extra chromosome in a gamete gives a trisomic zygote, which is the usual route to trisomy 21.",
      "option_words": [
-      8,
-      8,
-      8,
+      9,
+      9,
+      9,
       8
      ]
     },
     {
      "n": 6,
      "course": "AP Biology",
-     "unit": "Allele source",
-     "stem": "An affected son inherits an X-linked recessive allele from which parent?",
+     "unit": "Turner",
+     "stem": "Which karyotype describes Turner syndrome?",
      "options": [
-      "His father, because his X chromosome comes from him",
-      "His mother, because his X chromosome comes from her",
-      "Either parent, because both contribute an X chromosome",
-      "Neither parent, because the allele arose by new mutation"
+      "XXY, a male with an extra sex chromosome",
+      "X0, a female missing one sex chromosome",
+      "XXX, a female with an extra sex chromosome",
+      "XYY, a male with an extra Y chromosome"
      ],
      "answer": "B",
-     "why": "A son receives Y from his father and X from his mother, so an X-linked allele always traces to the maternal line.",
+     "why": "Turner is 45 chromosomes with a single X, and it is the only human monosomy that survives to birth.",
      "option_words": [
-      9,
-      9,
       8,
-      9
+      7,
+      8,
+      8
      ]
     },
     {
      "n": 7,
      "course": "AP Biology",
-     "unit": "Carrier notation",
-     "stem": "How is a carrier female usually marked in a pedigree?",
+     "unit": "Klinefelter",
+     "stem": "Which karyotype describes Klinefelter syndrome?",
      "options": [
-      "A fully shaded circle, showing two recessive alleles",
-      "A half-shaded square, showing one recessive allele",
-      "A half-shaded circle, showing one recessive allele",
-      "An open circle showing no recessive allele"
+      "X0, a female missing one sex chromosome",
+      "XXX, a female with an extra X chromosome",
+      "XXY, a male with an extra X chromosome",
+      "XYY, a male with an extra Y chromosome"
      ],
      "answer": "C",
-     "why": "A half-filled symbol records a known heterozygote, which keeps the genotype information visible without calling her affected.",
+     "why": "An extra X in a male is Klinefelter, 47 chromosomes, and the course notes it has no well-defined syndrome.",
      "option_words": [
-      8,
       7,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 8,
-     "course": "AP Biology",
-     "unit": "Carrier probability",
-     "stem": "Two carriers of a recessive disorder have a child. What is the chance the child is affected?",
-     "options": [
-      "One half, because only the homozygous recessive class shows it",
-      "Three quarters, because only the homozygous recessive class shows it",
-      "Zero, because both parents are phenotypically normal themselves",
-      "One quarter, because only the homozygous recessive class shows it"
-     ],
-     "answer": "D",
-     "why": "Aa x Aa gives 1/4 aa, and only that class has no dominant allele to prevent the disorder.",
-     "option_words": [
-      10,
-      10,
-      8,
-      10
-     ]
-    },
-    {
-     "n": 9,
-     "course": "AP Biology",
-     "unit": "Pedigree probability",
-     "stem": "Two carriers plan two children. What is the chance both are affected?",
-     "options": [
-      "One sixteenth, because the two conceptions are independent",
-      "One eighth, because the two conceptions are independent",
-      "One quarter, because the two conceptions are independent",
-      "One half, because the two conceptions are independent"
-     ],
-     "answer": "A",
-     "why": "Each child has a 1/4 chance and one child's genotype does not affect the other, so the joint chance is 1/16.",
-     "option_words": [
-      8,
       8,
       8,
       8
      ]
     },
     {
+     "n": 8,
+     "course": "AP Biology",
+     "unit": "Trisomy 21",
+     "stem": "How many chromosomes does a person with Down syndrome have?",
+     "options": [
+      "Forty-five, with one copy of chromosome 21",
+      "Forty-six, with two copies of chromosome 21",
+      "Sixty-nine, with three complete chromosome sets",
+      "Forty-seven, with three copies of chromosome 21"
+     ],
+     "answer": "D",
+     "why": "Trisomy 21 is one extra chromosome rather than an extra whole set, so the count is 47.",
+     "option_words": [
+      7,
+      7,
+      6,
+      7
+     ]
+    },
+    {
+     "n": 9,
+     "course": "AP Biology",
+     "unit": "Karyotype sex",
+     "stem": "How do you read biological sex from a karyotype?",
+     "options": [
+      "Look at the sex chromosomes: XX is female and XY male",
+      "Count the total chromosomes: 46 is female and 47 male",
+      "Look at chromosome 21: two copies is male and three female",
+      "Count the autosomes: 22 pairs is male and 23 female"
+     ],
+     "answer": "A",
+     "why": "Sex is read from the sex chromosome pair, while total count and the autosomes reveal aneuploidies.",
+     "option_words": [
+      11,
+      10,
+      11,
+      10
+     ]
+    },
+    {
      "n": 10,
      "course": "AP Biology",
-     "unit": "Pedigree probability",
-     "stem": "If two carriers have two children, what is the probability neither is affected?",
+     "unit": "Aneuploidy",
+     "stem": "What is the difference between aneuploidy and polyploidy?",
      "options": [
-      "Seven sixteenths, from three quarters times three quarters",
-      "Nine sixteenths, from three quarters times three quarters",
-      "Three quarters, from three quarters times three quarters",
-      "One sixteenth, from three quarters times three quarters"
+      "Aneuploidy is extra whole sets; polyploidy is one extra chromosome",
+      "Aneuploidy is one extra or missing chromosome; polyploidy adds sets",
+      "Aneuploidy occurs only in plants; polyploidy only in animals",
+      "Aneuploidy is always lethal; polyploidy is always viable"
      ],
      "answer": "B",
-     "why": "P(no affected child) is (3/4)^2 = 9/16, so at least one affected is the complement, 7/16.",
+     "why": "Aneuploidy changes a single chromosome count, 2n±1, while polyploidy multiplies the whole set to 3n or 4n.",
      "option_words": [
-      8,
-      8,
-      8,
+      10,
+      10,
+      9,
       8
      ]
     },
     {
      "n": 11,
      "course": "AP Biology",
-     "unit": "Nondisjunction",
-     "stem": "Which phrase defines nondisjunction?",
+     "unit": "Monosomy",
+     "stem": "A zygote has only one copy of a chromosome instead of two. What is this called?",
      "options": [
-      "Failure of chromosomes to replicate before meiosis begins",
-      "Failure of the nuclear envelope to break down in prophase",
-      "Failure of chromosomes or chromatids to separate in meiosis",
-      "Failure of crossing over to occur between the homologs"
+      "Trisomy, written 2n minus one",
+      "Triploidy, written 2n minus one",
+      "Monosomy, written 2n minus one",
+      "Haploidy, written 2n minus one"
      ],
      "answer": "C",
-     "why": "The separation step fails, so one gamete receives an extra chromosome and another receives one too few.",
+     "why": "Monosomy is the loss of one chromosome, which in humans is almost always lethal except for X0.",
      "option_words": [
-      8,
-      10,
-      9,
-      9
+      5,
+      5,
+      5,
+      5
      ]
     },
     {
      "n": 12,
      "course": "AP Biology",
-     "unit": "Anaphase I nondisjunction",
-     "stem": "Nondisjunction occurs in anaphase I. What gametes result from that meiosis?",
+     "unit": "Trisomy source",
+     "stem": "Which gamete produces a trisomic zygote?",
      "options": [
-      "Four gametes each carrying one extra chromosome copy",
-      "Four gametes each carrying one missing chromosome copy",
-      "Two normal gametes and two gametes with extra chromosomes",
-      "Two gametes with an extra, two with one missing"
+      "A gamete missing one chromosome, n minus one",
+      "A normal gamete fusing with another normal gamete",
+      "A gamete carrying two complete sets of chromosomes",
+      "A gamete with an extra chromosome, n+1"
      ],
      "answer": "D",
-     "why": "Homologs fail to separate, so both go to one pole; after meiosis II the four products split two n+1 and two n-1.",
+     "why": "Trisomy requires one extra chromosome, so the contributing gamete is n+1 rather than n-1.",
      "option_words": [
       8,
       8,
-      9,
-      9
+      8,
+      7
      ]
     },
     {
      "n": 13,
      "course": "AP Biology",
-     "unit": "Aneuploidy terms",
-     "stem": "A zygote with three copies of one chromosome is called which of the following?",
+     "unit": "Maternal age",
+     "stem": "Trisomy 21 rises with maternal age. How does the course describe this?",
      "options": [
-      "Trisomic, written 2n + 1 for that chromosome",
-      "Monosomic, written 2n + 1 for that chromosome",
-      "Triploid, written 2n + 1 for that chromosome",
-      "Tetraploid, written 2n + 1 for that chromosome"
+      "A correlation whose underlying mechanism is not fully explained",
+      "A proven direct effect of maternal age on chromosome 21",
+      "A correlation caused entirely by paternal age instead",
+      "A claim disproven by modern screening data"
      ],
      "answer": "A",
-     "why": "Trisomy is one extra copy of a single chromosome; triploidy would mean three complete sets rather than one extra copy.",
+     "why": "The association is well documented, but the reason is treated as not fully established.",
      "option_words": [
+      9,
+      10,
       8,
-      8,
-      8,
-      8
+      7
      ]
     },
     {
      "n": 14,
      "course": "AP Biology",
-     "unit": "Down syndrome",
-     "stem": "Down syndrome results from which chromosomal condition?",
+     "unit": "Normal male karyotype",
+     "stem": "What is the chromosome complement of a normal human male?",
      "options": [
-      "Two copies of chromosome 21, giving 46 chromosomes",
-      "Three copies of chromosome 21, giving 47 chromosomes",
-      "One copy of chromosome 21, giving 45 chromosomes",
-      "Three complete sets of chromosomes, giving 69 chromosomes"
+      "Forty-six chromosomes, with two X chromosomes",
+      "Forty-six chromosomes, with one X and one Y",
+      "Forty-seven chromosomes, with an extra X and one Y",
+      "Forty-five chromosomes, with a single X chromosome"
      ],
      "answer": "B",
-     "why": "Trisomy 21 is an aneuploidy, not a polyploidy: one extra chromosome rather than an extra full set.",
+     "why": "A normal male has 44 autosomes plus XY, for 46 chromosomes in total.",
      "option_words": [
+      6,
       8,
-      8,
-      8,
-      8
+      9,
+      7
      ]
     },
     {
      "n": 15,
      "course": "AP Biology",
-     "unit": "Maternal age",
-     "stem": "The frequency of Down syndrome rises with maternal age. How is this best described?",
+     "unit": "Chi-square purpose",
+     "stem": "What question does a chi-square test answer?",
      "options": [
-      "A proven direct effect of maternal age on chromosome 21",
-      "A correlation caused entirely by paternal age instead",
-      "A correlation whose underlying mechanism is not fully explained",
-      "A claim that has been disproven by modern screening data"
+      "Whether the observed counts are larger than the expected counts",
+      "Whether the cross was performed correctly by the student",
+      "Whether observed counts deviate significantly from expected counts",
+      "Whether the trait is dominant or recessive in the parents"
      ],
      "answer": "C",
-     "why": "The association is solid and well documented, but the course treats the reason as not fully established.",
+     "why": "Chi-square turns the size of the deviation into a probability, which decides whether chance explains the data.",
      "option_words": [
       10,
-      8,
       9,
+      8,
       10
      ]
     },
     {
      "n": 16,
      "course": "AP Biology",
-     "unit": "Klinefelter",
-     "stem": "Klinefelter syndrome corresponds to which karyotype?",
+     "unit": "Null hypothesis",
+     "stem": "Which statement is a proper null hypothesis for a genetics cross?",
      "options": [
-      "X0, a missing sex chromosome in a female",
-      "XXX, an extra X chromosome in a female",
-      "XYY, an extra Y chromosome in a male",
-      "XXY, an extra X chromosome in a male"
+      "There is a significant difference between observed and expected",
+      "The observed ratio is exactly equal to the expected ratio",
+      "The expected ratio was calculated incorrectly by the student",
+      "There is no significant difference between observed and expected"
      ],
      "answer": "D",
-     "why": "An extra X in a male is Klinefelter; the course notes it has no well-defined syndrome and occurs in about 1 in 1,000 males.",
+     "why": "The null hypothesis always claims no significant difference; the test looks for evidence strong enough to reject it.",
      "option_words": [
-      8,
-      8,
-      8,
-      8
+      9,
+      10,
+      9,
+      9
      ]
     },
     {
      "n": 17,
      "course": "AP Biology",
-     "unit": "Turner",
-     "stem": "Turner syndrome corresponds to which karyotype, and what is notable about it?",
+     "unit": "H0 monohybrid",
+     "stem": "What null hypothesis fits a test of a 3:1 monohybrid ratio?",
      "options": [
-      "X0, the only monosomy that survives to birth in humans",
-      "XXY, the only monosomy that survives to birth in humans",
-      "XXX, the only trisomy that survives to birth in humans",
-      "XYY, the only trisomy that survives to birth in humans"
+      "The offspring show no significant difference from 3 to 1",
+      "The offspring differ significantly from a 3 to 1 ratio",
+      "The offspring ratio is exactly three to one with no deviation",
+      "The parents were both homozygous for the recessive allele"
      ],
      "answer": "A",
-     "why": "Missing a whole chromosome is almost always lethal, so X0 is the single viable human monosomy and these women are sterile.",
+     "why": "The null states that the data are consistent with the hypothesized ratio, so the deviation is attributed to chance.",
      "option_words": [
       10,
       10,
-      10,
-      10
+      11,
+      9
      ]
     },
     {
      "n": 18,
      "course": "AP Biology",
-     "unit": "XXX",
-     "stem": "A female with three X chromosomes usually shows which phenotype?",
+     "unit": "H0 dihybrid",
+     "stem": "What null hypothesis fits a test of two genes?",
      "options": [
-      "Severe physical abnormalities and sterility in every single case",
-      "No unusual physical features, with some learning difficulty risk",
-      "Male external genitalia because of the extra X chromosome",
-      "A complete absence of all secondary sexual characteristics"
+      "The two genes are linked on the same chromosome",
+      "The two genes assort independently of each other",
+      "The two genes show epistasis in the offspring",
+      "The two genes are both sex-linked in the parents"
      ],
      "answer": "B",
-     "why": "Triple X is mild: stature and appearance are typically normal, and the main documented risk is learning difficulty.",
+     "why": "Independent assortment predicts 9:3:3:1, so the null hypothesis is that the genes assort independently.",
      "option_words": [
       9,
-      9,
-      9,
-      8
+      8,
+      8,
+      9
      ]
     },
     {
      "n": 19,
      "course": "AP Biology",
-     "unit": "Polyploidy",
-     "stem": "An organism with three complete chromosome sets is described as which of the following?",
+     "unit": "Expected values",
+     "stem": "A 3:1 cross produces 800 offspring. What are the expected counts?",
      "options": [
-      "Trisomic, a polyploid that is common in plants",
-      "Monosomic, a polyploid that is common in plants",
-      "Triploid, a polyploid that is common in plants",
-      "Haploid, a polyploid that is common in plants"
+      "Four hundred and four hundred, from one half and one half",
+      "Seven hundred and one hundred, from seven eighths and one eighth",
+      "Six hundred and two hundred, from three quarters and one quarter",
+      "Six hundred and two hundred, from one half and one half"
      ],
      "answer": "C",
-     "why": "Polyploidy means extra whole sets, 3n or 4n, and plants tolerate it far better than animals do.",
+     "why": "Expected counts come from the total times each ratio fraction: 800 × 3/4 = 600 and 800 × 1/4 = 200.",
      "option_words": [
-      8,
-      8,
-      8,
-      8
+      11,
+      11,
+      11,
+      11
      ]
     },
     {
      "n": 20,
      "course": "AP Biology",
-     "unit": "Deletion",
-     "stem": "A chromosome loses a fragment entirely. What is this alteration called?",
+     "unit": "Expected dihybrid",
+     "stem": "How many offspring of each class should a 9:3:3:1 cross give when the total is 1,600?",
      "options": [
-      "A duplication, which removes a segment of the chromosome",
-      "An inversion, which removes a segment of the chromosome",
-      "A translocation, which removes a segment of the chromosome",
-      "A deletion, which removes a segment of the chromosome"
+      "Four hundred in each of the four categories",
+      "Nine hundred, four hundred, two hundred and one hundred",
+      "One thousand two hundred, two hundred, one hundred, one hundred",
+      "Nine hundred, three hundred, three hundred and one hundred"
      ],
      "answer": "D",
-     "why": "Deletion is loss; duplication repeats, inversion flips, and translocation moves a segment to another chromosome.",
+     "why": "Multiply the total by 9/16, 3/16, 3/16 and 1/16, which gives 900, 300, 300 and 100.",
      "option_words": [
+      8,
       9,
-      9,
-      9,
+      10,
       9
      ]
     },
     {
      "n": 21,
      "course": "AP Biology",
-     "unit": "Duplication",
-     "stem": "A chromosome carries two copies of a segment it should carry once. What is this?",
+     "unit": "Chi-square formula",
+     "stem": "Which formula gives the chi-square value?",
      "options": [
-      "A duplication, which repeats a segment of the chromosome",
-      "A deletion, which repeats a segment of the chromosome",
-      "An inversion, which repeats a segment of the chromosome",
-      "A translocation, which repeats a segment of the chromosome"
+      "The sum of observed minus expected squared, divided by expected",
+      "The sum of observed minus expected, divided by observed",
+      "The sum of expected minus observed squared, divided by observed",
+      "The sum of observed divided by expected, squared for each class"
      ],
      "answer": "A",
-     "why": "Duplication creates extra copies, which can diverge over time and is one route to new gene functions.",
+     "why": "Each class contributes (o − e)²/e, and the contributions are added to give the test statistic.",
      "option_words": [
+      10,
       9,
-      9,
-      9,
-      9
+      10,
+      11
      ]
     },
     {
      "n": 22,
      "course": "AP Biology",
-     "unit": "Inversion",
-     "stem": "A segment of a chromosome is flipped end to end. What is this?",
+     "unit": "Degrees of freedom",
+     "stem": "How do you find degrees of freedom for a chi-square test?",
      "options": [
-      "A translocation, which reverses a segment within one chromosome",
-      "An inversion, which reverses a segment within one chromosome",
-      "A deletion, which reverses a segment within one chromosome",
-      "A duplication, which reverses a segment within one chromosome"
+      "Number of individuals minus one",
+      "Number of phenotypic categories minus one",
+      "Number of categories multiplied by two",
+      "Number of individuals divided by the categories"
      ],
      "answer": "B",
-     "why": "Inversion changes orientation without changing the amount of DNA and without moving material to another chromosome.",
+     "why": "df counts independent comparisons among categories, so it is n − 1 where n is the number of classes.",
+     "option_words": [
+      5,
+      6,
+      6,
+      7
+     ]
+    },
+    {
+     "n": 23,
+     "course": "AP Biology",
+     "unit": "df monohybrid",
+     "stem": "A 3:1 cross has two phenotypic categories. What is df?",
+     "options": [
+      "Two degrees of freedom, because there are two categories",
+      "Three degrees of freedom, because there are three genotypes",
+      "One degree of freedom, because there are two categories",
+      "Zero degrees of freedom, because there is one gene"
+     ],
+     "answer": "C",
+     "why": "df = categories − 1, so two phenotypic classes give df = 1.",
      "option_words": [
       9,
       9,
@@ -3142,61 +3162,41 @@ module.exports = {
      ]
     },
     {
-     "n": 23,
-     "course": "AP Biology",
-     "unit": "Translocation",
-     "stem": "A segment moves from one chromosome to a nonhomologous partner. What is this?",
-     "options": [
-      "An inversion, which moves a segment between chromosomes",
-      "A duplication, which moves a segment between chromosomes",
-      "A translocation, which moves a segment between chromosomes",
-      "A deletion, which moves a segment between chromosomes"
-     ],
-     "answer": "C",
-     "why": "Translocation is the only one of the four that involves two different chromosomes exchanging material.",
-     "option_words": [
-      8,
-      8,
-      8,
-      8
-     ]
-    },
-    {
      "n": 24,
      "course": "AP Biology",
-     "unit": "Cri du chat",
-     "stem": "Cri du chat syndrome is caused by which chromosomal change?",
+     "unit": "df dihybrid",
+     "stem": "How many degrees of freedom does a four-category 9:3:3:1 cross have?",
      "options": [
-      "A translocation between chromosomes 9 and 22",
-      "An extra copy of chromosome 21",
-      "A missing X chromosome in a female",
-      "A deletion of part of chromosome 5"
+      "Four degrees of freedom, because there are four categories",
+      "One degree of freedom, because there are two genes",
+      "Sixteen degrees of freedom, because there are sixteen boxes",
+      "Three degrees of freedom, because there are four categories"
      ],
      "answer": "D",
-     "why": "The name comes from the catlike cry; the cause is a deleted segment of chromosome 5, and it is usually fatal in childhood.",
+     "why": "df = categories − 1, so four classes give df = 3 regardless of how many individuals were counted.",
      "option_words": [
-      7,
-      6,
-      7,
-      7
+      9,
+      9,
+      9,
+      9
      ]
     },
     {
      "n": 25,
      "course": "AP Biology",
-     "unit": "CML",
-     "stem": "Chronic myelogenous leukemia is associated with which chromosomal event?",
+     "unit": "Critical value df1",
+     "stem": "What is the critical chi-square value at df 1 and p = 0.05?",
      "options": [
-      "A reciprocal translocation between chromosomes 9 and 22",
-      "A reciprocal translocation between chromosomes 5 and 21",
-      "A deletion of part of chromosome 5 in marrow cells",
-      "An extra copy of chromosome 22 in white blood cells"
+      "Three point eight four, the standard cutoff for one degree",
+      "Five point nine nine, the standard cutoff for one degree",
+      "Seven point eight one, the standard cutoff for one degree",
+      "Nine point four nine, the standard cutoff for one degree"
      ],
      "answer": "A",
-     "why": "The t(9;22) translocation creates the Philadelphia chromosome, and the fused gene drives the leukemia.",
+     "why": "At df 1 and the usual p = 0.05 significance level, the critical value is 3.84.",
      "option_words": [
-      8,
-      8,
+      10,
+      10,
       10,
       10
      ]
@@ -3204,159 +3204,159 @@ module.exports = {
     {
      "n": 26,
      "course": "AP Biology",
-     "unit": "Zygote arithmetic",
-     "stem": "A gamete with 24 chromosomes fuses with a normal gamete. What results?",
+     "unit": "Critical value df3",
+     "stem": "At three degrees of freedom and p = 0.05, which critical value applies?",
      "options": [
-      "A monosomic zygote with 45 chromosomes",
-      "A trisomic zygote with 47 chromosomes",
-      "A triploid zygote with 69 chromosomes",
-      "A normal zygote with 46 chromosomes"
+      "Three point eight four, the cutoff for three degrees",
+      "Seven point eight one, the cutoff for three degrees",
+      "Five point nine nine, the cutoff for three degrees",
+      "Eleven point three four, the cutoff for three degrees"
      ],
      "answer": "B",
-     "why": "24 plus 23 gives 47, which is one extra chromosome, so the zygote is trisomic for that chromosome.",
+     "why": "At df 3 the 0.05 critical value is 7.81, while 11.34 belongs to the stricter p = 0.01 level.",
      "option_words": [
-      6,
-      6,
-      6,
-      6
+      9,
+      9,
+      9,
+      9
      ]
     },
     {
      "n": 27,
      "course": "AP Biology",
-     "unit": "Aneuploidy vs polyploidy",
-     "stem": "Which statement correctly separates aneuploidy from polyploidy?",
+     "unit": "Decision rule",
+     "stem": "When do you reject the null hypothesis in a chi-square test?",
      "options": [
-      "Aneuploidy is extra sets; polyploidy is one extra chromosome",
-      "Aneuploidy is always lethal; polyploidy is lethal in plants",
-      "Aneuploidy is one extra chromosome; polyploidy is extra sets",
-      "Aneuploidy arises from translocation; polyploidy arises from deletion"
+      "When chi-square is less than the critical value",
+      "When the calculated chi-square comes out exactly zero",
+      "When chi-square is beyond the critical value",
+      "When expected values are larger than the observed values"
      ],
      "answer": "C",
-     "why": "Aneuploidy changes a single chromosome count, while polyploidy multiplies the entire set, as in 3n or 4n.",
+     "why": "A large statistic means a large deviation, so a value at or beyond the critical threshold rejects the null.",
      "option_words": [
-      9,
-      9,
-      9,
-      8
+      8,
+      8,
+      7,
+      9
      ]
     },
     {
      "n": 28,
      "course": "AP Biology",
-     "unit": "Polyploidy tolerance",
-     "stem": "Why is polyploidy better tolerated in plants than in animals?",
+     "unit": "Chi-square 3:1",
+     "stem": "800 offspring: 620 dominant and 180 recessive, expected 600 and 200. What is chi-square?",
      "options": [
-      "Plants reject extra sets at fertilization; animals accept them",
-      "Plants have no sex chromosomes to imbalance; animals do",
-      "Plants lack cell cycles, so chromosome counts do not matter",
-      "Plants can develop normally with extra sets; animals usually cannot"
+      "Six point two seven, from zero point six seven",
+      "Two point six seven, from three point three",
+      "Zero, because the deviation is only twenty in each class",
+      "Two point six seven, from zero point six seven"
      ],
      "answer": "D",
-     "why": "Extra whole sets keep the ratios among genes intact, and plants tolerate that far better than animals with fixed body plans.",
+     "why": "Each class contributes 20²/600 = 0.667 and 20²/200 = 2.0, so the total is 2.67.",
      "option_words": [
       9,
-      9,
+      8,
       10,
-      10
+      9
      ]
     },
     {
      "n": 29,
      "course": "AP Biology",
-     "unit": "Pedigree probability",
-     "stem": "A carrier mother and a normal father have a daughter. What is the chance she is a carrier?",
+     "unit": "Interpreting 2.67",
+     "stem": "Chi-square is 2.67 with df 1, where the critical value is 3.84. What do you conclude?",
      "options": [
-      "One half, because she inherits one maternal X chromosome",
-      "One quarter, because she inherits one maternal X chromosome",
-      "All daughters, because the mother carries the allele",
-      "No daughters, because the father is unaffected by it"
+      "Fail to reject: data fit a 3 to 1 ratio",
+      "Reject, so the data contradict a 3 to 1 ratio",
+      "Fail to reject, so the data prove the genes are unlinked",
+      "Reject, so the deviation is large enough to indicate linkage"
      ],
      "answer": "A",
-     "why": "A daughter takes one X from each parent, so the mother's carrier allele reaches half of her daughters.",
+     "why": "2.67 is below 3.84, so chance explains the deviation; failing to reject never proves the model, it only fails to contradict it.",
      "option_words": [
-      9,
-      9,
-      8,
-      9
+      10,
+      10,
+      11,
+      10
      ]
     },
     {
      "n": 30,
      "course": "AP Biology",
-     "unit": "Chromosomal vs single gene",
-     "stem": "Which pair correctly separates a chromosomal disorder from a single-gene disorder?",
+     "unit": "Chi-square rejecting case",
+     "stem": "200 offspring: 130 dominant and 70 recessive, expected 150 and 50. What is chi-square?",
      "options": [
-      "Down syndrome is single-gene; cystic fibrosis is chromosomal",
-      "Down syndrome is chromosomal; cystic fibrosis is single-gene",
-      "Both Down syndrome and cystic fibrosis are chromosomal",
-      "Both Down syndrome and cystic fibrosis are single-gene"
+      "Two point six seven, from two point six seven plus eight",
+      "Ten point six seven, from two point six seven plus eight",
+      "Eight point six seven, from two point six seven plus six",
+      "Ten point six seven, from eight plus two point six seven squared"
      ],
      "answer": "B",
-     "why": "Trisomy 21 changes chromosome number, while CF is one recessive allele at one locus on one chromosome.",
+     "why": "Each class contributes 20²/150 = 2.67 and 20²/50 = 8.0, so the total is 10.67.",
      "option_words": [
-      8,
-      8,
-      8,
-      8
+      11,
+      11,
+      11,
+      12
      ]
     },
     {
      "n": 31,
      "course": "AP Biology",
-     "unit": "Pedigree pattern",
-     "stem": "An X-linked recessive trait appears in a family. Which transmission is impossible?",
+     "unit": "Interpreting 10.67",
+     "stem": "Chi-square is 10.67 with df 1, where the critical value is 3.84. What follows?",
      "options": [
-      "An affected father passing the trait to his daughter",
-      "A carrier mother passing the trait to her son",
-      "An affected father passing the trait to his son",
-      "A carrier mother passing the trait to her daughter"
+      "Fail to reject, because 10.67 exceeds the critical value",
+      "Reject, because 10.67 is below the critical value",
+      "Reject, because 10.67 exceeds the critical value",
+      "Fail to reject, because the sample was only 200 offspring"
      ],
      "answer": "C",
-     "why": "A father gives his son a Y, so an X-linked allele cannot travel from father to son in any generation.",
+     "why": "A statistic above the critical value means the deviation is too large for chance, so the null hypothesis is rejected.",
      "option_words": [
       9,
-      9,
-      9,
-      9
+      8,
+      7,
+      10
      ]
     },
     {
      "n": 32,
      "course": "AP Biology",
-     "unit": "Meiosis II nondisjunction",
-     "stem": "If sister chromatids fail to separate in anaphase II, what gametes result?",
+     "unit": "Chi-square dihybrid",
+     "stem": "1,600 offspring: 1,000, 260, 240 and 100 against expected 900, 300, 300 and 100. What is chi-square with df 3?",
      "options": [
-      "Two gametes with extra chromosomes and two missing one",
-      "Four gametes each carrying one extra chromosome copy",
-      "Four gametes each with the normal chromosome number",
-      "Two normal, one with an extra, one missing one"
+      "About twenty-eight point four, which is below 7.81",
+      "About eleven point one, which exceeds 7.81",
+      "About five point three, which is below 7.81",
+      "About twenty-eight point four, which exceeds 7.81"
      ],
      "answer": "D",
-     "why": "Only the affected sister pair misbehaves, so two products are normal and the other two are n+1 and n-1.",
+     "why": "The four contributions are 11.1, 5.3, 12 and 0, giving 28.4, well past the df 3 critical value.",
      "option_words": [
-      9,
       8,
+      7,
       8,
-      9
+      7
      ]
     },
     {
      "n": 33,
      "course": "AP Biology",
-     "unit": "Ratio diagnosis",
-     "stem": "A dihybrid cross gives 9:3:4 instead of 9:3:3:1. What is the best explanation?",
+     "unit": "Biological conclusion",
+     "stem": "A dihybrid cross rejects the 9:3:3:1 expectation. Which conclusion is appropriate?",
      "options": [
-      "Epistasis, with one locus masking the expression of the other",
-      "Incomplete dominance, with one locus producing a blended phenotype",
-      "Polygenic inheritance, with many loci adding to a single trait",
-      "Linkage, with both loci sitting close on the same chromosome"
+      "The genes may be linked, epistatic or lethal",
+      "The cross must have been counted incorrectly by the student",
+      "The genes must assort independently, since the null was rejected",
+      "The trait must be recessive, because the ratio was distorted"
      ],
      "answer": "A",
-     "why": "Two of the four classes collapse into one because the masking locus blocks pigment, which is the 9:3:4 epistatic signature.",
+     "why": "Rejection points to a real genetic cause: linkage, sex linkage, epistasis or lethals, and small samples can also mislead.",
      "option_words": [
+      8,
       10,
-      9,
       10,
       10
      ]
@@ -3374,436 +3374,456 @@ module.exports = {
   {
    "n": 1,
    "course": "AP Biology",
-   "unit": "Pedigree symbols",
-   "stem": "In a pedigree, a shaded square represents which individual?",
+   "unit": "Anaphase I nondisjunction",
+   "stem": "Nondisjunction happens in anaphase I. What gametes come from that meiosis?",
    "options": [
-    "An affected male in the family being traced",
-    "An affected female in the family being traced",
-    "An unaffected male in the family being traced",
-    "An unaffected female in the family being traced"
+    "Two with an extra chromosome and two missing one",
+    "Four gametes each carrying one extra chromosome copy",
+    "Four gametes each missing one chromosome copy",
+    "Two normal gametes and two with an extra chromosome"
    ],
    "answer": "A",
-   "why": "Squares are males and shading marks the trait, so a shaded square is an affected male.",
+   "why": "Both homologs go to one pole, so after meiosis II the products are two n+1 and two n-1 gametes.",
    "option_words": [
+    9,
     8,
-    8,
-    8,
-    8
+    7,
+    9
    ]
   },
   {
    "n": 2,
    "course": "AP Biology",
-   "unit": "Pedigree reasoning",
-   "stem": "Unaffected parents have an affected child. What must be true?",
+   "unit": "Anaphase II nondisjunction",
+   "stem": "Nondisjunction happens in anaphase II of one meiosis. What gametes result?",
    "options": [
-    "The trait is dominant and both parents are carriers",
-    "The trait is recessive and both parents are carriers",
-    "The trait is dominant and one parent is affected",
-    "The trait is X-linked dominant in the mother"
+    "Two with an extra chromosome and two missing one",
+    "Two normal, one with an extra and one missing",
+    "Four gametes each carrying one extra chromosome copy",
+    "Four gametes each missing one chromosome copy"
    ],
    "answer": "B",
-   "why": "A dominant trait cannot skip a generation, so an affected child of unaffected parents requires two hidden recessive alleles.",
+   "why": "Only the affected sister pair misbehaves, so two products are normal and the other two are n+1 and n-1.",
    "option_words": [
     9,
     9,
-    9,
-    8
+    8,
+    7
    ]
   },
   {
    "n": 3,
    "course": "AP Biology",
-   "unit": "Pedigree reasoning",
-   "stem": "Every affected person in a pedigree has an affected parent. Which pattern fits best?",
+   "unit": "Comparing divisions",
+   "stem": "How do gamete counts distinguish anaphase I from anaphase II nondisjunction?",
    "options": [
-    "A recessive trait, because it appears in every generation",
-    "An X-linked recessive trait carried by unaffected mothers",
-    "A dominant trait, because it appears in every generation",
-    "A polygenic trait controlled by many separate genes"
+    "Anaphase I gives two abnormal gametes; anaphase II gives four",
+    "Both divisions give four abnormal gametes, so counts cannot tell",
+    "Anaphase I gives four abnormal gametes; anaphase II gives two",
+    "Anaphase I gives only n+1 gametes; anaphase II gives only n-1"
    ],
    "answer": "C",
-   "why": "Vertical transmission through every generation is the signature of a dominant allele, since it never skips.",
+   "why": "Meiosis I nondisjunction ruins both products of that division, while meiosis II affects only one of the two cells.",
    "option_words": [
-    9,
-    8,
-    9,
-    8
+    10,
+    10,
+    10,
+    11
    ]
   },
   {
    "n": 4,
    "course": "AP Biology",
-   "unit": "X-linked dominant",
-   "stem": "An affected father has only affected daughters and no affected sons. Which pattern fits?",
+   "unit": "Forty-five chromosomes",
+   "stem": "A zygote has 45 chromosomes. What produced it?",
    "options": [
-    "X-linked recessive, because he gives his X to daughters only",
-    "Autosomal dominant, because he gives his X to daughters only",
-    "Autosomal recessive, because he gives his X to daughters only",
-    "X-linked dominant, because he gives his X to daughters only"
+    "A gamete with one extra chromosome fused with a normal gamete",
+    "Two gametes each missing one chromosome fused together",
+    "A zygote lost a chromosome during its first mitosis",
+    "A gamete missing one chromosome fused with a normal gamete"
    ],
    "answer": "D",
-   "why": "A dominant allele on his single X reaches every daughter and no son, which is a distinctive X-linked dominant signature.",
+   "why": "A 22-chromosome gamete plus a normal 23-chromosome gamete gives 45, which is a monosomy.",
    "option_words": [
-    10,
-    10,
-    10,
+    11,
+    8,
+    9,
     10
    ]
   },
   {
    "n": 5,
    "course": "AP Biology",
-   "unit": "X-linked recessive",
-   "stem": "In a pedigree, only males are affected and no affected male has an affected son. Which pattern fits?",
+   "unit": "Forty-seven chromosomes",
+   "stem": "A zygote has 47 chromosomes with three copies of one chromosome. What produced it?",
    "options": [
-    "X-linked recessive, with carrier mothers transmitting the allele",
-    "X-linked dominant, with carrier mothers transmitting the allele",
-    "Autosomal dominant, with carrier mothers transmitting the allele",
-    "Autosomal recessive, with carrier fathers transmitting the allele"
+    "An n+1 gamete fused with a normal n gamete",
+    "An n-1 gamete fused with a normal n gamete",
+    "Two normal gametes fused and then lost a chromosome",
+    "An n+1 gamete fused with another n+1 gamete"
    ],
    "answer": "A",
-   "why": "Males pass Y to sons, so an X-linked allele never travels father to son; it arrives through carrier mothers.",
+   "why": "One extra chromosome in a gamete gives a trisomic zygote, which is the usual route to trisomy 21.",
    "option_words": [
-    8,
-    8,
-    8,
+    9,
+    9,
+    9,
     8
    ]
   },
   {
    "n": 6,
    "course": "AP Biology",
-   "unit": "Allele source",
-   "stem": "An affected son inherits an X-linked recessive allele from which parent?",
+   "unit": "Turner",
+   "stem": "Which karyotype describes Turner syndrome?",
    "options": [
-    "His father, because his X chromosome comes from him",
-    "His mother, because his X chromosome comes from her",
-    "Either parent, because both contribute an X chromosome",
-    "Neither parent, because the allele arose by new mutation"
+    "XXY, a male with an extra sex chromosome",
+    "X0, a female missing one sex chromosome",
+    "XXX, a female with an extra sex chromosome",
+    "XYY, a male with an extra Y chromosome"
    ],
    "answer": "B",
-   "why": "A son receives Y from his father and X from his mother, so an X-linked allele always traces to the maternal line.",
+   "why": "Turner is 45 chromosomes with a single X, and it is the only human monosomy that survives to birth.",
    "option_words": [
-    9,
-    9,
     8,
-    9
+    7,
+    8,
+    8
    ]
   },
   {
    "n": 7,
    "course": "AP Biology",
-   "unit": "Carrier notation",
-   "stem": "How is a carrier female usually marked in a pedigree?",
+   "unit": "Klinefelter",
+   "stem": "Which karyotype describes Klinefelter syndrome?",
    "options": [
-    "A fully shaded circle, showing two recessive alleles",
-    "A half-shaded square, showing one recessive allele",
-    "A half-shaded circle, showing one recessive allele",
-    "An open circle showing no recessive allele"
+    "X0, a female missing one sex chromosome",
+    "XXX, a female with an extra X chromosome",
+    "XXY, a male with an extra X chromosome",
+    "XYY, a male with an extra Y chromosome"
    ],
    "answer": "C",
-   "why": "A half-filled symbol records a known heterozygote, which keeps the genotype information visible without calling her affected.",
+   "why": "An extra X in a male is Klinefelter, 47 chromosomes, and the course notes it has no well-defined syndrome.",
    "option_words": [
-    8,
     7,
-    7,
-    7
-   ]
-  },
-  {
-   "n": 8,
-   "course": "AP Biology",
-   "unit": "Carrier probability",
-   "stem": "Two carriers of a recessive disorder have a child. What is the chance the child is affected?",
-   "options": [
-    "One half, because only the homozygous recessive class shows it",
-    "Three quarters, because only the homozygous recessive class shows it",
-    "Zero, because both parents are phenotypically normal themselves",
-    "One quarter, because only the homozygous recessive class shows it"
-   ],
-   "answer": "D",
-   "why": "Aa x Aa gives 1/4 aa, and only that class has no dominant allele to prevent the disorder.",
-   "option_words": [
-    10,
-    10,
-    8,
-    10
-   ]
-  },
-  {
-   "n": 9,
-   "course": "AP Biology",
-   "unit": "Pedigree probability",
-   "stem": "Two carriers plan two children. What is the chance both are affected?",
-   "options": [
-    "One sixteenth, because the two conceptions are independent",
-    "One eighth, because the two conceptions are independent",
-    "One quarter, because the two conceptions are independent",
-    "One half, because the two conceptions are independent"
-   ],
-   "answer": "A",
-   "why": "Each child has a 1/4 chance and one child's genotype does not affect the other, so the joint chance is 1/16.",
-   "option_words": [
-    8,
     8,
     8,
     8
    ]
   },
   {
+   "n": 8,
+   "course": "AP Biology",
+   "unit": "Trisomy 21",
+   "stem": "How many chromosomes does a person with Down syndrome have?",
+   "options": [
+    "Forty-five, with one copy of chromosome 21",
+    "Forty-six, with two copies of chromosome 21",
+    "Sixty-nine, with three complete chromosome sets",
+    "Forty-seven, with three copies of chromosome 21"
+   ],
+   "answer": "D",
+   "why": "Trisomy 21 is one extra chromosome rather than an extra whole set, so the count is 47.",
+   "option_words": [
+    7,
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "n": 9,
+   "course": "AP Biology",
+   "unit": "Karyotype sex",
+   "stem": "How do you read biological sex from a karyotype?",
+   "options": [
+    "Look at the sex chromosomes: XX is female and XY male",
+    "Count the total chromosomes: 46 is female and 47 male",
+    "Look at chromosome 21: two copies is male and three female",
+    "Count the autosomes: 22 pairs is male and 23 female"
+   ],
+   "answer": "A",
+   "why": "Sex is read from the sex chromosome pair, while total count and the autosomes reveal aneuploidies.",
+   "option_words": [
+    11,
+    10,
+    11,
+    10
+   ]
+  },
+  {
    "n": 10,
    "course": "AP Biology",
-   "unit": "Pedigree probability",
-   "stem": "If two carriers have two children, what is the probability neither is affected?",
+   "unit": "Aneuploidy",
+   "stem": "What is the difference between aneuploidy and polyploidy?",
    "options": [
-    "Seven sixteenths, from three quarters times three quarters",
-    "Nine sixteenths, from three quarters times three quarters",
-    "Three quarters, from three quarters times three quarters",
-    "One sixteenth, from three quarters times three quarters"
+    "Aneuploidy is extra whole sets; polyploidy is one extra chromosome",
+    "Aneuploidy is one extra or missing chromosome; polyploidy adds sets",
+    "Aneuploidy occurs only in plants; polyploidy only in animals",
+    "Aneuploidy is always lethal; polyploidy is always viable"
    ],
    "answer": "B",
-   "why": "P(no affected child) is (3/4)^2 = 9/16, so at least one affected is the complement, 7/16.",
+   "why": "Aneuploidy changes a single chromosome count, 2n±1, while polyploidy multiplies the whole set to 3n or 4n.",
    "option_words": [
-    8,
-    8,
-    8,
+    10,
+    10,
+    9,
     8
    ]
   },
   {
    "n": 11,
    "course": "AP Biology",
-   "unit": "Nondisjunction",
-   "stem": "Which phrase defines nondisjunction?",
+   "unit": "Monosomy",
+   "stem": "A zygote has only one copy of a chromosome instead of two. What is this called?",
    "options": [
-    "Failure of chromosomes to replicate before meiosis begins",
-    "Failure of the nuclear envelope to break down in prophase",
-    "Failure of chromosomes or chromatids to separate in meiosis",
-    "Failure of crossing over to occur between the homologs"
+    "Trisomy, written 2n minus one",
+    "Triploidy, written 2n minus one",
+    "Monosomy, written 2n minus one",
+    "Haploidy, written 2n minus one"
    ],
    "answer": "C",
-   "why": "The separation step fails, so one gamete receives an extra chromosome and another receives one too few.",
+   "why": "Monosomy is the loss of one chromosome, which in humans is almost always lethal except for X0.",
    "option_words": [
-    8,
-    10,
-    9,
-    9
+    5,
+    5,
+    5,
+    5
    ]
   },
   {
    "n": 12,
    "course": "AP Biology",
-   "unit": "Anaphase I nondisjunction",
-   "stem": "Nondisjunction occurs in anaphase I. What gametes result from that meiosis?",
+   "unit": "Trisomy source",
+   "stem": "Which gamete produces a trisomic zygote?",
    "options": [
-    "Four gametes each carrying one extra chromosome copy",
-    "Four gametes each carrying one missing chromosome copy",
-    "Two normal gametes and two gametes with extra chromosomes",
-    "Two gametes with an extra, two with one missing"
+    "A gamete missing one chromosome, n minus one",
+    "A normal gamete fusing with another normal gamete",
+    "A gamete carrying two complete sets of chromosomes",
+    "A gamete with an extra chromosome, n+1"
    ],
    "answer": "D",
-   "why": "Homologs fail to separate, so both go to one pole; after meiosis II the four products split two n+1 and two n-1.",
+   "why": "Trisomy requires one extra chromosome, so the contributing gamete is n+1 rather than n-1.",
    "option_words": [
     8,
     8,
-    9,
-    9
+    8,
+    7
    ]
   },
   {
    "n": 13,
    "course": "AP Biology",
-   "unit": "Aneuploidy terms",
-   "stem": "A zygote with three copies of one chromosome is called which of the following?",
+   "unit": "Maternal age",
+   "stem": "Trisomy 21 rises with maternal age. How does the course describe this?",
    "options": [
-    "Trisomic, written 2n + 1 for that chromosome",
-    "Monosomic, written 2n + 1 for that chromosome",
-    "Triploid, written 2n + 1 for that chromosome",
-    "Tetraploid, written 2n + 1 for that chromosome"
+    "A correlation whose underlying mechanism is not fully explained",
+    "A proven direct effect of maternal age on chromosome 21",
+    "A correlation caused entirely by paternal age instead",
+    "A claim disproven by modern screening data"
    ],
    "answer": "A",
-   "why": "Trisomy is one extra copy of a single chromosome; triploidy would mean three complete sets rather than one extra copy.",
+   "why": "The association is well documented, but the reason is treated as not fully established.",
    "option_words": [
+    9,
+    10,
     8,
-    8,
-    8,
-    8
+    7
    ]
   },
   {
    "n": 14,
    "course": "AP Biology",
-   "unit": "Down syndrome",
-   "stem": "Down syndrome results from which chromosomal condition?",
+   "unit": "Normal male karyotype",
+   "stem": "What is the chromosome complement of a normal human male?",
    "options": [
-    "Two copies of chromosome 21, giving 46 chromosomes",
-    "Three copies of chromosome 21, giving 47 chromosomes",
-    "One copy of chromosome 21, giving 45 chromosomes",
-    "Three complete sets of chromosomes, giving 69 chromosomes"
+    "Forty-six chromosomes, with two X chromosomes",
+    "Forty-six chromosomes, with one X and one Y",
+    "Forty-seven chromosomes, with an extra X and one Y",
+    "Forty-five chromosomes, with a single X chromosome"
    ],
    "answer": "B",
-   "why": "Trisomy 21 is an aneuploidy, not a polyploidy: one extra chromosome rather than an extra full set.",
+   "why": "A normal male has 44 autosomes plus XY, for 46 chromosomes in total.",
    "option_words": [
+    6,
     8,
-    8,
-    8,
-    8
+    9,
+    7
    ]
   },
   {
    "n": 15,
    "course": "AP Biology",
-   "unit": "Maternal age",
-   "stem": "The frequency of Down syndrome rises with maternal age. How is this best described?",
+   "unit": "Chi-square purpose",
+   "stem": "What question does a chi-square test answer?",
    "options": [
-    "A proven direct effect of maternal age on chromosome 21",
-    "A correlation caused entirely by paternal age instead",
-    "A correlation whose underlying mechanism is not fully explained",
-    "A claim that has been disproven by modern screening data"
+    "Whether the observed counts are larger than the expected counts",
+    "Whether the cross was performed correctly by the student",
+    "Whether observed counts deviate significantly from expected counts",
+    "Whether the trait is dominant or recessive in the parents"
    ],
    "answer": "C",
-   "why": "The association is solid and well documented, but the course treats the reason as not fully established.",
+   "why": "Chi-square turns the size of the deviation into a probability, which decides whether chance explains the data.",
    "option_words": [
     10,
-    8,
     9,
+    8,
     10
    ]
   },
   {
    "n": 16,
    "course": "AP Biology",
-   "unit": "Klinefelter",
-   "stem": "Klinefelter syndrome corresponds to which karyotype?",
+   "unit": "Null hypothesis",
+   "stem": "Which statement is a proper null hypothesis for a genetics cross?",
    "options": [
-    "X0, a missing sex chromosome in a female",
-    "XXX, an extra X chromosome in a female",
-    "XYY, an extra Y chromosome in a male",
-    "XXY, an extra X chromosome in a male"
+    "There is a significant difference between observed and expected",
+    "The observed ratio is exactly equal to the expected ratio",
+    "The expected ratio was calculated incorrectly by the student",
+    "There is no significant difference between observed and expected"
    ],
    "answer": "D",
-   "why": "An extra X in a male is Klinefelter; the course notes it has no well-defined syndrome and occurs in about 1 in 1,000 males.",
+   "why": "The null hypothesis always claims no significant difference; the test looks for evidence strong enough to reject it.",
    "option_words": [
-    8,
-    8,
-    8,
-    8
+    9,
+    10,
+    9,
+    9
    ]
   },
   {
    "n": 17,
    "course": "AP Biology",
-   "unit": "Turner",
-   "stem": "Turner syndrome corresponds to which karyotype, and what is notable about it?",
+   "unit": "H0 monohybrid",
+   "stem": "What null hypothesis fits a test of a 3:1 monohybrid ratio?",
    "options": [
-    "X0, the only monosomy that survives to birth in humans",
-    "XXY, the only monosomy that survives to birth in humans",
-    "XXX, the only trisomy that survives to birth in humans",
-    "XYY, the only trisomy that survives to birth in humans"
+    "The offspring show no significant difference from 3 to 1",
+    "The offspring differ significantly from a 3 to 1 ratio",
+    "The offspring ratio is exactly three to one with no deviation",
+    "The parents were both homozygous for the recessive allele"
    ],
    "answer": "A",
-   "why": "Missing a whole chromosome is almost always lethal, so X0 is the single viable human monosomy and these women are sterile.",
+   "why": "The null states that the data are consistent with the hypothesized ratio, so the deviation is attributed to chance.",
    "option_words": [
     10,
     10,
-    10,
-    10
+    11,
+    9
    ]
   },
   {
    "n": 18,
    "course": "AP Biology",
-   "unit": "XXX",
-   "stem": "A female with three X chromosomes usually shows which phenotype?",
+   "unit": "H0 dihybrid",
+   "stem": "What null hypothesis fits a test of two genes?",
    "options": [
-    "Severe physical abnormalities and sterility in every single case",
-    "No unusual physical features, with some learning difficulty risk",
-    "Male external genitalia because of the extra X chromosome",
-    "A complete absence of all secondary sexual characteristics"
+    "The two genes are linked on the same chromosome",
+    "The two genes assort independently of each other",
+    "The two genes show epistasis in the offspring",
+    "The two genes are both sex-linked in the parents"
    ],
    "answer": "B",
-   "why": "Triple X is mild: stature and appearance are typically normal, and the main documented risk is learning difficulty.",
+   "why": "Independent assortment predicts 9:3:3:1, so the null hypothesis is that the genes assort independently.",
    "option_words": [
     9,
-    9,
-    9,
-    8
+    8,
+    8,
+    9
    ]
   },
   {
    "n": 19,
    "course": "AP Biology",
-   "unit": "Polyploidy",
-   "stem": "An organism with three complete chromosome sets is described as which of the following?",
+   "unit": "Expected values",
+   "stem": "A 3:1 cross produces 800 offspring. What are the expected counts?",
    "options": [
-    "Trisomic, a polyploid that is common in plants",
-    "Monosomic, a polyploid that is common in plants",
-    "Triploid, a polyploid that is common in plants",
-    "Haploid, a polyploid that is common in plants"
+    "Four hundred and four hundred, from one half and one half",
+    "Seven hundred and one hundred, from seven eighths and one eighth",
+    "Six hundred and two hundred, from three quarters and one quarter",
+    "Six hundred and two hundred, from one half and one half"
    ],
    "answer": "C",
-   "why": "Polyploidy means extra whole sets, 3n or 4n, and plants tolerate it far better than animals do.",
+   "why": "Expected counts come from the total times each ratio fraction: 800 × 3/4 = 600 and 800 × 1/4 = 200.",
    "option_words": [
-    8,
-    8,
-    8,
-    8
+    11,
+    11,
+    11,
+    11
    ]
   },
   {
    "n": 20,
    "course": "AP Biology",
-   "unit": "Deletion",
-   "stem": "A chromosome loses a fragment entirely. What is this alteration called?",
+   "unit": "Expected dihybrid",
+   "stem": "How many offspring of each class should a 9:3:3:1 cross give when the total is 1,600?",
    "options": [
-    "A duplication, which removes a segment of the chromosome",
-    "An inversion, which removes a segment of the chromosome",
-    "A translocation, which removes a segment of the chromosome",
-    "A deletion, which removes a segment of the chromosome"
+    "Four hundred in each of the four categories",
+    "Nine hundred, four hundred, two hundred and one hundred",
+    "One thousand two hundred, two hundred, one hundred, one hundred",
+    "Nine hundred, three hundred, three hundred and one hundred"
    ],
    "answer": "D",
-   "why": "Deletion is loss; duplication repeats, inversion flips, and translocation moves a segment to another chromosome.",
+   "why": "Multiply the total by 9/16, 3/16, 3/16 and 1/16, which gives 900, 300, 300 and 100.",
    "option_words": [
+    8,
     9,
-    9,
-    9,
+    10,
     9
    ]
   },
   {
    "n": 21,
    "course": "AP Biology",
-   "unit": "Duplication",
-   "stem": "A chromosome carries two copies of a segment it should carry once. What is this?",
+   "unit": "Chi-square formula",
+   "stem": "Which formula gives the chi-square value?",
    "options": [
-    "A duplication, which repeats a segment of the chromosome",
-    "A deletion, which repeats a segment of the chromosome",
-    "An inversion, which repeats a segment of the chromosome",
-    "A translocation, which repeats a segment of the chromosome"
+    "The sum of observed minus expected squared, divided by expected",
+    "The sum of observed minus expected, divided by observed",
+    "The sum of expected minus observed squared, divided by observed",
+    "The sum of observed divided by expected, squared for each class"
    ],
    "answer": "A",
-   "why": "Duplication creates extra copies, which can diverge over time and is one route to new gene functions.",
+   "why": "Each class contributes (o − e)²/e, and the contributions are added to give the test statistic.",
    "option_words": [
+    10,
     9,
-    9,
-    9,
-    9
+    10,
+    11
    ]
   },
   {
    "n": 22,
    "course": "AP Biology",
-   "unit": "Inversion",
-   "stem": "A segment of a chromosome is flipped end to end. What is this?",
+   "unit": "Degrees of freedom",
+   "stem": "How do you find degrees of freedom for a chi-square test?",
    "options": [
-    "A translocation, which reverses a segment within one chromosome",
-    "An inversion, which reverses a segment within one chromosome",
-    "A deletion, which reverses a segment within one chromosome",
-    "A duplication, which reverses a segment within one chromosome"
+    "Number of individuals minus one",
+    "Number of phenotypic categories minus one",
+    "Number of categories multiplied by two",
+    "Number of individuals divided by the categories"
    ],
    "answer": "B",
-   "why": "Inversion changes orientation without changing the amount of DNA and without moving material to another chromosome.",
+   "why": "df counts independent comparisons among categories, so it is n − 1 where n is the number of classes.",
+   "option_words": [
+    5,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "n": 23,
+   "course": "AP Biology",
+   "unit": "df monohybrid",
+   "stem": "A 3:1 cross has two phenotypic categories. What is df?",
+   "options": [
+    "Two degrees of freedom, because there are two categories",
+    "Three degrees of freedom, because there are three genotypes",
+    "One degree of freedom, because there are two categories",
+    "Zero degrees of freedom, because there is one gene"
+   ],
+   "answer": "C",
+   "why": "df = categories − 1, so two phenotypic classes give df = 1.",
    "option_words": [
     9,
     9,
@@ -3812,61 +3832,41 @@ module.exports = {
    ]
   },
   {
-   "n": 23,
-   "course": "AP Biology",
-   "unit": "Translocation",
-   "stem": "A segment moves from one chromosome to a nonhomologous partner. What is this?",
-   "options": [
-    "An inversion, which moves a segment between chromosomes",
-    "A duplication, which moves a segment between chromosomes",
-    "A translocation, which moves a segment between chromosomes",
-    "A deletion, which moves a segment between chromosomes"
-   ],
-   "answer": "C",
-   "why": "Translocation is the only one of the four that involves two different chromosomes exchanging material.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
-   ]
-  },
-  {
    "n": 24,
    "course": "AP Biology",
-   "unit": "Cri du chat",
-   "stem": "Cri du chat syndrome is caused by which chromosomal change?",
+   "unit": "df dihybrid",
+   "stem": "How many degrees of freedom does a four-category 9:3:3:1 cross have?",
    "options": [
-    "A translocation between chromosomes 9 and 22",
-    "An extra copy of chromosome 21",
-    "A missing X chromosome in a female",
-    "A deletion of part of chromosome 5"
+    "Four degrees of freedom, because there are four categories",
+    "One degree of freedom, because there are two genes",
+    "Sixteen degrees of freedom, because there are sixteen boxes",
+    "Three degrees of freedom, because there are four categories"
    ],
    "answer": "D",
-   "why": "The name comes from the catlike cry; the cause is a deleted segment of chromosome 5, and it is usually fatal in childhood.",
+   "why": "df = categories − 1, so four classes give df = 3 regardless of how many individuals were counted.",
    "option_words": [
-    7,
-    6,
-    7,
-    7
+    9,
+    9,
+    9,
+    9
    ]
   },
   {
    "n": 25,
    "course": "AP Biology",
-   "unit": "CML",
-   "stem": "Chronic myelogenous leukemia is associated with which chromosomal event?",
+   "unit": "Critical value df1",
+   "stem": "What is the critical chi-square value at df 1 and p = 0.05?",
    "options": [
-    "A reciprocal translocation between chromosomes 9 and 22",
-    "A reciprocal translocation between chromosomes 5 and 21",
-    "A deletion of part of chromosome 5 in marrow cells",
-    "An extra copy of chromosome 22 in white blood cells"
+    "Three point eight four, the standard cutoff for one degree",
+    "Five point nine nine, the standard cutoff for one degree",
+    "Seven point eight one, the standard cutoff for one degree",
+    "Nine point four nine, the standard cutoff for one degree"
    ],
    "answer": "A",
-   "why": "The t(9;22) translocation creates the Philadelphia chromosome, and the fused gene drives the leukemia.",
+   "why": "At df 1 and the usual p = 0.05 significance level, the critical value is 3.84.",
    "option_words": [
-    8,
-    8,
+    10,
+    10,
     10,
     10
    ]
@@ -3874,159 +3874,159 @@ module.exports = {
   {
    "n": 26,
    "course": "AP Biology",
-   "unit": "Zygote arithmetic",
-   "stem": "A gamete with 24 chromosomes fuses with a normal gamete. What results?",
+   "unit": "Critical value df3",
+   "stem": "At three degrees of freedom and p = 0.05, which critical value applies?",
    "options": [
-    "A monosomic zygote with 45 chromosomes",
-    "A trisomic zygote with 47 chromosomes",
-    "A triploid zygote with 69 chromosomes",
-    "A normal zygote with 46 chromosomes"
+    "Three point eight four, the cutoff for three degrees",
+    "Seven point eight one, the cutoff for three degrees",
+    "Five point nine nine, the cutoff for three degrees",
+    "Eleven point three four, the cutoff for three degrees"
    ],
    "answer": "B",
-   "why": "24 plus 23 gives 47, which is one extra chromosome, so the zygote is trisomic for that chromosome.",
+   "why": "At df 3 the 0.05 critical value is 7.81, while 11.34 belongs to the stricter p = 0.01 level.",
    "option_words": [
-    6,
-    6,
-    6,
-    6
+    9,
+    9,
+    9,
+    9
    ]
   },
   {
    "n": 27,
    "course": "AP Biology",
-   "unit": "Aneuploidy vs polyploidy",
-   "stem": "Which statement correctly separates aneuploidy from polyploidy?",
+   "unit": "Decision rule",
+   "stem": "When do you reject the null hypothesis in a chi-square test?",
    "options": [
-    "Aneuploidy is extra sets; polyploidy is one extra chromosome",
-    "Aneuploidy is always lethal; polyploidy is lethal in plants",
-    "Aneuploidy is one extra chromosome; polyploidy is extra sets",
-    "Aneuploidy arises from translocation; polyploidy arises from deletion"
+    "When chi-square is less than the critical value",
+    "When the calculated chi-square comes out exactly zero",
+    "When chi-square is beyond the critical value",
+    "When expected values are larger than the observed values"
    ],
    "answer": "C",
-   "why": "Aneuploidy changes a single chromosome count, while polyploidy multiplies the entire set, as in 3n or 4n.",
+   "why": "A large statistic means a large deviation, so a value at or beyond the critical threshold rejects the null.",
    "option_words": [
-    9,
-    9,
-    9,
-    8
+    8,
+    8,
+    7,
+    9
    ]
   },
   {
    "n": 28,
    "course": "AP Biology",
-   "unit": "Polyploidy tolerance",
-   "stem": "Why is polyploidy better tolerated in plants than in animals?",
+   "unit": "Chi-square 3:1",
+   "stem": "800 offspring: 620 dominant and 180 recessive, expected 600 and 200. What is chi-square?",
    "options": [
-    "Plants reject extra sets at fertilization; animals accept them",
-    "Plants have no sex chromosomes to imbalance; animals do",
-    "Plants lack cell cycles, so chromosome counts do not matter",
-    "Plants can develop normally with extra sets; animals usually cannot"
+    "Six point two seven, from zero point six seven",
+    "Two point six seven, from three point three",
+    "Zero, because the deviation is only twenty in each class",
+    "Two point six seven, from zero point six seven"
    ],
    "answer": "D",
-   "why": "Extra whole sets keep the ratios among genes intact, and plants tolerate that far better than animals with fixed body plans.",
+   "why": "Each class contributes 20²/600 = 0.667 and 20²/200 = 2.0, so the total is 2.67.",
    "option_words": [
     9,
-    9,
+    8,
     10,
-    10
+    9
    ]
   },
   {
    "n": 29,
    "course": "AP Biology",
-   "unit": "Pedigree probability",
-   "stem": "A carrier mother and a normal father have a daughter. What is the chance she is a carrier?",
+   "unit": "Interpreting 2.67",
+   "stem": "Chi-square is 2.67 with df 1, where the critical value is 3.84. What do you conclude?",
    "options": [
-    "One half, because she inherits one maternal X chromosome",
-    "One quarter, because she inherits one maternal X chromosome",
-    "All daughters, because the mother carries the allele",
-    "No daughters, because the father is unaffected by it"
+    "Fail to reject: data fit a 3 to 1 ratio",
+    "Reject, so the data contradict a 3 to 1 ratio",
+    "Fail to reject, so the data prove the genes are unlinked",
+    "Reject, so the deviation is large enough to indicate linkage"
    ],
    "answer": "A",
-   "why": "A daughter takes one X from each parent, so the mother's carrier allele reaches half of her daughters.",
+   "why": "2.67 is below 3.84, so chance explains the deviation; failing to reject never proves the model, it only fails to contradict it.",
    "option_words": [
-    9,
-    9,
-    8,
-    9
+    10,
+    10,
+    11,
+    10
    ]
   },
   {
    "n": 30,
    "course": "AP Biology",
-   "unit": "Chromosomal vs single gene",
-   "stem": "Which pair correctly separates a chromosomal disorder from a single-gene disorder?",
+   "unit": "Chi-square rejecting case",
+   "stem": "200 offspring: 130 dominant and 70 recessive, expected 150 and 50. What is chi-square?",
    "options": [
-    "Down syndrome is single-gene; cystic fibrosis is chromosomal",
-    "Down syndrome is chromosomal; cystic fibrosis is single-gene",
-    "Both Down syndrome and cystic fibrosis are chromosomal",
-    "Both Down syndrome and cystic fibrosis are single-gene"
+    "Two point six seven, from two point six seven plus eight",
+    "Ten point six seven, from two point six seven plus eight",
+    "Eight point six seven, from two point six seven plus six",
+    "Ten point six seven, from eight plus two point six seven squared"
    ],
    "answer": "B",
-   "why": "Trisomy 21 changes chromosome number, while CF is one recessive allele at one locus on one chromosome.",
+   "why": "Each class contributes 20²/150 = 2.67 and 20²/50 = 8.0, so the total is 10.67.",
    "option_words": [
-    8,
-    8,
-    8,
-    8
+    11,
+    11,
+    11,
+    12
    ]
   },
   {
    "n": 31,
    "course": "AP Biology",
-   "unit": "Pedigree pattern",
-   "stem": "An X-linked recessive trait appears in a family. Which transmission is impossible?",
+   "unit": "Interpreting 10.67",
+   "stem": "Chi-square is 10.67 with df 1, where the critical value is 3.84. What follows?",
    "options": [
-    "An affected father passing the trait to his daughter",
-    "A carrier mother passing the trait to her son",
-    "An affected father passing the trait to his son",
-    "A carrier mother passing the trait to her daughter"
+    "Fail to reject, because 10.67 exceeds the critical value",
+    "Reject, because 10.67 is below the critical value",
+    "Reject, because 10.67 exceeds the critical value",
+    "Fail to reject, because the sample was only 200 offspring"
    ],
    "answer": "C",
-   "why": "A father gives his son a Y, so an X-linked allele cannot travel from father to son in any generation.",
+   "why": "A statistic above the critical value means the deviation is too large for chance, so the null hypothesis is rejected.",
    "option_words": [
     9,
-    9,
-    9,
-    9
+    8,
+    7,
+    10
    ]
   },
   {
    "n": 32,
    "course": "AP Biology",
-   "unit": "Meiosis II nondisjunction",
-   "stem": "If sister chromatids fail to separate in anaphase II, what gametes result?",
+   "unit": "Chi-square dihybrid",
+   "stem": "1,600 offspring: 1,000, 260, 240 and 100 against expected 900, 300, 300 and 100. What is chi-square with df 3?",
    "options": [
-    "Two gametes with extra chromosomes and two missing one",
-    "Four gametes each carrying one extra chromosome copy",
-    "Four gametes each with the normal chromosome number",
-    "Two normal, one with an extra, one missing one"
+    "About twenty-eight point four, which is below 7.81",
+    "About eleven point one, which exceeds 7.81",
+    "About five point three, which is below 7.81",
+    "About twenty-eight point four, which exceeds 7.81"
    ],
    "answer": "D",
-   "why": "Only the affected sister pair misbehaves, so two products are normal and the other two are n+1 and n-1.",
+   "why": "The four contributions are 11.1, 5.3, 12 and 0, giving 28.4, well past the df 3 critical value.",
    "option_words": [
-    9,
     8,
+    7,
     8,
-    9
+    7
    ]
   },
   {
    "n": 33,
    "course": "AP Biology",
-   "unit": "Ratio diagnosis",
-   "stem": "A dihybrid cross gives 9:3:4 instead of 9:3:3:1. What is the best explanation?",
+   "unit": "Biological conclusion",
+   "stem": "A dihybrid cross rejects the 9:3:3:1 expectation. Which conclusion is appropriate?",
    "options": [
-    "Epistasis, with one locus masking the expression of the other",
-    "Incomplete dominance, with one locus producing a blended phenotype",
-    "Polygenic inheritance, with many loci adding to a single trait",
-    "Linkage, with both loci sitting close on the same chromosome"
+    "The genes may be linked, epistatic or lethal",
+    "The cross must have been counted incorrectly by the student",
+    "The genes must assort independently, since the null was rejected",
+    "The trait must be recessive, because the ratio was distorted"
    ],
    "answer": "A",
-   "why": "Two of the four classes collapse into one because the masking locus blocks pigment, which is the 9:3:4 epistatic signature.",
+   "why": "Rejection points to a real genetic cause: linkage, sex linkage, epistasis or lethals, and small samples can also mislead.",
    "option_words": [
+    8,
     10,
-    9,
     10,
     10
    ]
