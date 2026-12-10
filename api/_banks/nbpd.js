@@ -3,481 +3,13 @@
 module.exports = {
  "id": "nbpd",
  "title": "Police Officer Written Exam \u2014 NBPD style",
- "generated": "2026-12-06",
+ "generated": "2026-12-09",
  "courses": [
   "Police Exam"
  ],
  "source": "Entry-level police written exam practice in the shape used by California agencies: arithmetic and word problems, reading comprehension with inference, grammar and report clarity, logic, table reading, observation recall, vocabulary and situational judgment. NBPD publishes no exam blueprint; this deck mirrors the standard section mix, not leaked items.",
- "set_count": 5,
+ "set_count": 6,
  "sets": [
-  {
-   "set": 2,
-   "generated": "2026-11-27",
-   "questions": [
-    {
-     "n": 1,
-     "course": "Police Exam",
-     "unit": "Math",
-     "stem": "A briefing begins at 0645 and runs 95 minutes. End time?",
-     "options": [
-      "0820 hours",
-      "0810 hours",
-      "0830 hours",
-      "0740 hours"
-     ],
-     "answer": "A",
-     "why": "Ninety-five minutes after 0645 crosses the hour to reach 0820 hours."
-    },
-    {
-     "n": 2,
-     "course": "Police Exam",
-     "unit": "Math",
-     "stem": "A roster allots 7.5 hours to patrol and 1.25 hours to briefing. Total hours?",
-     "options": [
-      "7.75 hours",
-      "8.75 hours",
-      "8.25 hours",
-      "9.25 hours"
-     ],
-     "answer": "B",
-     "why": "Seven and a half hours plus one and a quarter is eight and three quarters."
-    },
-    {
-     "n": 3,
-     "course": "Police Exam",
-     "unit": "Math",
-     "stem": "A grant covers three eighths of a $24,000 training budget. Amount covered?",
-     "options": [
-      "$7,500",
-      "$8,000",
-      "$9,000",
-      "$12,000"
-     ],
-     "answer": "C",
-     "why": "One eighth of twenty-four thousand is three thousand, so three eighths is nine thousand."
-    },
-    {
-     "n": 4,
-     "course": "Police Exam",
-     "unit": "Math",
-     "stem": "A suspect covers 100 meters in 20 seconds. Speed in meters per second?",
-     "options": [
-      "3 meters per second",
-      "4 meters per second",
-      "6 meters per second",
-      "5 meters per second"
-     ],
-     "answer": "D",
-     "why": "One hundred meters divided by twenty seconds gives five meters each second."
-    },
-    {
-     "n": 5,
-     "course": "Police Exam",
-     "unit": "Math",
-     "stem": "A 240-page case file is 15 percent photographs. How many photo pages?",
-     "options": [
-      "36 pages",
-      "30 pages",
-      "40 pages",
-      "45 pages"
-     ],
-     "answer": "A",
-     "why": "Fifteen percent of two hundred forty is thirty-six photo pages in total."
-    },
-    {
-     "n": 6,
-     "course": "Police Exam",
-     "unit": "Math",
-     "stem": "Three shifts log 18, 24 and 21 citations. Average citations per shift?",
-     "options": [
-      "19 citations",
-      "21 citations",
-      "22 citations",
-      "24 citations"
-     ],
-     "answer": "B",
-     "why": "The three shifts total sixty-three citations, which divides evenly into twenty-one per shift."
-    },
-    {
-     "n": 7,
-     "course": "Police Exam",
-     "unit": "Reading",
-     "stem": "A memo states the review 'will proceed absent objection.' The review proceeds if:",
-     "options": [
-      "objections are filed early",
-      "the chief objects first",
-      "no objection is filed",
-      "objections are withdrawn"
-     ],
-     "answer": "C",
-     "why": "Absent objection means nothing is filed to stop the review from moving forward."
-    },
-    {
-     "n": 8,
-     "course": "Police Exam",
-     "unit": "Reading",
-     "stem": "An order tells officers to act 'at their discretion.' The order:",
-     "options": [
-      "gives very detailed written steps",
-      "fixes one required standard method",
-      "removes every existing legal limit",
-      "leaves the choice to the officer"
-     ],
-     "answer": "D",
-     "why": "Discretion hands the decision to the officer rather than dictating one fixed method."
-    },
-    {
-     "n": 9,
-     "course": "Police Exam",
-     "unit": "Reading",
-     "stem": "A report says the witness 'declined to elaborate.' The witness:",
-     "options": [
-      "gave no further detail",
-      "refused all later testimony",
-      "changed the earlier statement",
-      "asked for a lawyer"
-     ],
-     "answer": "A",
-     "why": "Declining to elaborate means the witness stopped short of adding more detail."
-    },
-    {
-     "n": 10,
-     "course": "Police Exam",
-     "unit": "Reading",
-     "stem": "A log entry marked 'inconclusive' describes a finding that is:",
-     "options": [
-      "clearly established fact",
-      "not fully determined",
-      "deliberately kept secret",
-      "overturned on appeal"
-     ],
-     "answer": "B",
-     "why": "Inconclusive means the evidence did not settle the question either way."
-    },
-    {
-     "n": 11,
-     "course": "Police Exam",
-     "unit": "Reading",
-     "stem": "A supervisor notes the unit is 'running lean.' The staffing is:",
-     "options": [
-      "above the budgeted level",
-      "equal to the budgeted level",
-      "below the budgeted level",
-      "separate from the budget"
-     ],
-     "answer": "C",
-     "why": "Running lean means the unit is working with fewer people than planned."
-    },
-    {
-     "n": 12,
-     "course": "Police Exam",
-     "unit": "Reading",
-     "stem": "A finding described as 'provisional' is one that is:",
-     "options": [
-      "final and fully binding",
-      "settled by higher review",
-      "permanent once it is filed",
-      "temporary pending more review"
-     ],
-     "answer": "D",
-     "why": "Provisional findings hold for now and can change as review continues."
-    },
-    {
-     "n": 13,
-     "course": "Police Exam",
-     "unit": "Grammar",
-     "stem": "Choose the sentence with correct subject and verb agreement.",
-     "options": [
-      "Each of the officers carries a radio.",
-      "Each of the officers carry a radio.",
-      "Each of the officer carry a radio.",
-      "Each of the officer carries a radio."
-     ],
-     "answer": "A",
-     "why": "Each is singular, so the verb takes the singular form carries."
-    },
-    {
-     "n": 14,
-     "course": "Police Exam",
-     "unit": "Grammar",
-     "stem": "Choose the sentence with the correct pronoun case.",
-     "options": [
-      "Between you and I the report is done.",
-      "Between you and me the report is done.",
-      "Between me and I the report is done.",
-      "Between we and you the report is done."
-     ],
-     "answer": "B",
-     "why": "A preposition takes object pronouns, so between you and me is correct."
-    },
-    {
-     "n": 15,
-     "course": "Police Exam",
-     "unit": "Grammar",
-     "stem": "Choose the sentence with correct punctuation between clauses.",
-     "options": [
-      "The officer checked the gate then she left.",
-      "The officer checked the gate, then she left.",
-      "The officer checked the gate; then she left.",
-      "The officer checked the gate then, she left."
-     ],
-     "answer": "C",
-     "why": "Two independent clauses need a semicolon or a comma plus conjunction."
-    },
-    {
-     "n": 16,
-     "course": "Police Exam",
-     "unit": "Grammar",
-     "stem": "Choose the sentence that uses the correct past perfect verb form.",
-     "options": [
-      "The officer had wrote the report before leaving.",
-      "The officer has wrote the report before leaving.",
-      "The officer have written the report before leaving.",
-      "The officer had written the report before leaving."
-     ],
-     "answer": "D",
-     "why": "Past perfect pairs had with the participle written, not the simple past wrote."
-    },
-    {
-     "n": 17,
-     "course": "Police Exam",
-     "unit": "Grammar",
-     "stem": "Choose the sentence written in active voice.",
-     "options": [
-      "The officer secured the evidence bag.",
-      "The evidence bag was secured by officers.",
-      "Securing of the evidence was done.",
-      "The bag was secured by the officer."
-     ],
-     "answer": "A",
-     "why": "Active voice puts the officer first as the one doing the action."
-    },
-    {
-     "n": 18,
-     "course": "Police Exam",
-     "unit": "Logic",
-     "stem": "No one without a badge enters the yard. Hale entered the yard. Therefore Hale:",
-     "options": [
-      "held no valid badge",
-      "carried a valid badge",
-      "refused showing any badge",
-      "was denied entry later"
-     ],
-     "answer": "B",
-     "why": "Since badge-less people never enter, Hale must have carried a valid badge."
-    },
-    {
-     "n": 19,
-     "course": "Police Exam",
-     "unit": "Logic",
-     "stem": "If the gate is locked, the lot is empty. The lot is not empty. Therefore:",
-     "options": [
-      "the gate was locked anyway",
-      "the lot will empty later",
-      "the gate was not locked",
-      "the gate is still locked"
-     ],
-     "answer": "C",
-     "why": "A locked gate would empty the lot, so the open lot proves the gate was unlocked."
-    },
-    {
-     "n": 20,
-     "course": "Police Exam",
-     "unit": "Logic",
-     "stem": "Every certified officer completed the course. Reyes is not certified. Therefore Reyes:",
-     "options": [
-      "completed the course anyway",
-      "will complete it later",
-      "completed a different course",
-      "did not complete the course"
-     ],
-     "answer": "D",
-     "why": "The course requirement covered certified officers only, so Reyes falls outside that group."
-    },
-    {
-     "n": 21,
-     "course": "Police Exam",
-     "unit": "Logic",
-     "stem": "Stops are ordered: P before Q, R after Q, S before P. Which stop comes last?",
-     "options": [
-      "Stop R",
-      "Stop S",
-      "Stop P",
-      "Stop Q"
-     ],
-     "answer": "A",
-     "why": "The chain runs S then P then Q then R, placing R last."
-    },
-    {
-     "n": 22,
-     "course": "Police Exam",
-     "unit": "Data",
-     "stem": "Monthly stops were 48, 60, 54 and 42. What is the median?",
-     "options": [
-      "45 stops",
-      "51 stops",
-      "48 stops",
-      "54 stops"
-     ],
-     "answer": "B",
-     "why": "Sorted as 42, 48, 54 and 60, the middle pair averages fifty-one."
-    },
-    {
-     "n": 23,
-     "course": "Police Exam",
-     "unit": "Data",
-     "stem": "A table shows 24 force reports one year and 18 the next. Percent change?",
-     "options": [
-      "15 percent decrease",
-      "20 percent decrease",
-      "25 percent decrease",
-      "30 percent decrease"
-     ],
-     "answer": "C",
-     "why": "A drop of six from a base of twenty-four equals twenty-five percent."
-    },
-    {
-     "n": 24,
-     "course": "Police Exam",
-     "unit": "Data",
-     "stem": "A monthly chart lists 12, 15, 15, 18 and 20 citations. What is the mode?",
-     "options": [
-      "12 citations",
-      "18 citations",
-      "20 citations",
-      "15 citations"
-     ],
-     "answer": "D",
-     "why": "The mode is the value appearing most often, and fifteen appears twice."
-    },
-    {
-     "n": 25,
-     "course": "Police Exam",
-     "unit": "Observation",
-     "stem": "The suspect drove a silver sedan with plate 7XK-330. What was the plate?",
-     "options": [
-      "7XK-330",
-      "7KX-330",
-      "7XK-303",
-      "7XK-313"
-     ],
-     "answer": "A",
-     "why": "Detail recall: the letters keep their order and the last digits are three three zero."
-    },
-    {
-     "n": 26,
-     "course": "Police Exam",
-     "unit": "Observation",
-     "stem": "The burglary occurred between 2100 and 2130 hours. The time window was:",
-     "options": [
-      "2000 to 2030",
-      "2100 to 2130",
-      "2100 to 2200",
-      "2230 to 2300"
-     ],
-     "answer": "B",
-     "why": "Detail recall: both the start and end times were recorded exactly."
-    },
-    {
-     "n": 27,
-     "course": "Police Exam",
-     "unit": "Observation",
-     "stem": "The witness described a green pickup with ladder racks. Vehicle color?",
-     "options": [
-      "blue",
-      "white",
-      "green",
-      "grey"
-     ],
-     "answer": "C",
-     "why": "Detail recall: the color stated in the description was green."
-    },
-    {
-     "n": 28,
-     "course": "Police Exam",
-     "unit": "Vocabulary",
-     "stem": "'The deputy was exonerated by the review.' Exonerated means:",
-     "options": [
-      "reassigned",
-      "reprimanded",
-      "suspended",
-      "cleared"
-     ],
-     "answer": "D",
-     "why": "To exonerate is to clear someone of blame or wrongdoing."
-    },
-    {
-     "n": 29,
-     "course": "Police Exam",
-     "unit": "Vocabulary",
-     "stem": "'A cursory search of the vehicle' describes a search that was:",
-     "options": [
-      "quick and superficial",
-      "thorough and careful",
-      "delayed until morning",
-      "recorded on video"
-     ],
-     "answer": "A",
-     "why": "Cursory means hasty and lacking in depth or detail."
-    },
-    {
-     "n": 30,
-     "course": "Police Exam",
-     "unit": "Vocabulary",
-     "stem": "'The directive was superseded by a later memo.' The directive was:",
-     "options": [
-      "copied",
-      "replaced",
-      "delayed",
-      "clarified"
-     ],
-     "answer": "B",
-     "why": "Supersede means to take the place of something earlier."
-    },
-    {
-     "n": 31,
-     "course": "Police Exam",
-     "unit": "Judgment",
-     "stem": "A driver refuses to exit and reaches under the seat. Your first priority?",
-     "options": [
-      "ask the driver to calm down",
-      "write the citation before you approach",
-      "order hands visible and request backup",
-      "open the door and pull him out"
-     ],
-     "answer": "C",
-     "why": "Control the hands and add cover before anything else happens."
-    },
-    {
-     "n": 32,
-     "course": "Police Exam",
-     "unit": "Judgment",
-     "stem": "A colleague arrives visibly impaired before shift. You should:",
-     "options": [
-      "cover his duties and say nothing",
-      "send him home and log it later",
-      "ignore it since he seems functional",
-      "notify the supervisor before shift starts"
-     ],
-     "answer": "D",
-     "why": "Policy requires reporting impairment before that colleague takes the street."
-    },
-    {
-     "n": 33,
-     "course": "Police Exam",
-     "unit": "Judgment",
-     "stem": "A resident offers you a $20 gift card for handling her case. You should:",
-     "options": [
-      "decline politely and document the offer",
-      "accept it and record it plainly",
-      "take it and split it quietly",
-      "accept quietly and tell no one"
-     ],
-     "answer": "A",
-     "why": "Gifts tied to a case are barred, so decline and put the offer on record."
-    }
-   ]
-  },
   {
    "set": 3,
    "generated": "2026-11-30",
@@ -1782,437 +1314,872 @@ module.exports = {
      "why": "Badge numbers are public, so provide it calmly and explain the policy without escalating."
     }
    ]
+  },
+  {
+   "set": 6,
+   "generated": "2026-12-09",
+   "questions": [
+    {
+     "n": 1,
+     "unit": "Math",
+     "stem": "A patrol car burns one gallon every 22 miles. Fuel needed for a 154-mile shift?",
+     "options": [
+      "7 gallons of fuel",
+      "6 gallons of fuel",
+      "8 gallons of fuel",
+      "9 gallons of fuel"
+     ],
+     "answer": "A",
+     "why": "One hundred fifty-four divided by twenty-two gives exactly seven gallons for the shift."
+    },
+    {
+     "n": 2,
+     "unit": "Math",
+     "stem": "Two officers split a $7,200 equipment fund equally. Each officer receives:",
+     "options": [
+      "$3,400 each",
+      "$3,600 each",
+      "$3,800 each",
+      "$4,200 each"
+     ],
+     "answer": "B",
+     "why": "Seven thousand two hundred dollars halved is three thousand six hundred for each officer."
+    },
+    {
+     "n": 3,
+     "unit": "Math",
+     "stem": "A radar reading of 60 miles per hour equals how many feet per second?",
+     "options": [
+      "80 feet per second",
+      "84 feet per second",
+      "88 feet per second",
+      "92 feet per second"
+     ],
+     "answer": "C",
+     "why": "Sixty miles per hour is one mile each minute, and that converts to eighty-eight feet per second."
+    },
+    {
+     "n": 4,
+     "unit": "Math",
+     "stem": "A case review starts at 0930 and runs 2 hours 45 minutes. It ends at:",
+     "options": [
+      "1145 hours",
+      "1200 hours",
+      "1230 hours",
+      "1215 hours"
+     ],
+     "answer": "D",
+     "why": "Two hours takes 0930 to 1130, and forty-five more minutes reaches 1215 hours."
+    },
+    {
+     "n": 5,
+     "unit": "Math",
+     "stem": "A unit clears 96 of 160 calls within five minutes. Percent cleared?",
+     "options": [
+      "60 percent cleared",
+      "58 percent cleared",
+      "55 percent cleared",
+      "65 percent cleared"
+     ],
+     "answer": "A",
+     "why": "Ninety-six out of one hundred sixty is six tenths, so sixty percent were cleared quickly."
+    },
+    {
+     "n": 6,
+     "unit": "Math",
+     "stem": "Three teams file 27, 34 and 29 reports. Mean reports per team?",
+     "options": [
+      "28 reports each",
+      "30 reports each",
+      "32 reports each",
+      "34 reports each"
+     ],
+     "answer": "B",
+     "why": "The three teams total ninety reports, which divided by three is thirty each."
+    },
+    {
+     "n": 7,
+     "unit": "Reading",
+     "stem": "A bulletin states the training exercise is 'tentative pending weather.' The exercise happens:",
+     "options": [
+      "no matter the weather",
+      "only after it rains",
+      "if weather permits it",
+      "without any prior notice"
+     ],
+     "answer": "C",
+     "why": "Tentative pending weather means the exercise goes ahead only if conditions allow it."
+    },
+    {
+     "n": 8,
+     "unit": "Reading",
+     "stem": "A report notes the detainee was 'compliant throughout contact.' The detainee:",
+     "options": [
+      "resisted the officer strongly",
+      "refused to give names",
+      "argued with the officer",
+      "followed all directions given"
+     ],
+     "answer": "D",
+     "why": "Compliant throughout means the detainee followed every direction without resistance."
+    },
+    {
+     "n": 9,
+     "unit": "Reading",
+     "stem": "A memo says the review board 'convened in executive session.' The board met:",
+     "options": [
+      "privately, without the public",
+      "publicly, with full access",
+      "later, on a new date",
+      "briefly, without any vote"
+     ],
+     "answer": "A",
+     "why": "An executive session is a closed meeting held without members of the public present."
+    },
+    {
+     "n": 10,
+     "unit": "Reading",
+     "stem": "A directive requires 'a documented justification for each stop.' Officers must:",
+     "options": [
+      "report stops only when asked",
+      "record reasons for every stop",
+      "justify stops after any complaint",
+      "document only the longest stops"
+     ],
+     "answer": "B",
+     "why": "A documented justification for each stop means a written reason for every single stop."
+    },
+    {
+     "n": 11,
+     "unit": "Reading",
+     "stem": "A log entry reads 'situation resolved without further incident.' The entry means:",
+     "options": [
+      "the call is still active",
+      "a second unit responded",
+      "no additional problems arose",
+      "the suspect escaped the scene"
+     ],
+     "answer": "C",
+     "why": "Without further incident means nothing else disruptive happened after the situation settled."
+    },
+    {
+     "n": 12,
+     "unit": "Reading",
+     "stem": "A chief calls the staffing report 'a snapshot, not a trend.' The report shows:",
+     "options": [
+      "years of steady decline",
+      "a proven long pattern",
+      "a forecast for next year",
+      "conditions at one moment"
+     ],
+     "answer": "D",
+     "why": "A snapshot captures one moment in time rather than a direction over months."
+    },
+    {
+     "n": 13,
+     "unit": "Grammar",
+     "stem": "Choose the sentence with correct subject and verb agreement.",
+     "options": [
+      "Neither the sergeant nor the officers are available.",
+      "Neither the sergeant nor the officers is available.",
+      "Neither the sergeant nor the officer are available.",
+      "Neither the sergeants nor the officer were available."
+     ],
+     "answer": "A",
+     "why": "With neither and nor, the verb agrees with the nearer subject, officers, so are is correct."
+    },
+    {
+     "n": 14,
+     "unit": "Grammar",
+     "stem": "Choose the sentence that uses its and it's correctly.",
+     "options": [
+      "The unit lost it's radio during the pursuit.",
+      "The unit lost its radio during the pursuit.",
+      "The unit lost its' radio during the pursuit.",
+      "The unit lost its radio during it's pursuit."
+     ],
+     "answer": "B",
+     "why": "Its is the possessive form here, and the contraction it's would mean it is."
+    },
+    {
+     "n": 15,
+     "unit": "Grammar",
+     "stem": "Choose the option that is a complete sentence.",
+     "options": [
+      "Because the report was filed late.",
+      "The report, filed late by the sergeant.",
+      "The sergeant filed the report late.",
+      "Filed late by the sergeant last night."
+     ],
+     "answer": "C",
+     "why": "Only this option pairs a subject with a finite verb and stands on its own."
+    },
+    {
+     "n": 16,
+     "unit": "Grammar",
+     "stem": "Choose the sentence with correctly formed past-tense verbs.",
+     "options": [
+      "The officer run after the suspect and caught him.",
+      "The officer ran after the suspect and catched him.",
+      "The officer runned after the suspect and caught him.",
+      "The officer ran after the suspect and caught him."
+     ],
+     "answer": "D",
+     "why": "Both verbs are irregular, so the past tense is ran paired with caught."
+    },
+    {
+     "n": 17,
+     "unit": "Grammar",
+     "stem": "Choose the clearest, most concise version of this note.",
+     "options": [
+      "The officer then left the scene quickly.",
+      "The officer then proceeded to leave the scene.",
+      "The officer made a departure from the scene.",
+      "A departure was then made by the officer."
+     ],
+     "answer": "A",
+     "why": "One subject and one plain verb carry the meaning without padded wording."
+    },
+    {
+     "n": 18,
+     "unit": "Logic",
+     "stem": "Only officers with range certification may staff the tower. Park staffed the tower. Therefore Park:",
+     "options": [
+      "lacks range certification",
+      "holds range certification",
+      "failed the range test",
+      "skipped the tower shift"
+     ],
+     "answer": "B",
+     "why": "Tower duty is open only to certified officers, so staffing it proves Park is certified."
+    },
+    {
+     "n": 19,
+     "unit": "Logic",
+     "stem": "If the vault door opens, the silent alarm trips. The silent alarm did not trip. Therefore:",
+     "options": [
+      "the vault door was opened",
+      "the alarm was switched off",
+      "the vault door stayed shut",
+      "the vault opens tomorrow"
+     ],
+     "answer": "C",
+     "why": "An opened door would have tripped the alarm, so no trip means the door stayed shut."
+    },
+    {
+     "n": 20,
+     "unit": "Logic",
+     "stem": "Calls queue in order: D is before A, A is before B, and B is before C. Which call is handled first?",
+     "options": [
+      "Call A",
+      "Call B",
+      "Call C",
+      "Call D"
+     ],
+     "answer": "D",
+     "why": "The chain runs D then A then B then C, placing Call D at the front."
+    },
+    {
+     "n": 21,
+     "unit": "Logic",
+     "stem": "All evidence held past 90 days requires written review. Item 14 had no written review. Therefore item 14:",
+     "options": [
+      "was not held past 90 days",
+      "was held for exactly 90 days",
+      "was reviewed by voice only",
+      "was destroyed before any review"
+     ],
+     "answer": "A",
+     "why": "A written review is mandatory past ninety days, so its absence shows the item was released earlier."
+    },
+    {
+     "n": 22,
+     "unit": "Data",
+     "stem": "Weekly stops were 62, 58, 71, 65 and 60. What is the median?",
+     "options": [
+      "60 stops",
+      "62 stops",
+      "65 stops",
+      "71 stops"
+     ],
+     "answer": "B",
+     "why": "Sorted as 58, 60, 62, 65 and 71, the middle value is sixty-two stops."
+    },
+    {
+     "n": 23,
+     "unit": "Data",
+     "stem": "A table shows 80 citations in March and 100 in April. Percent increase?",
+     "options": [
+      "20 percent increase",
+      "22 percent increase",
+      "25 percent increase",
+      "30 percent increase"
+     ],
+     "answer": "C",
+     "why": "The rise of twenty over a base of eighty equals twenty-five percent more citations."
+    },
+    {
+     "n": 24,
+     "unit": "Data",
+     "stem": "A chart shows stops flat near 40 while arrests fall from 20 to 12. The chart shows:",
+     "options": [
+      "stops and arrests both fell",
+      "arrests rose as stops fell",
+      "stops dropped sharply too",
+      "arrests fell while stops held"
+     ],
+     "answer": "D",
+     "why": "The stop line stays near forty while only arrests decline, so just arrests moved."
+    },
+    {
+     "n": 25,
+     "unit": "Observation",
+     "stem": "The bulletin described a black SUV with plate 8LP-517 near Oak and Third. The plate was:",
+     "options": [
+      "8LP-517",
+      "8PL-517",
+      "8LP-571",
+      "8LP-751"
+     ],
+     "answer": "A",
+     "why": "Detail recall: the letters stay in order and the digits run five one seven."
+    },
+    {
+     "n": 26,
+     "unit": "Observation",
+     "stem": "The report states the alarm rang at 2142 and crews cleared at 2205. Alarm time was:",
+     "options": [
+      "2205 hours",
+      "2142 hours",
+      "2152 hours",
+      "2124 hours"
+     ],
+     "answer": "B",
+     "why": "The alarm sounded at twenty-one forty-two, with clearing logged twenty-three minutes later."
+    },
+    {
+     "n": 27,
+     "unit": "Observation",
+     "stem": "The description said the man wore a brown jacket and drove a white sedan. The sedan was:",
+     "options": [
+      "brown in color",
+      "grey in color",
+      "white in color",
+      "blue in color"
+     ],
+     "answer": "C",
+     "why": "The jacket was brown, but the description gives the sedan as white."
+    },
+    {
+     "n": 28,
+     "unit": "Vocabulary",
+     "stem": "'The department's response was deemed deficient.' Deficient means:",
+     "options": [
+      "entirely complete and final",
+      "fully documented upfront",
+      "promptly delivered on time",
+      "lacking what is needed"
+     ],
+     "answer": "D",
+     "why": "Deficient describes something missing what it should have contained."
+    },
+    {
+     "n": 29,
+     "unit": "Vocabulary",
+     "stem": "'The sergeant's account was corroborated by video.' Corroborated means:",
+     "options": [
+      "supported by evidence",
+      "contradicted by video",
+      "withdrawn by the sergeant",
+      "recorded in a log"
+     ],
+     "answer": "A",
+     "why": "To corroborate is to strengthen a statement with independent supporting evidence."
+    },
+    {
+     "n": 30,
+     "unit": "Vocabulary",
+     "stem": "'The officer was admonished for the late report.' Admonished means:",
+     "options": [
+      "publicly praised",
+      "warned or reprimanded",
+      "fully cleared",
+      "quietly promoted"
+     ],
+     "answer": "B",
+     "why": "To admonish someone is to warn or reprimand them for a fault."
+    },
+    {
+     "n": 31,
+     "unit": "Judgment",
+     "stem": "A tenant reports a neighbor yelling threats through a wall, no weapons seen. First action?",
+     "options": [
+      "knock and demand quiet immediately",
+      "advise the tenant to move out",
+      "separate the parties and check weapons",
+      "wait until the noise stops"
+     ],
+     "answer": "C",
+     "why": "Policy first: make contact lawfully, separate the parties and check for weapons before talking."
+    },
+    {
+     "n": 32,
+     "unit": "Judgment",
+     "stem": "A driver you stopped offers to 'take care of you' for skipping the ticket. You should:",
+     "options": [
+      "accept quietly and note nothing",
+      "split the money with your partner",
+      "ignore it and let him go",
+      "refuse and report the offer"
+     ],
+     "answer": "D",
+     "why": "That offer is attempted bribery, so refuse it, stay safe and document it promptly."
+    },
+    {
+     "n": 33,
+     "unit": "Judgment",
+     "stem": "A woman insists her ex is 'watching the house' but reports no crime yet. Best response?",
+     "options": [
+      "document the concern and explain options",
+      "dismiss it as a private matter",
+      "arrest the ex without evidence",
+      "promise patrols every single night"
+     ],
+     "answer": "A",
+     "why": "Follow policy, keep the contact calm, and explain what she can document for follow-up."
+    }
+   ]
   }
  ],
  "questions": [
   {
    "n": 1,
    "unit": "Math",
-   "stem": "A unit logs 3,150 traffic stops in a 90-day quarter. Average stops per day?",
+   "stem": "A patrol car burns one gallon every 22 miles. Fuel needed for a 154-mile shift?",
    "options": [
-    "35 stops per day",
-    "32 stops per day",
-    "39 stops per day",
-    "42 stops per day"
+    "7 gallons of fuel",
+    "6 gallons of fuel",
+    "8 gallons of fuel",
+    "9 gallons of fuel"
    ],
    "answer": "A",
-   "why": "Three thousand one hundred fifty stops split evenly across ninety days is thirty-five each day."
+   "why": "One hundred fifty-four divided by twenty-two gives exactly seven gallons for the shift."
   },
   {
    "n": 2,
    "unit": "Math",
-   "stem": "A case file is 45 percent complete at 180 pages. Total pages in the file?",
+   "stem": "Two officers split a $7,200 equipment fund equally. Each officer receives:",
    "options": [
-    "380 pages",
-    "400 pages",
-    "420 pages",
-    "450 pages"
+    "$3,400 each",
+    "$3,600 each",
+    "$3,800 each",
+    "$4,200 each"
    ],
    "answer": "B",
-   "why": "One hundred eighty pages is forty-five percent of four hundred total pages."
+   "why": "Seven thousand two hundred dollars halved is three thousand six hundred for each officer."
   },
   {
    "n": 3,
    "unit": "Math",
-   "stem": "Monthly arrests fall from 250 to 210. Percent decrease?",
+   "stem": "A radar reading of 60 miles per hour equals how many feet per second?",
    "options": [
-    "14 percent",
-    "12 percent",
-    "16 percent",
-    "18 percent"
+    "80 feet per second",
+    "84 feet per second",
+    "88 feet per second",
+    "92 feet per second"
    ],
    "answer": "C",
-   "why": "The drop of forty arrests against a base of two hundred fifty is sixteen percent."
+   "why": "Sixty miles per hour is one mile each minute, and that converts to eighty-eight feet per second."
   },
   {
    "n": 4,
    "unit": "Math",
-   "stem": "A graveyard shift runs 1930 to 0430 hours. Shift length in hours?",
+   "stem": "A case review starts at 0930 and runs 2 hours 45 minutes. It ends at:",
    "options": [
-    "8 hours",
-    "8.5 hours",
-    "10 hours",
-    "9 hours"
+    "1145 hours",
+    "1200 hours",
+    "1230 hours",
+    "1215 hours"
    ],
    "answer": "D",
-   "why": "Nineteen thirty to midnight is four and a half hours, plus four and a half more to four thirty."
+   "why": "Two hours takes 0930 to 1130, and forty-five more minutes reaches 1215 hours."
   },
   {
    "n": 5,
    "unit": "Math",
-   "stem": "Overtime is 1.5x a $34.00 hourly rate. Overtime rate per hour?",
+   "stem": "A unit clears 96 of 160 calls within five minutes. Percent cleared?",
    "options": [
-    "$51.00 per hour",
-    "$48.00 per hour",
-    "$54.00 per hour",
-    "$46.00 per hour"
+    "60 percent cleared",
+    "58 percent cleared",
+    "55 percent cleared",
+    "65 percent cleared"
    ],
    "answer": "A",
-   "why": "Thirty-four dollars multiplied by one and a half gives fifty-one dollars per overtime hour."
+   "why": "Ninety-six out of one hundred sixty is six tenths, so sixty percent were cleared quickly."
   },
   {
    "n": 6,
    "unit": "Math",
-   "stem": "Three squads log 46, 58 and 61 reports. Mean per squad?",
+   "stem": "Three teams file 27, 34 and 29 reports. Mean reports per team?",
    "options": [
-    "52 reports",
-    "55 reports",
-    "58 reports",
-    "61 reports"
+    "28 reports each",
+    "30 reports each",
+    "32 reports each",
+    "34 reports each"
    ],
    "answer": "B",
-   "why": "The three squads total one hundred sixty-five reports, which divided by three is fifty-five."
+   "why": "The three teams total ninety reports, which divided by three is thirty each."
   },
   {
    "n": 7,
    "unit": "Reading",
-   "stem": "A memo says the pilot 'concludes no later than June.' The pilot finishes:",
+   "stem": "A bulletin states the training exercise is 'tentative pending weather.' The exercise happens:",
    "options": [
-    "after June has ended",
-    "during December only",
-    "on or before June",
-    "before May has begun"
+    "no matter the weather",
+    "only after it rains",
+    "if weather permits it",
+    "without any prior notice"
    ],
    "answer": "C",
-   "why": "No later than June sets a June deadline, so the work ends on or before that month."
+   "why": "Tentative pending weather means the exercise goes ahead only if conditions allow it."
   },
   {
    "n": 8,
    "unit": "Reading",
-   "stem": "A directive permits force 'only to the extent reasonably necessary.' The limit is:",
+   "stem": "A report notes the detainee was 'compliant throughout contact.' The detainee:",
    "options": [
-    "how the officer feels",
-    "the crowd's rough estimate",
-    "a supervisor's later guess",
-    "what the situation requires"
+    "resisted the officer strongly",
+    "refused to give names",
+    "argued with the officer",
+    "followed all directions given"
    ],
    "answer": "D",
-   "why": "Reasonably necessary caps force at what the situation genuinely requires and no more."
+   "why": "Compliant throughout means the detainee followed every direction without resistance."
   },
   {
    "n": 9,
    "unit": "Reading",
-   "stem": "A log marks the contact as 'nonresponsive.' The person contacted:",
+   "stem": "A memo says the review board 'convened in executive session.' The board met:",
    "options": [
-    "did not reply",
-    "answered at length",
-    "called back twice",
-    "refused to leave"
+    "privately, without the public",
+    "publicly, with full access",
+    "later, on a new date",
+    "briefly, without any vote"
    ],
    "answer": "A",
-   "why": "Nonresponsive means the person gave no reply when contacted by the officer."
+   "why": "An executive session is a closed meeting held without members of the public present."
   },
   {
    "n": 10,
    "unit": "Reading",
-   "stem": "A captain writes that the policy is 'narrowly tailored.' The policy is:",
+   "stem": "A directive requires 'a documented justification for each stop.' Officers must:",
    "options": [
-    "broadly written and vague",
-    "limited to what is needed",
-    "applied to everyone always",
-    "reviewed only by lawyers"
+    "report stops only when asked",
+    "record reasons for every stop",
+    "justify stops after any complaint",
+    "document only the longest stops"
    ],
    "answer": "B",
-   "why": "Narrowly tailored means the rule reaches only as far as the stated problem requires."
+   "why": "A documented justification for each stop means a written reason for every single stop."
   },
   {
    "n": 11,
    "unit": "Reading",
-   "stem": "A note says the officer 'acted within the scope of duty.' The officer:",
+   "stem": "A log entry reads 'situation resolved without further incident.' The entry means:",
    "options": [
-    "exceeded assigned authority",
-    "acted without any orders",
-    "stayed inside assigned duties",
-    "ignored all department rules"
+    "the call is still active",
+    "a second unit responded",
+    "no additional problems arose",
+    "the suspect escaped the scene"
    ],
    "answer": "C",
-   "why": "Acting within scope means the conduct stayed inside the officer's assigned duties."
+   "why": "Without further incident means nothing else disruptive happened after the situation settled."
   },
   {
    "n": 12,
    "unit": "Reading",
-   "stem": "A memo calls the discrepancy 'an isolated incident.' The discrepancy was:",
+   "stem": "A chief calls the staffing report 'a snapshot, not a trend.' The report shows:",
    "options": [
-    "part of a pattern",
-    "widely reported already",
-    "still fully unexplained",
-    "a single, rare event"
+    "years of steady decline",
+    "a proven long pattern",
+    "a forecast for next year",
+    "conditions at one moment"
    ],
    "answer": "D",
-   "why": "Isolated means it stood alone rather than repeating, so it was a single rare event."
+   "why": "A snapshot captures one moment in time rather than a direction over months."
   },
   {
    "n": 13,
    "unit": "Grammar",
-   "stem": "Pick the sentence where the semicolon is used correctly.",
+   "stem": "Choose the sentence with correct subject and verb agreement.",
    "options": [
-    "The gate was locked; the officer used the key.",
-    "The gate was locked; and the officer had used it.",
-    "The gate was locked, the officer then used the key.",
-    "The gate was locked; the officer's key was used."
+    "Neither the sergeant nor the officers are available.",
+    "Neither the sergeant nor the officers is available.",
+    "Neither the sergeant nor the officer are available.",
+    "Neither the sergeants nor the officer were available."
    ],
    "answer": "A",
-   "why": "A semicolon joins two independent clauses with no conjunction between them."
+   "why": "With neither and nor, the verb agrees with the nearer subject, officers, so are is correct."
   },
   {
    "n": 14,
    "unit": "Grammar",
-   "stem": "Pick the sentence that uses who and whom correctly.",
+   "stem": "Choose the sentence that uses its and it's correctly.",
    "options": [
-    "Who did the sergeant assign to the case?",
-    "Whom did the sergeant assign to the case?",
-    "Whom was assigned to the case then?",
-    "Who the sergeant assigned remains unknown now."
+    "The unit lost it's radio during the pursuit.",
+    "The unit lost its radio during the pursuit.",
+    "The unit lost its' radio during the pursuit.",
+    "The unit lost its radio during it's pursuit."
    ],
    "answer": "B",
-   "why": "Whom is the object of assign, so the object form belongs in this question."
+   "why": "Its is the possessive form here, and the contraction it's would mean it is."
   },
   {
    "n": 15,
    "unit": "Grammar",
-   "stem": "Pick the sentence with no misplaced modifier.",
+   "stem": "Choose the option that is a complete sentence.",
    "options": [
-    "Covered in mud, the officer inspected the truck.",
-    "The officer inspected the truck covered in mud.",
-    "The officer, covered in mud, inspected the truck.",
-    "Inspecting the truck, the mud covered him."
+    "Because the report was filed late.",
+    "The report, filed late by the sergeant.",
+    "The sergeant filed the report late.",
+    "Filed late by the sergeant last night."
    ],
    "answer": "C",
-   "why": "The commas attach covered in mud to the officer, who is the person described."
+   "why": "Only this option pairs a subject with a finite verb and stands on its own."
   },
   {
    "n": 16,
    "unit": "Grammar",
-   "stem": "Pick the sentence with correct comma use.",
+   "stem": "Choose the sentence with correctly formed past-tense verbs.",
    "options": [
-    "After the briefing; the squad deployed.",
-    "After, the briefing the squad deployed.",
-    "After the briefing the squad, deployed.",
-    "After the briefing, the squad deployed."
+    "The officer run after the suspect and caught him.",
+    "The officer ran after the suspect and catched him.",
+    "The officer runned after the suspect and caught him.",
+    "The officer ran after the suspect and caught him."
    ],
    "answer": "D",
-   "why": "An introductory phrase closes with a comma before the main clause begins."
+   "why": "Both verbs are irregular, so the past tense is ran paired with caught."
   },
   {
    "n": 17,
    "unit": "Grammar",
-   "stem": "Pick the sentence that is free of wordiness.",
+   "stem": "Choose the clearest, most concise version of this note.",
    "options": [
-    "The officer then exited the vehicle.",
-    "The officer then did exit the vehicle.",
-    "The officer proceeded to exit the vehicle.",
-    "An exit was made by the officer."
+    "The officer then left the scene quickly.",
+    "The officer then proceeded to leave the scene.",
+    "The officer made a departure from the scene.",
+    "A departure was then made by the officer."
    ],
    "answer": "A",
-   "why": "One clear subject and one plain verb carry the meaning without padded phrasing."
+   "why": "One subject and one plain verb carry the meaning without padded wording."
   },
   {
    "n": 18,
    "unit": "Logic",
-   "stem": "Every armored van is tracked by GPS. Van 7 is not tracked by GPS. Therefore Van 7:",
+   "stem": "Only officers with range certification may staff the tower. Park staffed the tower. Therefore Park:",
    "options": [
-    "is an armored van",
-    "is not an armored van",
-    "lost its tracker today",
-    "will be tracked soon"
+    "lacks range certification",
+    "holds range certification",
+    "failed the range test",
+    "skipped the tower shift"
    ],
    "answer": "B",
-   "why": "GPS tracking follows from armored status, so an untracked van cannot be armored."
+   "why": "Tower duty is open only to certified officers, so staffing it proves Park is certified."
   },
   {
    "n": 19,
    "unit": "Logic",
-   "stem": "If the sirens sound, the gates close. The gates closed. Therefore:",
+   "stem": "If the vault door opens, the silent alarm trips. The silent alarm did not trip. Therefore:",
    "options": [
-    "the sirens surely sounded",
-    "the sirens were never heard",
-    "nothing certain about sirens",
-    "the gates will reopen soon"
+    "the vault door was opened",
+    "the alarm was switched off",
+    "the vault door stayed shut",
+    "the vault opens tomorrow"
    ],
    "answer": "C",
-   "why": "Other triggers can also close the gates, so the sirens are not proven either way."
+   "why": "An opened door would have tripped the alarm, so no trip means the door stayed shut."
   },
   {
    "n": 20,
    "unit": "Logic",
-   "stem": "Four reports are filed: S before T, U after T, and V before S. Which report is filed last?",
+   "stem": "Calls queue in order: D is before A, A is before B, and B is before C. Which call is handled first?",
    "options": [
-    "Report V",
-    "Report S",
-    "Report T",
-    "Report U"
+    "Call A",
+    "Call B",
+    "Call C",
+    "Call D"
    ],
    "answer": "D",
-   "why": "The order runs V then S then T then U, so Report U comes last."
+   "why": "The chain runs D then A then B then C, placing Call D at the front."
   },
   {
    "n": 21,
    "unit": "Logic",
-   "stem": "Some cadets are marksmen, and every marksman qualified on the rifle. Therefore:",
+   "stem": "All evidence held past 90 days requires written review. Item 14 had no written review. Therefore item 14:",
    "options": [
-    "some cadets qualified on the rifle",
-    "every cadet qualified on the rifle",
-    "no cadet qualified on the rifle",
-    "all qualified rifle shooters are cadets"
+    "was not held past 90 days",
+    "was held for exactly 90 days",
+    "was reviewed by voice only",
+    "was destroyed before any review"
    ],
    "answer": "A",
-   "why": "The cadets who are marksmen must have qualified, so at least some cadets did."
+   "why": "A written review is mandatory past ninety days, so its absence shows the item was released earlier."
   },
   {
    "n": 22,
    "unit": "Data",
-   "stem": "A table lists monthly use-of-force reports of 5, 9, 12, 14 and 20. Median?",
+   "stem": "Weekly stops were 62, 58, 71, 65 and 60. What is the median?",
    "options": [
-    "9 reports",
-    "12 reports",
-    "14 reports",
-    "20 reports"
+    "60 stops",
+    "62 stops",
+    "65 stops",
+    "71 stops"
    ],
    "answer": "B",
-   "why": "The five values are already ordered, so the middle value is twelve reports."
+   "why": "Sorted as 58, 60, 62, 65 and 71, the middle value is sixty-two stops."
   },
   {
    "n": 23,
    "unit": "Data",
-   "stem": "A table shows 64 burglaries in one year and 80 the next. Percent increase?",
+   "stem": "A table shows 80 citations in March and 100 in April. Percent increase?",
    "options": [
-    "20 percent",
-    "22 percent",
-    "25 percent",
-    "30 percent"
+    "20 percent increase",
+    "22 percent increase",
+    "25 percent increase",
+    "30 percent increase"
    ],
    "answer": "C",
-   "why": "The rise of sixteen burglaries over a base of sixty-four is a twenty-five percent increase."
+   "why": "The rise of twenty over a base of eighty equals twenty-five percent more citations."
   },
   {
    "n": 24,
    "unit": "Data",
-   "stem": "A chart shows call volume climbing steadily while average response time also climbs. The chart suggests:",
+   "stem": "A chart shows stops flat near 40 while arrests fall from 20 to 12. The chart shows:",
    "options": [
-    "calls fell as time rose",
-    "response times fell sharply",
-    "both measures stayed flat",
-    "volume rose with response time"
+    "stops and arrests both fell",
+    "arrests rose as stops fell",
+    "stops dropped sharply too",
+    "arrests fell while stops held"
    ],
    "answer": "D",
-   "why": "Both lines move upward together, so volume and response time rose in step."
+   "why": "The stop line stays near forty while only arrests decline, so just arrests moved."
   },
   {
    "n": 25,
    "unit": "Observation",
-   "stem": "The broadcast described a blue coupe with plate 6HN-402 last seen on Fifth. The plate was:",
+   "stem": "The bulletin described a black SUV with plate 8LP-517 near Oak and Third. The plate was:",
    "options": [
-    "6HN-402",
-    "6HN-420",
-    "6NH-402",
-    "6HN-410"
+    "8LP-517",
+    "8PL-517",
+    "8LP-571",
+    "8LP-751"
    ],
    "answer": "A",
-   "why": "The broadcast gives the letters H then N and the digits four zero two."
+   "why": "Detail recall: the letters stay in order and the digits run five one seven."
   },
   {
    "n": 26,
    "unit": "Observation",
-   "stem": "The bulletin said the missing juvenile was last seen in a yellow raincoat near Lincoln Park. The coat was:",
+   "stem": "The report states the alarm rang at 2142 and crews cleared at 2205. Alarm time was:",
    "options": [
-    "orange",
-    "yellow",
-    "green",
-    "grey"
+    "2205 hours",
+    "2142 hours",
+    "2152 hours",
+    "2124 hours"
    ],
    "answer": "B",
-   "why": "The bulletin names a yellow raincoat, so the coat color recalled is yellow."
+   "why": "The alarm sounded at twenty-one forty-two, with clearing logged twenty-three minutes later."
   },
   {
    "n": 27,
    "unit": "Observation",
-   "stem": "The report notes the front left tire was flat on the grey truck. The flat tire was:",
+   "stem": "The description said the man wore a brown jacket and drove a white sedan. The sedan was:",
    "options": [
-    "rear right",
-    "rear left",
-    "front left",
-    "front right"
+    "brown in color",
+    "grey in color",
+    "white in color",
+    "blue in color"
    ],
    "answer": "C",
-   "why": "The report places the flat on the front left tire of the grey truck."
+   "why": "The jacket was brown, but the description gives the sedan as white."
   },
   {
    "n": 28,
    "unit": "Vocabulary",
-   "stem": "'The officer's conduct was deemed egregious.' Egregious means:",
+   "stem": "'The department's response was deemed deficient.' Deficient means:",
    "options": [
-    "wholly appropriate",
-    "clearly accidental",
-    "thoroughly documented",
-    "outstandingly bad"
+    "entirely complete and final",
+    "fully documented upfront",
+    "promptly delivered on time",
+    "lacking what is needed"
    ],
    "answer": "D",
-   "why": "Egregious describes conduct that is conspicuously and outstandingly bad."
+   "why": "Deficient describes something missing what it should have contained."
   },
   {
    "n": 29,
    "unit": "Vocabulary",
-   "stem": "'The deputy's report was terse.' Terse means:",
+   "stem": "'The sergeant's account was corroborated by video.' Corroborated means:",
    "options": [
-    "brief and sharp",
-    "long and detailed",
-    "warm and friendly",
-    "vague and unclear"
+    "supported by evidence",
+    "contradicted by video",
+    "withdrawn by the sergeant",
+    "recorded in a log"
    ],
    "answer": "A",
-   "why": "Terse means using few words, often in a clipped and abrupt way."
+   "why": "To corroborate is to strengthen a statement with independent supporting evidence."
   },
   {
    "n": 30,
    "unit": "Vocabulary",
-   "stem": "'The search was conducted pursuant to a warrant.' Pursuant to means:",
+   "stem": "'The officer was admonished for the late report.' Admonished means:",
    "options": [
-    "in spite of",
-    "in accordance with",
-    "in place of",
-    "without regard to"
+    "publicly praised",
+    "warned or reprimanded",
+    "fully cleared",
+    "quietly promoted"
    ],
    "answer": "B",
-   "why": "Pursuant to means done in accordance with the authority cited."
+   "why": "To admonish someone is to warn or reprimand them for a fault."
   },
   {
    "n": 31,
    "unit": "Judgment",
-   "stem": "A driver refuses to sign a citation but stays calm and seated. Your best response?",
+   "stem": "A tenant reports a neighbor yelling threats through a wall, no weapons seen. First action?",
    "options": [
-    "arrest the driver for refusing signature",
-    "sign the citation on the driver's behalf",
-    "note refusal, explain process and release",
-    "threaten booking to gain compliance now"
+    "knock and demand quiet immediately",
+    "advise the tenant to move out",
+    "separate the parties and check weapons",
+    "wait until the noise stops"
    ],
    "answer": "C",
-   "why": "Refusing a signature is not an arrest offense, so document it, explain the process and release."
+   "why": "Policy first: make contact lawfully, separate the parties and check for weapons before talking."
   },
   {
    "n": 32,
    "unit": "Judgment",
-   "stem": "You see a fellow officer take cash from a driver during a stop. You should:",
+   "stem": "A driver you stopped offers to 'take care of you' for skipping the ticket. You should:",
    "options": [
-    "look away and mention nothing later",
-    "confront him loudly at the scene",
-    "wait and note it next month",
-    "report it to a supervisor promptly"
+    "accept quietly and note nothing",
+    "split the money with your partner",
+    "ignore it and let him go",
+    "refuse and report the offer"
    ],
    "answer": "D",
-   "why": "Policy requires prompt reporting up the chain, without a street confrontation that risks safety."
+   "why": "That offer is attempted bribery, so refuse it, stay safe and document it promptly."
   },
   {
    "n": 33,
    "unit": "Judgment",
-   "stem": "A resident demands your badge number and curses at you loudly. You should:",
+   "stem": "A woman insists her ex is 'watching the house' but reports no crime yet. Best response?",
    "options": [
-    "give the number calmly and explain the policy",
-    "refuse and warn him about disorderly conduct",
-    "walk away and say nothing more to him",
-    "raise your voice until he finally backs off"
+    "document the concern and explain options",
+    "dismiss it as a private matter",
+    "arrest the ex without evidence",
+    "promise patrols every single night"
    ],
    "answer": "A",
-   "why": "Badge numbers are public, so provide it calmly and explain the policy without escalating."
+   "why": "Follow policy, keep the contact calm, and explain what she can document for follow-up."
   }
  ]
 };
