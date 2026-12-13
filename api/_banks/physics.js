@@ -1,8 +1,8 @@
-// Offline fallback for the Physics deck (Unit 3 collisions and momentum). The live set is
+// Offline fallback for the Physics deck (Unit 3 momentum and impulse). The live set is
 // fetched from https://royceai.com/tutor/drill/physics.json; this copy only serves if that fails.
 module.exports = {
  "id": "physics",
- "title": "Physics — Unit 3 Collisions and Momentum",
+ "title": "Physics — Unit 3 Momentum and Impulse",
  "generated": "2026-12-12",
  "source": "Teacher's Unit 3 learning targets 3.1-3.3 (momentum, impulse, collision mitigation), CA NGSS HS-PS2-1/2-2/2-3. Test Wednesday 2026-12-16.",
  "courses": [
@@ -16,198 +16,198 @@ module.exports = {
     {
      "n": 1,
      "course": "Physics",
-     "unit": "Momentum definition",
-     "stem": "Which equation gives momentum, and in what units?",
+     "unit": "Distance vs displacement",
+     "stem": "A runner completes three laps of a 100 m track. Distance and displacement?",
      "options": [
-      "p equals mass times velocity, in kilogram meters per second",
-      "p equals mass times acceleration, in kilogram meters per second",
-      "p equals mass times velocity, in newtons per second",
-      "p equals force times time, in kilogram meters per second"
+      "300 m of distance and 0 m of displacement",
+      "300 m of distance and 300 m of displacement",
+      "100 m of distance and 0 m of displacement",
+      "0 m of distance and 300 m of displacement"
      ],
      "answer": "A",
-     "why": "Momentum is p = mv, so the units are kg × m/s, written kg·m/s.",
+     "why": "Distance counts the whole path, 3 × 100 = 300 m, while displacement is start to finish, which is zero.",
      "option_words": [
-      10,
-      10,
       9,
-      10
+      9,
+      9,
+      9
      ]
     },
     {
      "n": 2,
      "course": "Physics",
-     "unit": "Vector sign",
-     "stem": "What does the sign of a one-dimensional momentum value tell you?",
+     "unit": "Scalar vs vector",
+     "stem": "Which pair are both vector quantities?",
      "options": [
-      "Whether the object is speeding up or slowing down",
-      "The direction of motion along your chosen axis",
-      "Whether the collision was elastic or inelastic",
-      "Whether momentum was conserved in that collision"
+      "Distance and speed",
+      "Velocity and displacement",
+      "Speed and time",
+      "Mass and momentum"
      ],
      "answer": "B",
-     "why": "Momentum is a vector, so the sign is direction; choose a positive axis before computing anything.",
+     "why": "Distance and speed have magnitude only; velocity and displacement carry direction.",
      "option_words": [
-      9,
-      8,
-      7,
-      7
+      3,
+      3,
+      3,
+      3
      ]
     },
     {
      "n": 3,
      "course": "Physics",
-     "unit": "Change in velocity",
-     "stem": "Which expression correctly gives the change in velocity?",
+     "unit": "Vector list",
+     "stem": "Which quantity is a scalar?",
      "options": [
-      "Initial velocity minus final velocity, keeping the signs",
-      "Final velocity plus initial velocity, ignoring the signs",
-      "Final velocity minus initial velocity, keeping the signs",
-      "The larger speed minus the smaller speed, ignoring direction"
+      "Velocity",
+      "Acceleration",
+      "Speed",
+      "Momentum"
      ],
      "answer": "C",
-     "why": "Δv = v_final − v_initial, so a rebound such as 8 then −6 gives −14 m/s, not 2 m/s.",
+     "why": "Speed reports magnitude only, while velocity, acceleration and momentum each carry a direction.",
      "option_words": [
-      8,
-      8,
-      8,
-      9
+      1,
+      1,
+      1,
+      1
      ]
     },
     {
      "n": 4,
      "course": "Physics",
-     "unit": "Change in momentum",
-     "stem": "Which expression gives the change in momentum?",
+     "unit": "Average speed",
+     "stem": "A cyclist covers 1,200 m of path in 100 s. What is average speed?",
      "options": [
-      "Mass times velocity, without subtracting the initial value",
-      "Force divided by the time, or final minus initial",
-      "Mass times acceleration, without subtracting the initial value",
-      "Mass times the change in velocity, or final minus initial"
+      "4 m/s",
+      "120 m/s",
+      "1.2 m/s",
+      "12 m/s"
      ],
      "answer": "D",
-     "why": "Δp = mΔv is the same as p_final − p_initial, and both give the vector change.",
+     "why": "Average speed uses total path length over time, so 1,200 ÷ 100 = 12 m/s.",
      "option_words": [
-      8,
-      9,
-      8,
-      10
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 5,
      "course": "Physics",
-     "unit": "Rebound calculation",
-     "stem": "A 0.4 kg ball moves at +12 m/s and rebounds at −9 m/s. What is Δp?",
+     "unit": "Average velocity",
+     "stem": "The same cyclist finishes 400 m north of the start in 100 s. Average velocity?",
      "options": [
-      "Negative 8.4 kg·m/s, because the velocity change is negative twenty-one",
-      "Negative 1.2 kg·m/s, because the velocity change is negative three",
-      "Positive 8.4 kg·m/s, because the speed change is twenty-one",
-      "Negative 8.4 kg·m/s, because the speed change is negative three"
+      "4 m/s north",
+      "12 m/s north",
+      "4 m/s east",
+      "40 m/s north"
      ],
      "answer": "A",
-     "why": "Δv = −9 − 12 = −21 m/s, so Δp = 0.4 × (−21) = −8.4 kg·m/s.",
+     "why": "Average velocity uses displacement over time, 400 ÷ 100 = 4 m/s toward the north.",
      "option_words": [
-      10,
-      10,
-      9,
-      10
+      3,
+      3,
+      3,
+      3
      ]
     },
     {
      "n": 6,
      "course": "Physics",
-     "unit": "Momentum calculation",
-     "stem": "A 0.15 kg ball travels at 20 m/s. What is its momentum?",
+     "unit": "Position graph",
+     "stem": "On a position against time graph, what does the slope represent?",
      "options": [
-      "Thirty kg·m/s, from mass times velocity",
-      "Three kg·m/s, from mass times velocity",
-      "Zero point three kg·m/s, from mass times velocity",
-      "Three hundred kg·m/s, from mass times velocity"
+      "Acceleration",
+      "Velocity",
+      "Displacement",
+      "Distance"
      ],
      "answer": "B",
-     "why": "p = 0.15 × 20 = 3 kg·m/s in the direction the ball is moving.",
+     "why": "Slope is change in position over change in time, which is velocity; a flat line means at rest.",
      "option_words": [
-      6,
-      6,
-      8,
-      7
+      1,
+      1,
+      1,
+      1
      ]
     },
     {
      "n": 7,
      "course": "Physics",
-     "unit": "Conservation condition",
-     "stem": "When is the total momentum of a system conserved?",
+     "unit": "Velocity graph",
+     "stem": "What does the slope of a velocity-time graph mean?",
      "options": [
-      "When the net external force on the system is large",
-      "When the collision is perfectly elastic rather than inelastic",
-      "When the net external force on the system is zero",
-      "When the objects have equal masses and equal speeds"
+      "Velocity",
+      "Displacement",
+      "Acceleration",
+      "Momentum"
      ],
      "answer": "C",
-     "why": "Conservation follows from Newton's second law only when nothing outside the system pushes on it.",
+     "why": "Slope is change in velocity over time, which is acceleration; the area underneath is displacement.",
      "option_words": [
-      10,
-      9,
-      10,
-      9
+      1,
+      1,
+      1,
+      1
      ]
     },
     {
      "n": 8,
      "course": "Physics",
-     "unit": "Two-object equation",
-     "stem": "Which equation states conservation for two interacting objects?",
+     "unit": "Graph area",
+     "stem": "What does the area under a velocity against time graph give?",
      "options": [
-      "m one delta v one minus m two delta v two equals zero",
-      "m one v one plus m two v two equals the total mass",
-      "m one delta v one equals m two delta v two times zero",
-      "m one delta v one plus m two delta v two equals zero"
+      "Acceleration",
+      "Speed",
+      "Force",
+      "Displacement"
      ],
      "answer": "D",
-     "why": "Her equation is m₁Δv₁ + m₂Δv₂ = 0, which rearranges to m₁Δv₁ = −m₂Δv₂.",
+     "why": "Multiplying velocity by time gives a distance, so the area under the curve is the displacement.",
      "option_words": [
-      13,
-      13,
-      13,
-      13
+      1,
+      1,
+      1,
+      1
      ]
     },
     {
      "n": 9,
      "course": "Physics",
-     "unit": "Equation meaning",
-     "stem": "What does m one delta v one equals negative m two delta v two mean?",
+     "unit": "Dot diagram",
+     "stem": "A dot diagram shows dots getting farther apart at equal time intervals. What is happening?",
      "options": [
-      "The two objects gain equal and opposite momentum changes",
-      "The two objects gain equal momentum in the same direction",
-      "The heavier object always loses all of its momentum",
-      "The total momentum doubles when the objects collide"
+      "The object is speeding up",
+      "The object is slowing down",
+      "The object is at rest",
+      "The object is moving backward"
      ],
      "answer": "A",
-     "why": "One object's momentum gain is exactly the other's loss, which is Newton's third law in momentum language.",
+     "why": "More distance in the same time means a bigger velocity, so the spacing growing means speeding up.",
      "option_words": [
-      9,
-      10,
-      9,
-      8
+      5,
+      5,
+      5,
+      5
      ]
     },
     {
      "n": 10,
      "course": "Physics",
-     "unit": "Perfectly inelastic",
-     "stem": "What happens in a perfectly inelastic collision?",
+     "unit": "Acceleration equation",
+     "stem": "Which equation gives acceleration?",
      "options": [
-      "The objects bounce apart with their original speeds",
-      "The objects stick together and share one final velocity",
-      "The objects lose all of their momentum to friction",
-      "The objects conserve kinetic energy as well as momentum"
+      "Change in time divided by the change in velocity",
+      "Change in velocity divided by the change in time",
+      "Change in velocity multiplied by the change in time",
+      "Change in position divided by the change in time"
      ],
      "answer": "B",
-     "why": "Sticking together gives a single combined mass and velocity, and it loses the most kinetic energy.",
+     "why": "a = Δv/Δt, so the unit is metres per second squared.",
      "option_words": [
-      8,
+      9,
       9,
       9,
       9
@@ -216,461 +216,461 @@ module.exports = {
     {
      "n": 11,
      "course": "Physics",
-     "unit": "Elastic collision",
-     "stem": "Which statement about an elastic collision is correct?",
+     "unit": "Fred problem",
+     "stem": "Fred goes from 20 mph to 60 mph in 8 s. What is his acceleration?",
      "options": [
-      "Kinetic energy is lost but momentum is conserved",
-      "Kinetic energy is conserved but momentum is lost",
-      "Kinetic energy and momentum are both conserved",
-      "Neither kinetic energy nor momentum is conserved"
+      "8 mph per second forward",
+      "40 mph per second forward",
+      "5 mph per second forward",
+      "2.5 mph per second forward"
      ],
      "answer": "C",
-     "why": "Elastic means both are conserved; nearly all real collisions lose some kinetic energy to sound and heat.",
+     "why": "Δv = 60 − 20 = 40 mph forward, and 40 ÷ 8 = 5 mph/s forward, keeping her units.",
      "option_words": [
-      8,
-      8,
-      7,
-      7
+      5,
+      5,
+      5,
+      5
      ]
     },
     {
      "n": 12,
      "course": "Physics",
-     "unit": "Kinetic energy",
-     "stem": "In an inelastic collision, which quantities behave how?",
+     "unit": "Acceleration standard",
+     "stem": "A car goes from 0 to 30 m/s in 5 s. What is its acceleration?",
      "options": [
-      "Both momentum and kinetic energy are conserved",
-      "Momentum is not conserved, kinetic energy is conserved",
-      "Neither momentum nor kinetic energy is conserved",
-      "Momentum is conserved, kinetic energy is not conserved"
+      "150 m/s²",
+      "0.17 m/s²",
+      "30 m/s²",
+      "6 m/s²"
      ],
      "answer": "D",
-     "why": "Deformation, sound and heat convert kinetic energy, but the total momentum still balances.",
+     "why": "a = 30 ÷ 5 = 6 m/s², in the direction of the motion.",
      "option_words": [
-      7,
-      8,
-      7,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 13,
      "course": "Physics",
-     "unit": "Stick together",
-     "stem": "A 2 kg cart at 3 m/s hits a 4 kg cart at rest and they stick. Final velocity?",
+     "unit": "Negative acceleration",
+     "stem": "An object accelerates in the direction opposite its motion. What is happening?",
      "options": [
-      "One m/s, because six kg·m/s is shared by six kg",
-      "Two m/s, because six kg·m/s is shared by six kg",
-      "Three m/s, because six kg·m/s is shared by six kg",
-      "One m/s, because twelve kg·m/s is shared by six kg"
+      "It is slowing down",
+      "It is speeding up",
+      "It is moving backward",
+      "It has no acceleration"
      ],
      "answer": "A",
-     "why": "Total momentum is 6 kg·m/s and the combined mass is 6 kg, so v = 1 m/s in the original direction.",
+     "why": "Acceleration opposite the velocity reduces speed; negative acceleration alone does not mean moving backward.",
      "option_words": [
-      10,
-      10,
-      10,
-      10
+      4,
+      4,
+      4,
+      4
      ]
     },
     {
      "n": 14,
      "course": "Physics",
-     "unit": "Opposite momenta",
-     "stem": "A 3 kg cart at +2 m/s meets a 2 kg cart at −3 m/s. Total momentum?",
+     "unit": "Newton's first law",
+     "stem": "Which statement is Newton's first law?",
      "options": [
-      "Six kg·m/s, because both momenta add together",
-      "Zero, because the two momenta cancel exactly",
-      "Negative six kg·m/s, because both momenta add together",
-      "One kg·m/s, because the momenta partly cancel"
+      "An object keeps its motion even if a net force acts",
+      "An object keeps its motion unless a net force acts",
+      "An object keeps its motion while a mild net force acts",
+      "An object keeps its motion whenever a net force acts"
      ],
      "answer": "B",
-     "why": "3 × 2 = +6 and 2 × (−3) = −6, so the total is zero and stays zero after they interact.",
+     "why": "Inertia means no change of motion without a net external force acting on that object.",
      "option_words": [
-      7,
-      7,
-      8,
-      7
+      11,
+      10,
+      11,
+      10
      ]
     },
     {
      "n": 15,
      "course": "Physics",
-     "unit": "Equal momentum energy",
-     "stem": "Two objects have equal momentum. Which has more kinetic energy?",
+     "unit": "Inertia measure",
+     "stem": "What measures how much inertia an object has?",
      "options": [
-      "The heavier one, because kinetic energy is momentum squared over twice mass",
-      "They have equal kinetic energy whenever their momenta are equal",
-      "The lighter one, because kinetic energy is momentum squared over twice mass",
-      "Neither, because kinetic energy is not defined for equal momenta"
+      "Its weight",
+      "Its speed",
+      "Its mass",
+      "Its volume"
      ],
      "answer": "C",
-     "why": "KE = p²/2m, so at the same p the smaller mass carries the larger kinetic energy.",
+     "why": "Mass is the measure of inertia; weight is a force and changes with gravity.",
      "option_words": [
-      12,
-      10,
-      12,
-      10
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 16,
      "course": "Physics",
-     "unit": "Second law",
-     "stem": "Which equation expresses Newton's second law?",
+     "unit": "Newton's second law",
+     "stem": "Which statement describes Newton's second law?",
      "options": [
-      "Force equals mass times velocity for the net force",
-      "Force equals mass divided by acceleration for the net force",
-      "Force equals momentum divided by mass for the net force",
-      "Force equals mass times acceleration for the net force"
+      "Acceleration is proportional to mass and inversely to net force",
+      "Acceleration is independent of net force when mass is constant",
+      "Acceleration equals the product of net force and mass",
+      "Acceleration is proportional to net force and inversely to mass"
      ],
      "answer": "D",
-     "why": "F = ma uses the net force; momentum enters once the acceleration is written as Δv/Δt.",
+     "why": "F = ma: more net force means more acceleration, and more mass means less for the same force.",
      "option_words": [
+      10,
+      10,
       9,
-      10,
-      10,
-      9
+      10
      ]
     },
     {
      "n": 17,
      "course": "Physics",
-     "unit": "Bridge equation",
-     "stem": "Which equation connects Newton's second law to momentum?",
+     "unit": "Newton equation",
+     "stem": "A 4 kg object feels a net force of 12 N. What is its acceleration?",
      "options": [
-      "Force equals mass times delta v divided by delta t",
-      "Force equals mass times velocity divided by delta v",
-      "Force equals mass times delta t divided by delta v",
-      "Force equals delta v divided by mass times delta t"
+      "3 m/s²",
+      "48 m/s²",
+      "0.33 m/s²",
+      "8 m/s²"
      ],
      "answer": "A",
-     "why": "Substituting a = Δv/Δt into F = ma gives F = mΔv/Δt, which is the impulse relationship.",
+     "why": "a = F/m = 12/4 = 3 m/s², pointing in the same direction as the net force.",
      "option_words": [
-      10,
-      9,
-      10,
-      10
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 18,
      "course": "Physics",
-     "unit": "Net force zero",
-     "stem": "A system has zero net external force. What happens to its total momentum?",
+     "unit": "Newton unit",
+     "stem": "One newton is equivalent to which base-unit combination?",
      "options": [
-      "It doubles as the objects collide and separate",
-      "It stays constant throughout the entire interaction",
-      "It becomes zero as soon as the objects collide",
-      "It changes direction but keeps the same magnitude"
+      "1 kg·m/s",
+      "1 kg·m/s²",
+      "1 kg·m²/s²",
+      "1 kg/m/s²"
      ],
      "answer": "B",
-     "why": "That is the conservation condition: no outside push means no change in total momentum.",
+     "why": "A newton is one kilogram accelerated at one metre per second squared, so 1 N = 1 kg·m/s².",
      "option_words": [
-      8,
-      7,
-      9,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 19,
      "course": "Physics",
-     "unit": "External force",
-     "stem": "A ball falls toward the floor. Why is its momentum not conserved during the fall?",
+     "unit": "Newton's third law",
+     "stem": "Which sentence states Newton's third law of motion?",
      "options": [
-      "Air resistance is the only force acting on the ball",
-      "The ball is accelerating, so momentum cannot be defined",
-      "Gravity is an external force acting on the ball",
-      "Momentum is only conserved for objects that are touching"
+      "Every action force produces half an opposite reaction force",
+      "Action and reaction forces cancel because they act on one object",
+      "Every action force has an equal and opposite reaction force",
+      "Reaction forces appear only after the action force has ended"
      ],
      "answer": "C",
-     "why": "Gravity adds momentum downward every instant, so the system is not closed unless the ball and Earth are included.",
+     "why": "The pair is equal and opposite but acts on two different objects, which is why they cannot cancel.",
      "option_words": [
+      9,
+      11,
       10,
-      9,
-      9,
-      9
+      10
      ]
     },
     {
      "n": 20,
      "course": "Physics",
-     "unit": "Real trial loss",
-     "stem": "A lab trial shows momentum after slightly less than before. What is the best explanation?",
+     "unit": "Third law objects",
+     "stem": "Why don't action and reaction forces cancel each other?",
      "options": [
-      "The law of conservation of momentum has been disproved",
-      "The carts lost mass during the collision itself",
-      "The equipment measured momentum in the wrong units",
-      "External forces such as friction, plus measurement error"
+      "They act on one object at two different times",
+      "They are unequal in size, by definition of force",
+      "They both point in the same direction always",
+      "They act on two different objects in the pair"
      ],
      "answer": "D",
-     "why": "Small losses come from friction and imperfect measurement, which is why the excelling answer names them.",
+     "why": "Cancelling requires both forces on one object; a third-law pair is split across two bodies.",
      "option_words": [
       9,
+      9,
       8,
-      8,
-      8
+      9
      ]
     },
     {
      "n": 21,
      "course": "Physics",
-     "unit": "Data interpretation",
-     "stem": "A table gives momentum before and after a collision. What shows conservation?",
+     "unit": "Mass vs weight",
+     "stem": "A 25 kg crate sits on Earth. What is its weight, and which way does the vector point?",
      "options": [
-      "The totals match within the stated uncertainty",
-      "The individual momenta are identical before and after",
-      "The total after is larger than the total before",
-      "The velocities are the same before and after"
+      "245 N, pushed down",
+      "245 N, pushed east",
+      "245 N, pushed west",
+      "245 N, pushed away"
      ],
      "answer": "A",
-     "why": "Individual momenta change; the total is what must match, allowing for experimental uncertainty.",
+     "why": "Weight = mg, so 25 × 9.8 ≈ 245 N directed downward toward Earth's centre.",
      "option_words": [
-      7,
-      8,
-      9,
-      8
+      4,
+      4,
+      4,
+      4
      ]
     },
     {
      "n": 22,
      "course": "Physics",
-     "unit": "Doubling speed",
-     "stem": "An object's speed doubles while its mass stays the same. What happens to its momentum?",
+     "unit": "Mass vs weight",
+     "stem": "Compare mass and weight for the crate that is sitting on Earth.",
      "options": [
-      "It quadruples, because momentum is proportional to velocity squared",
-      "It doubles, because momentum is proportional to velocity",
-      "It stays the same, because mass has not changed",
-      "It halves, because the time between collisions shortens"
+      "Mass varies, weight is fixed",
+      "Mass is fixed, weight varies",
+      "Both fixed, and never change",
+      "Both vary with local gravity"
      ],
      "answer": "B",
-     "why": "p = mv is linear in velocity, so doubling v doubles p, while kinetic energy would quadruple.",
+     "why": "Mass is the amount of matter and does not change; weight is mg, so it changes with local gravity.",
      "option_words": [
-      9,
-      8,
-      9,
-      8
+      5,
+      5,
+      5,
+      5
      ]
     },
     {
      "n": 23,
      "course": "Physics",
-     "unit": "Doubling mass",
-     "stem": "An object's mass doubles at the same velocity. What happens to its momentum?",
+     "unit": "Mechanical equilibrium",
+     "stem": "What is dynamic equilibrium?",
      "options": [
-      "It stays the same, because the velocity has not changed",
-      "It quadruples, because momentum is proportional to mass squared",
-      "It doubles, because momentum is proportional to mass",
-      "It halves, because the heavier object moves more slowly"
+      "At rest with a large net force acting",
+      "Moving with constant acceleration and zero mass",
+      "Moving at constant velocity with zero net force",
+      "Accelerating while the net force stays zero"
      ],
      "answer": "C",
-     "why": "Momentum is linear in mass, so at fixed velocity doubling m doubles p.",
+     "why": "Dynamic equilibrium means motion without acceleration, so the forces balance exactly as they do at rest.",
      "option_words": [
-      10,
-      9,
       8,
-      9
+      7,
+      8,
+      7
      ]
     },
     {
      "n": 24,
      "course": "Physics",
-     "unit": "Momentum graph",
-     "stem": "On a graph of momentum against time, what does the slope represent?",
+     "unit": "Mechanical equilibrium",
+     "stem": "What is static equilibrium?",
      "options": [
-      "The kinetic energy of the object",
-      "The mass of the object in kilograms",
-      "The distance the object has travelled",
-      "The net force acting on the object"
+      "Moving at constant velocity with zero net force",
+      "At rest with a nonzero net force acting",
+      "Moving with a constant acceleration and zero mass",
+      "At rest with zero net force"
      ],
      "answer": "D",
-     "why": "The slope is Δp/Δt, which by Newton's second law equals the net force.",
+     "why": "Static equilibrium is the at-rest case; dynamic equilibrium is the same balance while moving steadily.",
      "option_words": [
-      6,
-      7,
-      6,
-      7
+      8,
+      8,
+      8,
+      6
      ]
     },
     {
      "n": 25,
      "course": "Physics",
-     "unit": "System definition",
-     "stem": "Two carts collide and stick together. What is the system for conservation purposes?",
+     "unit": "Free body check",
+     "stem": "Which force must appear on the free-body diagram of any object near Earth?",
      "options": [
-      "Both carts together, treated as one closed system",
-      "Only the moving cart, because it carries momentum",
-      "Only the stationary cart, because it receives momentum",
-      "The floor, because it supports the carts during impact"
+      "Its weight, drawn downward",
+      "Its weight, drawn along the motion",
+      "Its momentum, drawn downward",
+      "Its inertia, drawn opposite the motion"
      ],
      "answer": "A",
-     "why": "Choosing both carts makes the internal forces cancel, leaving the total momentum unchanged.",
+     "why": "Weight always acts downward toward Earth's centre, regardless of which way the object moves.",
      "option_words": [
-      8,
-      8,
-      8,
-      9
+      4,
+      6,
+      4,
+      6
      ]
     },
     {
      "n": 26,
      "course": "Physics",
-     "unit": "Third law",
-     "stem": "During a collision, how do the two objects' momentum changes compare?",
+     "unit": "Vector arrows",
+     "stem": "A longer force arrow on a diagram indicates what?",
      "options": [
-      "Equal in size and the same in direction",
-      "Equal in size and opposite in direction",
-      "Unequal in size but opposite in direction",
-      "Unrelated, because their masses are different"
+      "A longer time for that force",
+      "A larger magnitude of that force",
+      "A smaller magnitude of that force",
+      "A force acting in the opposite direction"
      ],
      "answer": "B",
-     "why": "Newton's third law makes the forces equal and opposite, so the impulses and momentum changes mirror each other.",
+     "why": "Arrow length encodes magnitude and the arrowhead encodes direction, so longer always means bigger.",
      "option_words": [
-      8,
-      7,
-      7,
-      6
+      6,
+      6,
+      6,
+      7
      ]
     },
     {
      "n": 27,
      "course": "Physics",
-     "unit": "Impulse units",
-     "stem": "Which unit can be used for a change in momentum?",
+     "unit": "Net force",
+     "stem": "Forces of 8 N east and 3 N west act on one box. What is the net force?",
      "options": [
-      "Newton per second, which equals one kilogram meter per second",
-      "Joule, which equals one kilogram meter per second",
-      "Newton second, which equals one kilogram meter per second",
-      "Watt second, which equals one kilogram meter per second"
+      "5 N, directed toward the west",
+      "11 N, directed toward the east",
+      "5 N, directed toward the east",
+      "24 N, directed toward the east"
      ],
      "answer": "C",
-     "why": "N·s and kg·m/s are the same unit, so impulse and momentum change are measured identically.",
+     "why": "The forces oppose, so subtract: 8 − 3 = 5 N toward the east.",
      "option_words": [
-      10,
-      8,
-      9,
-      9
+      6,
+      6,
+      6,
+      6
      ]
     },
     {
      "n": 28,
      "course": "Physics",
-     "unit": "Car momentum change",
-     "stem": "A 1,200 kg car at 15 m/s stops. What is its change in momentum?",
+     "unit": "Balanced forces",
+     "stem": "An object has balanced forces acting on it. What follows?",
      "options": [
-      "Negative eighteen hundred kg·m/s",
-      "Negative eighty thousand kg·m/s",
-      "Negative one hundred eighty thousand kg·m/s",
-      "Negative eighteen thousand kg·m/s"
+      "Its velocity is zero",
+      "Its speed must be zero",
+      "Its mass is zero",
+      "Its acceleration is zero"
      ],
      "answer": "D",
-     "why": "Δp = 1,200 × (0 − 15) = −18,000 kg·m/s, and the force is that divided by the stopping time.",
+     "why": "Balanced forces mean no acceleration, but the object may be moving steadily at constant velocity.",
      "option_words": [
       4,
+      5,
       4,
-      6,
       4
      ]
     },
     {
      "n": 29,
      "course": "Physics",
-     "unit": "Recoil",
-     "stem": "A cannon fires a shell forward. What happens to the cannon?",
+     "unit": "Momentum rearrangement",
+     "stem": "An object has momentum 24 kg·m/s and mass 6 kg. What is its velocity?",
      "options": [
-      "It moves backward, carrying equal and opposite momentum",
-      "It stays still, because the shell carries all the momentum",
-      "It moves forward, carrying the same momentum as the shell",
-      "It moves backward, carrying twice the shell's momentum"
+      "4 m/s",
+      "144 m/s",
+      "0.25 m/s",
+      "18 m/s"
      ],
      "answer": "A",
-     "why": "Before firing the total is zero, so the cannon's backward momentum must equal the shell's forward momentum.",
+     "why": "v = p/m from p = mv, so 24 ÷ 6 = 4 m/s in the direction of the momentum.",
      "option_words": [
-      8,
-      10,
-      10,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 30,
      "course": "Physics",
-     "unit": "Always conserved",
-     "stem": "Which quantity is conserved in every collision, elastic or not?",
+     "unit": "Momentum rearrangement",
+     "stem": "Find the mass of an object with 30 kg·m/s at 5 m/s.",
      "options": [
-      "Total kinetic energy, whether or not the objects deform",
-      "Total momentum, provided no net external force acts",
-      "Total velocity, provided the masses stay constant",
-      "Total force, because the objects push equally hard"
+      "150 kg",
+      "6 kg",
+      "25 kg",
+      "0.17 kg"
      ],
      "answer": "B",
-     "why": "Kinetic energy is lost to deformation and heat, but momentum balances whenever the system is closed.",
+     "why": "m = p/v from p = mv, so 30 ÷ 5 = 6 kg.",
      "option_words": [
-      9,
-      8,
-      7,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 31,
      "course": "Physics",
-     "unit": "Solve for velocity",
-     "stem": "An object has momentum 12 kg·m/s and mass 3 kg. What is its velocity?",
+     "unit": "Momentum units",
+     "stem": "What unit is used for momentum?",
      "options": [
-      "36 m/s, from momentum times mass",
-      "0.25 m/s, from mass over momentum",
-      "4 m/s, from momentum divided by mass",
-      "9 m/s, from momentum minus mass"
+      "kg·m/s²",
+      "N",
+      "kg·m/s",
+      "J"
      ],
      "answer": "C",
-     "why": "v = p/m = 12/3 = 4 m/s, in the direction of the momentum vector.",
+     "why": "Momentum is mass times velocity, so the unit is kilogram metre per second.",
      "option_words": [
-      6,
-      6,
-      7,
-      6
+      1,
+      1,
+      1,
+      1
      ]
     },
     {
      "n": 32,
      "course": "Physics",
-     "unit": "Energy comparison",
-     "stem": "Which statement about kinetic energy and momentum in a collision is correct?",
+     "unit": "Acceleration units",
+     "stem": "What is the correct unit for acceleration?",
      "options": [
-      "Momentum is a scalar, kinetic energy a vector",
-      "Both are vectors, and both are conserved in collisions",
-      "Both are scalars, and both are conserved in collisions",
-      "Momentum is a vector, kinetic energy a scalar"
+      "metres per second",
+      "metre seconds",
+      "newtons per metre",
+      "metres per second squared"
      ],
      "answer": "D",
-     "why": "Momentum has direction and always balances; kinetic energy has no direction and converts to heat and sound.",
+     "why": "Acceleration is velocity change per second, so the unit is metres per second per second, written m/s².",
      "option_words": [
-      8,
-      9,
-      9,
-      8
+      3,
+      2,
+      3,
+      4
      ]
     },
     {
      "n": 33,
      "course": "Physics",
-     "unit": "Momentum versus energy",
-     "stem": "How do the units of momentum and kinetic energy differ?",
+     "unit": "Slope meaning",
+     "stem": "A position against time graph is a flat horizontal line. What does it show?",
      "options": [
-      "Momentum is kg·m/s and kinetic energy is joules",
-      "Momentum is joules and kinetic energy is kg·m/s",
-      "Both are measured in joules, but momentum is a vector",
-      "Both are measured in kg·m/s, but energy is a vector"
+      "The object is at rest",
+      "The object is speeding up",
+      "The object is accelerating steadily",
+      "The object is moving backward"
      ],
      "answer": "A",
-     "why": "The units are not interchangeable: kg·m/s for momentum, kg·m²/s² for kinetic energy.",
+     "why": "Zero slope means zero velocity, so a flat line on a distance-time graph is a stationary object.",
      "option_words": [
-      8,
-      8,
-      10,
-      10
+      5,
+      5,
+      5,
+      5
      ]
     }
    ],
@@ -688,660 +688,660 @@ module.exports = {
     {
      "n": 1,
      "course": "Physics",
-     "unit": "Impulse definition",
-     "stem": "Which equation defines impulse, and in what unit?",
+     "unit": "Shuttle problem",
+     "stem": "The shuttle gains 325,000 kg·m/s in 2 s. What force does the fuel exert?",
      "options": [
-      "Force times time, measured in newton seconds",
-      "Force times distance, measured in newton seconds",
-      "Force times time, measured in newtons per second",
-      "Mass times velocity, measured in newton seconds"
+      "162,500 N",
+      "650,000 N",
+      "325,000 N",
+      "81,250 N"
      ],
      "answer": "A",
-     "why": "Impulse is F × Δt, and its unit N·s is identical to kg·m/s.",
+     "why": "F = Δp/Δt = 325,000 ÷ 2 = 162,500 N, in the direction the shuttle moves.",
      "option_words": [
-      7,
-      7,
-      8,
-      7
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 2,
      "course": "Physics",
-     "unit": "Impulse equals",
-     "stem": "Impulse is equal to which quantity?",
+     "unit": "Shuttle acceleration",
+     "stem": "The same example: 162,500 N on 13,000 kg/s of fuel. What acceleration?",
      "options": [
-      "The momentum of the object at that instant",
-      "The change in momentum of the object",
-      "The kinetic energy gained by the object",
-      "The mass multiplied by the acceleration"
+      "1.25 m/s²",
+      "12.5 m/s²",
+      "162,500 m/s²",
+      "0.08 m/s²"
      ],
      "answer": "B",
-     "why": "Impulse is not momentum itself; it is the change in momentum produced by a force over time.",
+     "why": "a = F/m = 162,500 ÷ 13,000 = 12.5 m/s², which is the extra information the rate allows.",
      "option_words": [
-      8,
-      7,
-      7,
-      6
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 3,
      "course": "Physics",
-     "unit": "Impulse units",
-     "stem": "Which unit equals one newton second?",
+     "unit": "Fuel rate form",
+     "stem": "Fuel leaves a rocket at 2,000 kg/s with an exhaust speed of 1,500 m/s. What force?",
      "options": [
-      "One kilogram meter per second squared",
-      "One joule per second",
-      "One kilogram meter per second",
-      "One kilogram per meter per second"
+      "1,333 N",
+      "4,500 N",
+      "3,000,000 N",
+      "750,000 N"
      ],
      "answer": "C",
-     "why": "N·s reduces to kg·m/s, so impulse and momentum change share a unit exactly.",
+     "why": "Momentum per second is 2,000 × 1,500 = 3,000,000 kg·m/s each second, which is the same as 3,000,000 N.",
      "option_words": [
-      6,
-      4,
-      5,
-      6
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 4,
      "course": "Physics",
-     "unit": "Fixed impulse trade",
-     "stem": "The change in momentum is fixed. What happens if the impact time doubles?",
+     "unit": "Elastic equation",
+     "stem": "Two objects bounce apart and each keeps its own final velocity. Which equation?",
      "options": [
-      "The average force doubles, because force times time is constant",
-      "The average force stays the same while the impulse doubles",
-      "The average force quarters, because force times time is constant",
-      "The average force halves, because force times time is constant"
+      "both initial momenta sum to total mass times time",
+      "the first initial momentum equals the second final one",
+      "both momenta stay unchanged after the impact occurs",
+      "both initial momenta sum to both final momenta"
      ],
      "answer": "D",
-     "why": "mΔv = FΔt fixes the product, so doubling Δt halves F for the same change in momentum.",
+     "why": "Elastic keeps separate final velocities, so the momentum sum is written twice with i and f labels.",
      "option_words": [
-      10,
-      10,
-      10,
-      10
+      9,
+      9,
+      8,
+      8
      ]
     },
     {
      "n": 5,
      "course": "Physics",
-     "unit": "Airbag logic",
-     "stem": "Why does an airbag reduce injury in a crash?",
+     "unit": "Inelastic equation",
+     "stem": "Which equation describes a collision where the objects stick together?",
      "options": [
-      "It increases the stopping time, lowering the average force",
-      "It decreases the change in momentum, lowering the average force",
-      "It increases the change in momentum, lowering the average force",
-      "It shortens the stopping time, lowering the average force"
+      "the initial momenta equal mass times final velocity",
+      "the initial momenta equal both final momenta separately",
+      "the initial momenta equal a mass difference times v",
+      "the initial momenta equal the final velocity alone"
      ],
      "answer": "A",
-     "why": "The occupant must lose the same momentum either way; the bag only stretches out the time over which it happens.",
+     "why": "Sticking means one combined mass, so the right side is (m₁ + m₂) times the single final velocity.",
      "option_words": [
+      8,
+      8,
       9,
-      10,
-      10,
-      9
+      8
      ]
     },
     {
      "n": 6,
      "course": "Physics",
-     "unit": "Crumple zone",
-     "stem": "Why does a car's front end crumple in a collision?",
+     "unit": "Which collision",
+     "stem": "Two carts lock together after impact. Which type is this?",
      "options": [
-      "It shortens the impact time, reducing the peak force",
-      "It lengthens the impact time, reducing the peak force",
-      "It absorbs all the momentum before the crash occurs",
-      "It increases the mass so the momentum becomes smaller"
+      "Elastic, because the objects move off as one body",
+      "Inelastic, because the objects move off as one body",
+      "Inelastic, because each cart keeps its own speed",
+      "Elastic, because each cart keeps its own speed"
      ],
      "answer": "B",
-     "why": "Crumpling spreads the same momentum change over a longer time, which cuts the force on the occupants.",
+     "why": "Locking together is the signature of an inelastic collision, and kinetic energy is lost in the deformation.",
      "option_words": [
       9,
       9,
-      9,
-      9
+      8,
+      8
      ]
     },
     {
      "n": 7,
      "course": "Physics",
-     "unit": "Catching with give",
-     "stem": "A fielder catches a ball by moving the glove backward. Why?",
+     "unit": "Which collision",
+     "stem": "Two billiard balls strike and separate, each with its own final velocity. Which type?",
      "options": [
-      "Pulling back shortens the stopping time and cuts the force",
-      "Pulling back reduces the ball's momentum before contact",
-      "Pulling back lengthens the stopping time and cuts the force",
-      "Pulling back increases the impulse the ball delivers"
+      "Inelastic, because they separate with separate final velocities",
+      "Elastic, because they move off as one combined mass",
+      "Elastic, because they separate with separate final velocities",
+      "Inelastic, because they move off as one combined mass"
      ],
      "answer": "C",
-     "why": "The impulse is fixed by the ball's momentum; moving the glove spreads it over more time.",
+     "why": "Separating with two distinct final velocities is the elastic setup, where kinetic energy is largely kept.",
      "option_words": [
-      10,
       8,
-      10,
-      8
+      9,
+      8,
+      9
      ]
     },
     {
      "n": 8,
      "course": "Physics",
-     "unit": "Bent knees",
-     "stem": "Why should you bend your knees when landing from a jump?",
+     "unit": "Keyword clue",
+     "stem": "A problem says a bullet embeds itself in a block. Which equation applies?",
      "options": [
-      "It shortens the stopping time, so the leg force drops",
-      "It reduces your momentum before your feet touch the ground",
-      "It increases your momentum so the landing feels softer",
-      "It lengthens the stopping time, so the leg force drops"
+      "Initial momenta equal two separate final momenta",
+      "Initial velocity equals the final bullet velocity",
+      "The block mass equals the bullet momentum",
+      "Initial momenta equal combined mass times final velocity"
      ],
      "answer": "D",
-     "why": "The momentum change is set by your landing speed; bending lengthens the time and lowers the force.",
+     "why": "Embedded means sticking, so the bullet and block share a single final velocity after impact.",
      "option_words": [
-      10,
-      10,
-      9,
-      10
+      7,
+      7,
+      7,
+      8
      ]
     },
     {
      "n": 9,
      "course": "Physics",
-     "unit": "Follow through",
-     "stem": "Why does a boxer or batter follow through with the punch or swing?",
+     "unit": "Inelastic calculation",
+     "stem": "A 3 kg cart at 4 m/s hits a 1 kg cart at rest and they stick. Final velocity?",
      "options": [
-      "Contact lasts longer, so more impulse at the same force",
-      "Contact lasts longer, so the force doubles at same impulse",
-      "Contact is shorter, so more impulse in the same time",
-      "Contact ends sooner, so the momentum change becomes smaller"
+      "3 m/s",
+      "4 m/s",
+      "1 m/s",
+      "12 m/s"
      ],
      "answer": "A",
-     "why": "For a given force, a longer contact time gives a bigger impulse and therefore a bigger momentum change.",
+     "why": "Initial momentum is 12 kg·m/s and the combined mass is 4 kg, so v = 12 ÷ 4 = 3 m/s.",
      "option_words": [
-      10,
-      10,
-      10,
-      9
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 10,
      "course": "Physics",
-     "unit": "Stiff landing",
-     "stem": "A gymnast lands stiff-legged on a hard floor. What is the consequence?",
+     "unit": "Elastic calculation",
+     "stem": "A 2 kg object at +3 m/s and a 4 kg object at −1 m/s collide. Total momentum?",
      "options": [
-      "A long impact time produces a large average force",
-      "A short impact time produces a large average force",
-      "A short impact time produces a small average force",
-      "The momentum change becomes smaller than usual"
+      "6 kg·m/s",
+      "2 kg·m/s",
+      "−4 kg·m/s",
+      "10 kg·m/s"
      ],
      "answer": "B",
-     "why": "The same momentum change in a very short time requires a very large force, which is why knees and mats matter.",
+     "why": "2 × 3 = +6 and 4 × (−1) = −4, so the total before and after is +2 kg·m/s.",
      "option_words": [
-      9,
-      9,
-      9,
-      7
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 11,
      "course": "Physics",
-     "unit": "Force calculation",
-     "stem": "A 1,200 kg car at 15 m/s stops in 3 s. What is the average force?",
+     "unit": "Elastic calculation",
+     "stem": "Those objects bounce, and the 2 kg ends at −1 m/s. What is the 4 kg's velocity?",
      "options": [
-      "4,500 N, from 18,000 divided by 4",
-      "36,000 N, from 18,000 times 2",
-      "6,000 N, from 18,000 divided by 3",
-      "60,000 N, from 18,000 divided by 3"
+      "−1 m/s",
+      "+0.5 m/s",
+      "+1 m/s",
+      "+3 m/s"
      ],
      "answer": "C",
-     "why": "Δp = 18,000 kg·m/s over 3 s gives F = 6,000 N, directed opposite the motion.",
+     "why": "2(−1) + 4v = 2, so 4v = 4 and v = +1 m/s, which matches the momentum sum of 2.",
      "option_words": [
-      7,
-      6,
-      7,
-      7
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 12,
      "course": "Physics",
-     "unit": "Time calculation",
-     "stem": "A 0.5 kg egg at 6 m/s must stop with force at most 3 N. What stopping time?",
+     "unit": "Sticking calculation",
+     "stem": "A 900 kg car at 10 m/s hits a stationary 1,100 kg car and they stick. Final velocity?",
      "options": [
-      "Two seconds, because three kg·m/s divided by three newtons",
-      "Half a second, because three kg·m/s divided by three newtons",
-      "Six seconds, because three kg·m/s divided by three newtons",
-      "One second, because three kg·m/s divided by three newtons"
+      "10 m/s",
+      "5.5 m/s",
+      "2.2 m/s",
+      "4.5 m/s"
      ],
      "answer": "D",
-     "why": "Δp = 0.5 × 6 = 3 kg·m/s, so Δt = Δp/F = 3/3 = 1 s, which sets the foam thickness.",
+     "why": "9,000 ÷ 2,000 = 4.5 m/s, which is the shared velocity of the combined 2,000 kg.",
      "option_words": [
-      9,
-      10,
-      9,
-      9
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 13,
      "course": "Physics",
-     "unit": "Velocity calculation",
-     "stem": "A 0.2 kg ball is struck by 40 N for 0.05 s from rest. What is its speed?",
+     "unit": "Reverse sticking",
+     "stem": "A 900 kg car hits a stationary 1,100 kg car and both move off at 4 m/s. The car's speed?",
      "options": [
-      "Ten m/s, because two kg·m/s divided by zero point two kg",
-      "Four m/s, because two kg·m/s divided by zero point two kg",
-      "Twenty m/s, because two kg·m/s divided by zero point two kg",
-      "Zero point one m/s, because two kg·m/s divided by zero point two kg"
+      "About 8.9 m/s",
+      "About 4.9 m/s",
+      "About 10 m/s",
+      "About 2.5 m/s"
      ],
      "answer": "A",
-     "why": "Impulse is 40 × 0.05 = 2 N·s, so v = p/m = 2/0.2 = 10 m/s.",
+     "why": "The combined momentum is 2,000 × 4 = 8,000, so the car's speed was 8,000 ÷ 900 ≈ 8.9 m/s.",
      "option_words": [
-      11,
-      11,
-      11,
-      13
+      3,
+      3,
+      3,
+      3
      ]
     },
     {
      "n": 14,
      "course": "Physics",
-     "unit": "Graph area",
-     "stem": "What does the area under a force against time graph represent?",
+     "unit": "Momentum transfer",
+     "stem": "A ball hits a cup and stops, so the cup system gains momentum. What follows?",
      "options": [
-      "The acceleration produced during that interval",
-      "The impulse delivered during that interval",
-      "The momentum of the object at the end",
-      "The distance travelled during that interval"
+      "The ball's momentum loss is twice the cup's gain",
+      "The ball's momentum loss equals the cup's gain",
+      "The cup gains momentum without the ball losing any",
+      "Both objects lose momentum to the surroundings"
      ],
      "answer": "B",
-     "why": "Area = F × Δt, which is impulse, and by the impulse relationship it equals the change in momentum.",
+     "why": "In a closed system the gains and losses balance, so the ball's loss equals the cup's gain.",
      "option_words": [
-      6,
-      6,
+      9,
       8,
-      6
+      9,
+      7
      ]
     },
     {
      "n": 15,
      "course": "Physics",
-     "unit": "Graph reading",
-     "stem": "A force-time graph shows a tall narrow spike and a short wide hump with equal areas. What follows?",
+     "unit": "Lab velocity",
+     "stem": "In the cup lab, a ball travels 0.8 m in 0.2 s. What speed does that give?",
      "options": [
-      "Both deliver the same force, but the spike gives a larger impulse",
-      "The spike delivers a larger impulse because it is taller",
-      "Both deliver the same impulse, but the spike gives a larger force",
-      "The hump delivers a smaller impulse because it is wider"
+      "0.16 m/s",
+      "0.25 m/s",
+      "4 m/s",
+      "16 m/s"
      ],
      "answer": "C",
-     "why": "Equal areas mean equal impulse; the narrower shape achieves it with a bigger peak force, which is what safety design avoids.",
+     "why": "Speed is distance over time, so 0.8 ÷ 0.2 = 4 m/s, which is the velocity entering the momentum calculation.",
      "option_words": [
-      12,
-      10,
-      12,
-      10
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 16,
      "course": "Physics",
-     "unit": "Impulse alone",
-     "stem": "What does an object's impulse depend on?",
+     "unit": "Lab momentum",
+     "stem": "A 0.05 kg ball moves at 4 m/s before hitting the cup. What is its momentum?",
      "options": [
-      "The force applied and the mass of the object",
-      "The mass of the object and its velocity only",
-      "The distance moved and the force applied",
-      "The force applied and how long it acts"
+      "4.05 kg·m/s",
+      "20 kg·m/s",
+      "0.8 kg·m/s",
+      "0.2 kg·m/s"
      ],
      "answer": "D",
-     "why": "Impulse is FΔt; mass and velocity only matter because they set the momentum change you need.",
+     "why": "p = mv = 0.05 × 4 = 0.2 kg·m/s, carried into the cup when the ball stops.",
      "option_words": [
-      9,
-      9,
-      7,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 17,
      "course": "Physics",
-     "unit": "Vector nature",
-     "stem": "Why is impulse a vector quantity?",
+     "unit": "Lab force",
+     "stem": "That ball's 0.2 kg·m/s is lost over 0.02 s of contact. What average force on the cup?",
      "options": [
-      "It has the direction of the force that produced it",
-      "It has the direction of the object's displacement",
-      "It has the direction of the object's acceleration squared",
-      "It has no direction but is called a vector anyway"
+      "10 N",
+      "0.004 N",
+      "4 N",
+      "100 N"
      ],
      "answer": "A",
-     "why": "Impulse points along the net force, so a rebound gives a negative impulse relative to the original motion.",
+     "why": "F = Δp/Δt = 0.2 ÷ 0.02 = 10 N, the same shuttle-problem arithmetic with lab numbers.",
+     "option_words": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "n": 18,
+     "course": "Physics",
+     "unit": "Lab discrepancy",
+     "stem": "Repeat trials give slightly different momentum totals. What explains it?",
+     "options": [
+      "Momentum not being conserved in collisions",
+      "Friction, timing error and the cup sliding",
+      "The ball changing mass during the trial",
+      "The ramp producing extra momentum from nowhere"
+     ],
+     "answer": "B",
+     "why": "External forces and measurement error account for small mismatches; momentum still balances in principle.",
+     "option_words": [
+      6,
+      7,
+      7,
+      7
+     ]
+    },
+    {
+     "n": 19,
+     "course": "Physics",
+     "unit": "Four steps",
+     "stem": "What is the correct order of steps for a momentum word problem?",
+     "options": [
+      "Solve the equation, label variables, list variables, find the equation",
+      "Find the equation, solve it, list variables, label variables",
+      "List variables, find the equation, label variables, solve and simplify",
+      "Label variables, solve the equation, find the equation, list variables"
+     ],
+     "answer": "C",
+     "why": "Her method is list, find, label, solve, and the labels are what stop the point-losing mistakes.",
      "option_words": [
       10,
+      9,
+      10,
+      10
+     ]
+    },
+    {
+     "n": 20,
+     "course": "Physics",
+     "unit": "Conservation condition",
+     "stem": "When is total momentum conserved in a collision?",
+     "options": [
+      "When the collision is inelastic rather than elastic",
+      "When the objects have equal mass before impact",
+      "When kinetic energy is also conserved in the collision",
+      "When the net external force on the system is zero"
+     ],
+     "answer": "D",
+     "why": "Momentum balancing follows from Newton's laws only when nothing outside pushes on the system.",
+     "option_words": [
+      8,
       8,
       9,
       10
      ]
     },
     {
-     "n": 18,
-     "course": "Physics",
-     "unit": "Second law form",
-     "stem": "Which equation is equivalent to Newton's second law written with momentum?",
-     "options": [
-      "Force equals the change in momentum multiplied by the time",
-      "Force equals the change in momentum divided by the time",
-      "Force equals the time divided by the change in momentum",
-      "Force equals momentum multiplied by the mass and time"
-     ],
-     "answer": "B",
-     "why": "F = Δp/Δt is the momentum form of F = ma, and rearranging it gives impulse equals momentum change.",
-     "option_words": [
-      10,
-      10,
-      10,
-      9
-     ]
-    },
-    {
-     "n": 19,
-     "course": "Physics",
-     "unit": "Driver momentum",
-     "stem": "A 70 kg driver at 14 m/s must be stopped. What momentum change is needed?",
-     "options": [
-      "98 kg·m/s, from 70 times 14",
-      "9,800 kg·m/s, from 70 times 14",
-      "980 kg·m/s, from 70 times 14",
-      "980 kg·m/s, from 70 times 0.14"
-     ],
-     "answer": "C",
-     "why": "The required momentum change is fixed at 70 × 14 = 980 kg·m/s, whatever the stopping time.",
-     "option_words": [
-      6,
-      6,
-      6,
-      6
-     ]
-    },
-    {
-     "n": 20,
-     "course": "Physics",
-     "unit": "Airbag force",
-     "stem": "The driver's 980 kg·m/s is lost over 0.20 s. What average force?",
-     "options": [
-      "Forty-nine thousand newtons",
-      "One hundred ninety-six newtons",
-      "Nine thousand eight hundred newtons",
-      "Four thousand nine hundred newtons"
-     ],
-     "answer": "D",
-     "why": "F = Δp/Δt = 980/0.20 = 4,900 N, which is survivable compared with a rigid stop.",
-     "option_words": [
-      3,
-      4,
-      5,
-      5
-     ]
-    },
-    {
      "n": 21,
      "course": "Physics",
-     "unit": "No airbag",
-     "stem": "The same 980 kg·m/s is lost over 0.02 s against a rigid wheel. What force?",
+     "unit": "Impulse equals",
+     "stem": "What does impulse equal?",
      "options": [
-      "Forty-nine thousand newtons",
-      "Four thousand nine hundred newtons",
-      "Nine hundred eighty newtons",
-      "One hundred ninety-six thousand newtons"
+      "The change in momentum of the object",
+      "The momentum of the object before the collision",
+      "The kinetic energy that the collision destroys",
+      "The mass of the object times the impact time"
      ],
      "answer": "A",
-     "why": "F = 980/0.02 = 49,000 N, ten times the airbag force for the same momentum change.",
+     "why": "J = FΔt = Δp, so impulse is the change in momentum rather than momentum itself.",
      "option_words": [
-      3,
-      5,
-      4,
-      5
+      7,
+      8,
+      7,
+      9
      ]
     },
     {
      "n": 22,
      "course": "Physics",
-     "unit": "Which reduces force",
-     "stem": "Which pair of surfaces gives the smaller peak force for the same impact?",
+     "unit": "Impulse force",
+     "stem": "A 0.6 kg ball at 15 m/s stops in 0.05 s. What average force?",
      "options": [
-      "Steel, because it extends the impact time",
-      "Foam, because it extends the impact time",
-      "Foam, because it reduces the change in momentum",
-      "Steel, because it reduces the change in momentum"
+      "9 N opposite the motion",
+      "180 N opposite the motion",
+      "1,800 N opposite the motion",
+      "0.9 N opposite the motion"
      ],
      "answer": "B",
-     "why": "The momentum change is fixed; only the time is available to reduce the force, and foam buys more time.",
+     "why": "Δp = 0.6 × 15 = 9 kg·m/s and 9 ÷ 0.05 = 180 N, directed against the ball's motion.",
      "option_words": [
-      7,
-      7,
-      8,
-      8
+      5,
+      5,
+      5,
+      5
      ]
     },
     {
      "n": 23,
      "course": "Physics",
-     "unit": "Stopping distance",
-     "stem": "A device that increases stopping time usually does what to stopping distance?",
+     "unit": "Impulse time",
+     "stem": "For a fixed momentum change, what happens when the impact time triples?",
      "options": [
-      "Decreases it, which is the trade-off designers accept",
-      "Leaves it unchanged, because time and distance are unrelated",
-      "Increases it, which is the trade-off designers accept",
-      "Increases the momentum change required to stop"
+      "The average force becomes three times as large",
+      "The average force stays exactly the same",
+      "The average force becomes one third as large",
+      "The momentum change becomes three times as large"
      ],
      "answer": "C",
-     "why": "Stretching the time means covering more distance during the stop, which is the space cost of the design.",
+     "why": "F = Δp/Δt fixes the product, so tripling the time divides the force by three.",
      "option_words": [
       8,
-      9,
+      7,
       8,
-      7
+      8
      ]
     },
     {
      "n": 24,
      "course": "Physics",
-     "unit": "Seatbelt role",
-     "stem": "What does a seatbelt mainly do in a crash?",
+     "unit": "Airbag compare",
+     "stem": "A 60 kg passenger at 12 m/s stops in 0.15 s. What average force?",
      "options": [
-      "Reduces the total momentum of the occupant before impact",
-      "Increases the occupant's momentum so the stop is gentler",
-      "Eliminates the need for the occupant to lose momentum",
-      "Spreads the momentum change over more time and more body area"
+      "48,000 N",
+      "720 N",
+      "480 N",
+      "4,800 N"
      ],
      "answer": "D",
-     "why": "Belts stretch slightly and hold the occupant back, lowering the peak force on any one part of the body.",
+     "why": "Δp = 720 kg·m/s and 720 ÷ 0.15 = 4,800 N, far gentler than a 0.015 s stop at 48,000 N.",
      "option_words": [
-      9,
-      9,
-      9,
-      11
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 25,
      "course": "Physics",
-     "unit": "Fixed change",
-     "stem": "Two stops involve the same object losing the same velocity. How do the impulses compare?",
+     "unit": "Energy in collisions",
+     "stem": "Which statement about a perfectly inelastic collision is correct?",
      "options": [
-      "They are equal, because the momentum change is equal",
-      "The quicker stop needs a larger impulse",
-      "The slower stop needs a larger impulse",
-      "They differ by the ratio of stopping times"
+      "Momentum is conserved and kinetic energy is lost",
+      "Momentum is lost and kinetic energy is conserved",
+      "Both momentum and kinetic energy are conserved",
+      "Neither momentum nor kinetic energy is conserved"
      ],
      "answer": "A",
-     "why": "Impulse equals momentum change, so equal Δv with equal mass means equal impulse regardless of time.",
+     "why": "Sticking together maximises deformation, so more kinetic energy goes to heat and sound while momentum balances.",
      "option_words": [
-      9,
+      8,
+      8,
       7,
-      7,
-      8
+      7
      ]
     },
     {
      "n": 26,
      "course": "Physics",
-     "unit": "Misconception",
-     "stem": "A student says an airbag reduces the momentum change. What is wrong?",
+     "unit": "Collision direction",
+     "stem": "Two equal carts, one at +2 m/s and one at −2 m/s, collide and stick. Final velocity?",
      "options": [
-      "The momentum change is fixed; the bag only decreases time",
-      "The momentum change is fixed; the bag only increases time",
-      "The airbag increases the momentum change and the time",
-      "The airbag removes momentum without any force acting"
+      "2 m/s",
+      "0 m/s",
+      "4 m/s",
+      "−4 m/s"
      ],
      "answer": "B",
-     "why": "The occupant still reaches zero velocity, so Δp is unchanged; only Δt changes, which lowers F.",
+     "why": "The momenta cancel to zero, so the stuck pair stays put with zero total momentum.",
      "option_words": [
-      10,
-      10,
-      9,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 27,
      "course": "Physics",
-     "unit": "Unit equivalence",
-     "stem": "Which pair of units is equivalent?",
+     "unit": "Reverse collision",
+     "stem": "An 0.02 kg bullet at 400 m/s embeds in a 2 kg block at rest. Block's speed after?",
      "options": [
-      "Newton second and kilogram meter per second squared",
-      "Newton second and joule per second",
-      "Newton second and kilogram meter per second",
-      "Newton second and kilogram meter squared per second"
+      "About 8 m/s",
+      "About 0.02 m/s",
+      "About 4 m/s",
+      "About 400 m/s"
      ],
      "answer": "C",
-     "why": "N·s = kg·m/s, which is why impulse and momentum change are interchangeable in equations.",
+     "why": "Momentum is 8 kg·m/s into 2.02 kg, so v ≈ 3.96 m/s, close to 4 m/s.",
      "option_words": [
-      8,
-      6,
-      7,
-      8
+      3,
+      3,
+      3,
+      3
      ]
     },
     {
      "n": 28,
      "course": "Physics",
-     "unit": "Average versus peak",
-     "stem": "Why do engineers quote average force in calculations but worry about peak force?",
+     "unit": "Mass ratio",
+     "stem": "A 6 kg cart at 2 m/s hits a 2 kg cart at rest; they stick. Final velocity?",
      "options": [
-      "Damage depends on the average, and the peak is what the impulse gives",
-      "Both are identical in every real collision, so the distinction is unnecessary",
-      "Peak force is the impulse and average force is the momentum change",
-      "Damage depends on the peak, and the average is what the impulse gives"
+      "1 m/s",
+      "0.5 m/s",
+      "8 m/s",
+      "1.5 m/s"
      ],
      "answer": "D",
-     "why": "Impulse gives only the average; materials fail at the peak, which is why the shape of the force-time curve matters.",
+     "why": "Momentum is 12 kg·m/s spread over 8 kg, so v = 1.5 m/s in the original direction.",
      "option_words": [
-      13,
-      12,
-      12,
-      13
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 29,
      "course": "Physics",
-     "unit": "Solve for mass",
-     "stem": "An object gains 20 kg·m/s from a 5 m/s velocity change. What is its mass?",
+     "unit": "Sign check",
+     "stem": "A result for a sticking collision comes out negative. What does that mean?",
      "options": [
-      "4 kg, from 20 divided by 5",
-      "100 kg, from 20 divided by 5",
-      "25 kg, from 20 divided by 5",
-      "0.25 kg, from 20 divided by 5"
+      "The combined pair moves opposite your chosen positive direction",
+      "The calculation must be wrong because mass cannot be negative",
+      "The objects did not actually collide at all",
+      "The momentum was not conserved during the collision"
      ],
      "answer": "A",
-     "why": "m = Δp/Δv = 20/5 = 4 kg, which is a rearrangement of Δp = mΔv.",
+     "why": "The sign is direction: a negative value means the pair moves opposite the axis you picked.",
      "option_words": [
-      7,
-      7,
-      7,
-      7
+      9,
+      10,
+      8,
+      8
      ]
     },
     {
      "n": 30,
      "course": "Physics",
-     "unit": "Solve for speed change",
-     "stem": "A 2 kg object receives a 30 N·s impulse. What is its velocity change?",
+     "unit": "Which equation",
+     "stem": "A problem gives two final velocities and asks for one of them. Which equation?",
      "options": [
-      "60 m/s, from 30 divided by 2",
-      "15 m/s, from 30 divided by 2",
-      "0.07 m/s, from 30 divided by 2",
-      "32 m/s, from 30 divided by 2"
+      "The inelastic sum with the combined mass",
+      "The elastic sum with both final velocities",
+      "The impulse equation with force and time",
+      "The acceleration equation with the speeds"
      ],
      "answer": "B",
-     "why": "Δv = J/m = 30/2 = 15 m/s in the direction of the impulse.",
+     "why": "Two final velocities means the objects separate, so the two-term elastic equation applies.",
      "option_words": [
       7,
       7,
       7,
-      7
+      6
      ]
     },
     {
      "n": 31,
      "course": "Physics",
-     "unit": "Same impulse different mass",
-     "stem": "Two objects receive the same impulse. What follows?",
+     "unit": "Unit pairing",
+     "stem": "Which unit is equivalent to one newton second?",
      "options": [
-      "The heavier object ends with the larger velocity change",
-      "Both objects end with the same velocity change",
-      "The lighter object ends with the larger velocity change",
-      "Neither object changes velocity, because impulse is not force"
+      "one kg per meter per second",
+      "one kg meter per second squared",
+      "one kg meter per second",
+      "one kg meter squared per second squared"
      ],
      "answer": "C",
-     "why": "Δv = J/m, so at equal impulse the smaller mass gains the larger velocity change.",
+     "why": "Newton second reduces to kilogram metre per second, which is why impulse and momentum share a unit.",
      "option_words": [
-      9,
-      8,
-      9,
-      9
+      6,
+      6,
+      5,
+      7
      ]
     },
     {
      "n": 32,
      "course": "Physics",
-     "unit": "Same force longer time",
-     "stem": "Two identical forces act, one for 0.1 s and one for 0.5 s. What follows?",
+     "unit": "Force-time area",
+     "stem": "What does the area under a force-time graph give for an object?",
      "options": [
-      "The longer push delivers one fifth of the impulse",
-      "Both deliver the same impulse at the same force",
-      "The longer push gives the same impulse in more time",
-      "The longer push delivers five times the impulse"
+      "The acceleration the object gains during the push",
+      "The final velocity the object reaches after the push",
+      "The mass the object appears to gain while pushed",
+      "Impulse, which equals the change in momentum"
      ],
      "answer": "D",
-     "why": "Impulse is FΔt, so at fixed force the impulse scales with the time the force acts.",
+     "why": "Force multiplied by time is impulse, and by the impulse relationship that is the momentum change.",
      "option_words": [
+      8,
       9,
       9,
-      10,
-      8
+      7
      ]
     },
     {
      "n": 33,
      "course": "Physics",
-     "unit": "Rebound force",
-     "stem": "An 0.8 kg ball hits a wall at 9 m/s and rebounds at 5 m/s in 0.02 s. Average force?",
+     "unit": "Kinetic energy wording",
+     "stem": "Which wording in a problem tells you kinetic energy is also conserved?",
      "options": [
-      "Five hundred sixty newtons, from 11.2 kg·m/s over 0.02 s",
-      "Two hundred twenty-four newtons, from 11.2 kg·m/s over 0.02 s",
-      "Five hundred sixty newtons, from 11.2 kg·m/s over 0.2 s",
-      "Twenty-eight newtons, from 11.2 kg·m/s over 0.4 s"
+      "A perfectly elastic collision on a frictionless track",
+      "A perfectly inelastic collision on a frictionless track",
+      "A collision where the two objects stick and deform",
+      "A collision where heat and sound are produced"
      ],
      "answer": "A",
-     "why": "Δv = −5 − 9 = −14 m/s, so Δp = −11.2 kg·m/s and F = 11.2/0.02 = 560 N toward the wall's far side.",
+     "why": "Elastic is the only case where kinetic energy is kept alongside momentum, so that wording points to elastic.",
      "option_words": [
-      10,
-      10,
-      10,
+      8,
+      8,
+      9,
       8
      ]
     }
@@ -1360,138 +1360,138 @@ module.exports = {
     {
      "n": 1,
      "course": "Physics",
-     "unit": "Criterion",
-     "stem": "In a design task, what is a criterion?",
+     "unit": "Word problem: type",
+     "stem": "A 1,200 kg car at 12 m/s hits a 800 kg car at rest and they move off together. Which type?",
      "options": [
-      "A goal the device must reach, like a force limit",
-      "A limit on size, mass, budget or available material",
-      "A measurement taken during the drop test itself",
-      "A prediction made before any test has been run"
+      "Inelastic, because they move off together as one body",
+      "Elastic, because they move off together as one body",
+      "Inelastic, because each car keeps its own velocity",
+      "Elastic, because each car keeps its own velocity"
      ],
      "answer": "A",
-     "why": "Criteria are what success looks like; constraints are the limits you have to work within.",
+     "why": "Moving off together means a single final velocity and combined mass, which is the inelastic case.",
      "option_words": [
-      10,
+      9,
       9,
       8,
-      9
+      8
      ]
     },
     {
      "n": 2,
      "course": "Physics",
-     "unit": "Constraint",
-     "stem": "Which of these best describes a design constraint?",
+     "unit": "Word problem: solve",
+     "stem": "That crash: 1,200 kg at 12 m/s into 800 kg at rest. What is the shared velocity?",
      "options": [
-      "A target the device must hit, like a force cap",
-      "A limit such as size, mass, budget or material",
-      "The peak force measured during the final trial",
-      "The justification written after the device is built"
+      "12 m/s",
+      "7.2 m/s",
+      "4.8 m/s",
+      "14.4 m/s"
      ],
      "answer": "B",
-     "why": "Constraints bound the solution space; a design that ignores them cannot be built or afforded.",
+     "why": "Momentum is 14,400 kg·m/s over a combined 2,000 kg, giving 7.2 m/s after impact.",
      "option_words": [
-      10,
-      9,
-      8,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 3,
      "course": "Physics",
-     "unit": "Design goal",
-     "stem": "What is the goal of a collision-mitigation device?",
+     "unit": "Word problem: energy",
+     "stem": "Which statement about that car crash is true?",
      "options": [
-      "Reduce the change in momentum of the protected object",
-      "Increase the change in momentum of the protected object",
-      "Reduce the peak force on the protected object",
-      "Eliminate all the kinetic energy before impact occurs"
+      "Momentum is lost and kinetic energy is fully conserved",
+      "Both momentum and kinetic energy are conserved exactly",
+      "Momentum is conserved and some kinetic energy becomes heat",
+      "Neither momentum nor kinetic energy is conserved at all"
      ],
      "answer": "C",
-     "why": "The momentum change is fixed by the impact speed, so the only available lever is the force-time profile.",
+     "why": "The cars deform, so kinetic energy converts to sound and heat while total momentum still balances.",
      "option_words": [
       9,
-      9,
       8,
-      8
+      9,
+      9
      ]
     },
     {
      "n": 4,
      "course": "Physics",
-     "unit": "Mechanism",
-     "stem": "By what mechanism does a mitigation device usually work?",
+     "unit": "Word problem: type",
+     "stem": "Two pucks collide on frictionless ice and both leave with different speeds. Which type?",
      "options": [
-      "It decreases the time over which momentum changes",
-      "It reduces the mass of the protected object",
-      "It removes the need for momentum to change",
-      "It increases the time over which momentum changes"
+      "Inelastic, because each puck keeps its own final velocity",
+      "Elastic, because the pucks move off as one mass",
+      "Inelastic, because the pucks move off as one mass",
+      "Elastic, because each puck keeps its own final velocity"
      ],
      "answer": "D",
-     "why": "Stretching the time is what turns a damaging spike into a survivable plateau, since F = Δp/Δt.",
+     "why": "Separate final velocities mean the elastic two-term equation, and frictionless ice supports that model.",
      "option_words": [
-      8,
-      8,
-      8,
-      8
+      9,
+      9,
+      9,
+      9
      ]
     },
     {
      "n": 5,
      "course": "Physics",
-     "unit": "Justification",
-     "stem": "Which sentence best justifies a crumple zone scientifically?",
+     "unit": "Word problem: solve",
+     "stem": "A 4 kg puck at 5 m/s hits a 2 kg puck at rest; they bounce, and the 2 kg leaves at 6 m/s. What is the 4 kg's velocity?",
      "options": [
-      "The same momentum change spread over a longer time lowers the average force",
-      "The same force spread over a longer time lowers the momentum change",
-      "The crumple zone absorbs the momentum so the occupants keep theirs",
-      "The crumple zone increases the impact force but shortens the time"
+      "+2 m/s",
+      "+4 m/s",
+      "−2 m/s",
+      "+18 m/s"
      ],
      "answer": "A",
-     "why": "Naming the fixed Δp, the increased Δt and the resulting lower F is what earns the explanation mark.",
+     "why": "Before: 20 kg·m/s. After: 4v + 12 = 20, so v = +2 m/s, still moving forward.",
      "option_words": [
-      13,
-      12,
-      11,
-      11
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 6,
      "course": "Physics",
-     "unit": "Trade-off distance",
-     "stem": "A softer bumper lowers the peak force. What does it cost?",
+     "unit": "Word problem: impulse",
+     "stem": "A 0.15 kg ball at 20 m/s rebounds at 10 m/s over 0.02 s. What average force?",
      "options": [
-      "Less crush distance, so the car is shorter and repairs cost less",
-      "More crush distance, so the car is longer and repairs cost more",
-      "A larger momentum change, so the occupants feel more force",
-      "A shorter impact time, so the peak force rises again"
+      "75 N",
+      "225 N",
+      "1,500 N",
+      "150 N"
      ],
      "answer": "B",
-     "why": "Every extra millisecond of stopping time is bought with distance, which is the classic trade-off.",
+     "why": "Δv = −10 − 20 = −30 m/s, so Δp = −4.5 kg·m/s and F = 4.5 ÷ 0.02 = 225 N.",
      "option_words": [
-      12,
-      12,
-      10,
-      10
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 7,
      "course": "Physics",
-     "unit": "Trade-off mass",
-     "stem": "A thicker foam liner lowers the peak force. What is the trade-off?",
+     "unit": "Word problem: type",
+     "stem": "A 70 kg athlete lands from a jump and bends their knees. Which change happens?",
      "options": [
-      "Less protection at low impact speeds",
-      "A shorter impact time during the crash",
-      "More mass and bulk inside the helmet",
-      "A larger momentum change for the head"
+      "Impact time decreases and average force decreases",
+      "Impact time increases and average force increases",
+      "Impact time increases and average force decreases",
+      "Impact time decreases and average force increases"
      ],
      "answer": "C",
-     "why": "Thicker foam buys time with mass and volume, which is why liners are optimised rather than maximised.",
+     "why": "Bending the knees stretches the stop, and since Δp is fixed a longer time lowers the force.",
      "option_words": [
-      6,
+      7,
       7,
       7,
       7
@@ -1500,136 +1500,136 @@ module.exports = {
     {
      "n": 8,
      "course": "Physics",
-     "unit": "Evaluating data",
-     "stem": "Two designs are tested at the same drop height. Which is better?",
+     "unit": "Word problem: solve",
+     "stem": "A 0.5 kg ball at 8 m/s is caught in 0.4 s. What average force does the hand feel?",
      "options": [
-      "The one with the higher peak force and longer stopping time",
-      "The one with the lower peak force and shorter stopping time",
-      "The one that looks more damaged after the drop test",
-      "The one with the lower peak force and longer stopping time"
+      "4 N",
+      "16 N",
+      "40 N",
+      "10 N"
      ],
      "answer": "D",
-     "why": "Peak force is the outcome that matters, and stopping time is the mechanism that produced it.",
+     "why": "Δp = 0.5 × 8 = 4 kg·m/s and 4 ÷ 0.4 = 10 N, which is a comfortable catch.",
      "option_words": [
-      11,
-      11,
-      10,
-      11
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 9,
      "course": "Physics",
-     "unit": "Trial differences",
-     "stem": "Two trials of the same rig give slightly different momentum totals. Why?",
+     "unit": "Word problem: design",
+     "stem": "A 2 kg drone at 6 m/s must be stopped under 300 N. What minimum time?",
      "options": [
-      "External forces and measurement error affect real trials",
-      "Momentum is not conserved when objects deform on impact",
-      "The law of conservation fails at speeds below one m/s",
-      "The rig's mass changes between the two trials"
+      "0.04 s",
+      "0.4 s",
+      "0.004 s",
+      "12 s"
      ],
      "answer": "A",
-     "why": "Friction, air resistance and sensor error explain small discrepancies, which the excelling band expects you to name.",
+     "why": "Δp = 12 kg·m/s, and 12 ÷ 300 = 0.04 s is the shortest acceptable stop.",
      "option_words": [
-      8,
-      9,
-      10,
-      8
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 10,
      "course": "Physics",
-     "unit": "Helmet liner",
-     "stem": "What does a helmet's crushable liner do?",
+     "unit": "Word problem: reverse",
+     "stem": "A 10 kg trolley stops from 3 m/s in 0.5 s. What force acted on it?",
      "options": [
-      "It deforms to shorten impact time and lower peak force",
-      "It deforms to lengthen impact time and lower peak force",
-      "It reflects the head so the momentum change is smaller",
-      "It increases the head's mass so the force is spread"
+      "15 N",
+      "60 N",
+      "6 N",
+      "150 N"
      ],
      "answer": "B",
-     "why": "The liner sacrifices itself: controlled crushing converts a short hard stop into a longer softer one.",
+     "why": "Δp = 30 kg·m/s and 30 ÷ 0.5 = 60 N, directed opposite the trolley's motion.",
      "option_words": [
-      10,
-      10,
-      10,
-      10
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 11,
      "course": "Physics",
-     "unit": "Playground surface",
-     "stem": "Why is a rubberised playground surface safer than concrete?",
+     "unit": "Word problem: momentum",
+     "stem": "A 250 kg cart at 2 m/s has what momentum?",
      "options": [
-      "It shortens the stopping time of a falling child",
-      "It reduces the child's momentum before the fall ends",
-      "It lengthens the stopping time of a falling child",
-      "It increases the child's momentum so the landing is soft"
+      "125 kg·m/s",
+      "250 kg·m/s",
+      "500 kg·m/s",
+      "1,000 kg·m/s"
      ],
      "answer": "C",
-     "why": "The child loses the same momentum either way; the rubber spreads that loss over a longer time.",
+     "why": "p = mv = 250 × 2 = 500 kg·m/s in the direction of travel.",
      "option_words": [
-      9,
-      9,
-      9,
-      10
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 12,
      "course": "Physics",
-     "unit": "Packaging",
-     "stem": "Why does foam packaging protect a dropped phone?",
+     "unit": "Word problem: recoil",
+     "stem": "A 4 kg rifle fires a 0.02 kg bullet at 500 m/s. What is the rifle's recoil speed?",
      "options": [
-      "It shortens the impact time and concentrates the force",
-      "It reduces the phone's momentum before it lands",
-      "It cancels the impulse the floor applies to the phone",
-      "It extends the impact time and spreads the force"
+      "10 m/s backward",
+      "0.25 m/s backward",
+      "500 m/s backward",
+      "2.5 m/s backward"
      ],
      "answer": "D",
-     "why": "The floor's impulse is fixed by the phone's momentum; foam delivers it over a longer, gentler interval.",
+     "why": "Bullet momentum is 10 kg·m/s, so the 4 kg rifle must carry 10 kg·m/s backward, giving 2.5 m/s.",
      "option_words": [
-      9,
-      8,
-      10,
-      9
+      3,
+      3,
+      3,
+      3
      ]
     },
     {
      "n": 13,
      "course": "Physics",
-     "unit": "Crumple location",
-     "stem": "Where should a car's crumple zone be, and why?",
+     "unit": "Word problem: two-step",
+     "stem": "A 0.2 kg ball hits a wall at 15 m/s and rebounds at 5 m/s in 0.01 s. What force?",
      "options": [
-      "At the front and rear, away from the occupants' cell",
-      "In the middle of the car, next to the occupants",
-      "Around the fuel tank, to protect it from impact",
-      "Under the floor, to lower the centre of mass"
+      "400 N",
+      "200 N",
+      "100 N",
+      "40 N"
      ],
      "answer": "A",
-     "why": "Deformation has to happen where there is empty structure to give, so the passenger cell stays rigid.",
+     "why": "Δv = −5 − 15 = −20 m/s so Δp = −4 kg·m/s, and 4 ÷ 0.01 = 400 N away from the wall.",
      "option_words": [
-      10,
-      10,
-      9,
-      9
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 14,
      "course": "Physics",
-     "unit": "Belt and bag",
-     "stem": "Why do seatbelts and airbags work together?",
+     "unit": "Design: criterion",
+     "stem": "Which item is a criterion for a phone case design?",
      "options": [
-      "The belt increases the momentum while the bag reduces it",
-      "The belt holds the body while the bag spreads force",
-      "The bag replaces the belt for anyone seated correctly",
-      "The belt shortens the time and the bag lengthens it"
+      "Peak force on the phone must stay under 200 N",
+      "The case must keep the screen from cracking in drops",
+      "The case must fit inside a 2 cm shell",
+      "The case must cost less than ten dollars to make"
      ],
      "answer": "B",
-     "why": "Together they lengthen the occupant's stop and distribute the force over stronger parts of the body.",
+     "why": "The force cap describes success; the shell size, cost and material are constraints on how you get there.",
      "option_words": [
       10,
       10,
@@ -1640,56 +1640,56 @@ module.exports = {
     {
      "n": 15,
      "course": "Physics",
-     "unit": "Drop table",
-     "stem": "A drop table shows design A at 900 N for 0.02 s and design B at 300 N for 0.06 s. What follows?",
+     "unit": "Design: constraint",
+     "stem": "Which of these items is a constraint in the same design?",
      "options": [
-      "B delivers three times the impulse, so it is less safe",
-      "A delivers the same impulse in less time and is safer",
-      "Both deliver the same impulse, but B is gentler",
-      "The two designs cannot be compared from these numbers"
+      "Peak force on the phone must stay under 200 N",
+      "The phone must survive a one metre drop onto tile",
+      "The case must fit inside a 2 cm shell",
+      "The case must stop the screen from cracking in drops"
      ],
      "answer": "C",
-     "why": "900 × 0.02 = 18 and 300 × 0.06 = 18 N·s, so the impulse matches while B's peak force is a third as large.",
+     "why": "Size limits are constraints; force caps and drop survival are the performance criteria.",
      "option_words": [
-      11,
-      11,
+      10,
+      10,
       9,
-      9
+      10
      ]
     },
     {
      "n": 16,
      "course": "Physics",
-     "unit": "Minimum time",
-     "stem": "A 0.2 kg phone at 5 m/s must stop under 200 N. What minimum stopping time?",
+     "unit": "Design: mechanism",
+     "stem": "How does a mitigation device reduce the force on the protected object?",
      "options": [
-      "0.05 s, from 1 divided by 200",
-      "0.5 s, from 1 divided by 200",
-      "5.0 s, from 1 divided by 200",
-      "0.005 s, from 1 divided by 200"
+      "It shortens the time over which momentum changes",
+      "It removes the need for momentum to change",
+      "It increases the mass of the protected object",
+      "It lengthens the time over which momentum changes"
      ],
      "answer": "D",
-     "why": "Δp = 0.2 × 5 = 1 kg·m/s, so Δt = Δp/F = 1/200 = 0.005 s.",
+     "why": "F = Δp/Δt with a fixed Δp means more time is the only route to a smaller force.",
      "option_words": [
-      7,
-      7,
-      7,
-      7
+      8,
+      8,
+      8,
+      8
      ]
     },
     {
      "n": 17,
      "course": "Physics",
-     "unit": "Estimating force",
-     "stem": "A 0.1 kg phone stops from 4 m/s in 0.01 s. What force does it feel?",
+     "unit": "Design: trade-off",
+     "stem": "A softer helmet liner lowers the peak force. What does it cost?",
      "options": [
-      "40 N, from 0.4 divided by 0.01",
-      "4 N, from 0.4 divided by 0.1",
-      "400 N, from 0.4 divided by 0.001",
-      "0.4 N, from 0.4 divided by 1"
+      "More thickness and mass inside the helmet",
+      "A shorter impact time in the crash",
+      "A larger momentum change for the head",
+      "Less protection at high impact speeds only"
      ],
      "answer": "A",
-     "why": "Δp = 0.4 kg·m/s, and dividing by 0.01 s gives 40 N, which is survivable for a phone.",
+     "why": "Softer liners buy time with thickness, which is the trade-off designers have to balance.",
      "option_words": [
       7,
       7,
@@ -1700,321 +1700,321 @@ module.exports = {
     {
      "n": 18,
      "course": "Physics",
-     "unit": "Stiffer material",
-     "stem": "Why does a stiffer material usually increase the peak force?",
+     "unit": "Design: data",
+     "stem": "Design A gives 600 N over 0.03 s; design B gives 400 N over 0.045 s. Which is better?",
      "options": [
-      "It lengthens the stopping distance and therefore the time",
-      "It shortens the stopping distance and therefore the time",
-      "It reduces the momentum that has to be removed",
-      "It increases the impulse that the surface delivers"
+      "A, because its peak force stays higher",
+      "B, because its peak force stays lower",
+      "A, because its contact time is shorter",
+      "Neither, because their impulses differ a lot"
      ],
      "answer": "B",
-     "why": "Less deformation means a faster stop, and the same impulse delivered in less time means a bigger force.",
+     "why": "Both deliver 18 N·s, so the lower peak force decides it, and that is B.",
      "option_words": [
-      9,
-      9,
-      9,
-      8
+      7,
+      7,
+      7,
+      7
      ]
     },
     {
      "n": 19,
      "course": "Physics",
-     "unit": "Bottoming out",
-     "stem": "A foam pad is too thin and the object bottoms out. What happens?",
+     "unit": "Design: evaluation",
+     "stem": "A prototype records 900 N against a 400 N target. What is the best next step?",
      "options": [
-      "The stop becomes gradual and the peak force falls sharply",
-      "The impulse increases because the pad is compressed",
-      "The stop becomes abrupt and the peak force rises sharply",
-      "The momentum change disappears once the pad compresses"
+      "Reduce the crush distance and retest",
+      "Call it success because it survived",
+      "Increase the crush distance and retest",
+      "Raise the target to 900 N and stop"
      ],
      "answer": "C",
-     "why": "Once there is no more crush available, the remaining stop happens against the rigid support.",
+     "why": "The gap is a force gap, so more stopping time is the fix, and the retest proves whether it worked.",
      "option_words": [
-      10,
-      8,
-      10,
+      6,
+      6,
+      6,
       8
      ]
     },
     {
      "n": 20,
      "course": "Physics",
-     "unit": "Design iteration",
-     "stem": "A first prototype records 800 N against a 400 N target. What is the best next step?",
+     "unit": "Design: rubric",
+     "stem": "How do you reach the top band on the collision-design target?",
      "options": [
-      "Reduce the crush depth so the device is stiffer",
-      "Declare success, because the device did protect the payload",
-      "Change the target, because the prototype already works",
-      "Increase the crush depth or use softer material"
+      "State the impulse equation and plug in values",
+      "List the materials that the finished device uses",
+      "Describe the device with no measured values at all",
+      "Justify with data, name trade-offs, apply it"
      ],
      "answer": "D",
-     "why": "The gap is a force gap, so the fix is more stopping time; then the measurement decides whether it worked.",
+     "why": "The rubric's top band wants data, trade-offs and a real-world application, not just a description.",
      "option_words": [
-      9,
-      9,
       8,
-      8
+      8,
+      9,
+      7
      ]
     },
     {
      "n": 21,
      "course": "Physics",
-     "unit": "Choosing a design",
-     "stem": "Three designs give 500 N for 0.02 s, 400 N for 0.03 s and 450 N for 0.08 s. Which is best?",
+     "unit": "Design: real case",
+     "stem": "Why do car makers build crumple zones instead of rigid front ends?",
      "options": [
-      "The 400 N design, because the force is lowest overall",
-      "The 450 N design, because the time is longest overall",
-      "The 500 N design, because the time is shortest overall",
-      "All three are equivalent because each protects the payload"
+      "Crushing lengthens the stop and lowers the force on occupants",
+      "Crushing shortens the stop and raises the force on occupants",
+      "Rigid ends absorb the same force over the same time",
+      "Crushing removes the need for occupants to stop"
      ],
      "answer": "A",
-     "why": "Peak force is the criterion, so the lowest peak wins even though another stop lasted longer.",
+     "why": "A rigid front end stops the car almost instantly, which sends the peak force straight into the passenger cell.",
      "option_words": [
       10,
       10,
-      10,
-      9
-     ]
-    },
-    {
-     "n": 22,
-     "course": "Physics",
-     "unit": "Scoring qualitative",
-     "stem": "What must a qualitative explanation of a safety device contain?",
-     "options": [
-      "A named longer time, a lower mass, and a higher velocity",
-      "A named fixed momentum change, a longer time, and a lower force",
-      "A named higher force, a shorter time, and a smaller impulse",
-      "A named momentum change, a shorter time, and a higher force"
-     ],
-     "answer": "B",
-     "why": "The chain Δp fixed, Δt larger, F smaller is the sentence the rubric is looking for.",
-     "option_words": [
-      11,
-      12,
-      11,
-      11
-     ]
-    },
-    {
-     "n": 23,
-     "course": "Physics",
-     "unit": "Excelling band",
-     "stem": "How do you reach the excelling level on target 3.1?",
-     "options": [
-      "State the momentum equation and substitute numbers correctly",
-      "List the units of momentum and impulse from memory",
-      "Explain differences in total momentum using outside forces or error",
-      "Describe a collision without using any numerical data"
-     ],
-     "answer": "C",
-     "why": "Proficiency is accurate calculation; excellence adds the explanation of why a real total does not match exactly.",
-     "option_words": [
-      8,
-      9,
       10,
       8
      ]
     },
     {
-     "n": 24,
+     "n": 22,
      "course": "Physics",
-     "unit": "Trade-off language",
-     "stem": "Which sentence states a design trade-off correctly?",
+     "unit": "Design: conflict",
+     "stem": "A team must fit a 3 cm gap but needs 0.05 s of crush. What is the issue?",
      "options": [
-      "More stopping time reduces force and also reduces crush distance",
-      "Less stopping time reduces force but increases crush distance",
-      "More stopping time increases force and reduces the impulse",
-      "More stopping time reduces force but increases crush distance"
+      "The force limit is impossible to meet at any length",
+      "The available space limits how much time they can buy",
+      "Crush time does not depend on the available distance",
+      "The gap size changes the momentum change needed"
      ],
-     "answer": "D",
-     "why": "A trade-off pairs a benefit with a cost, and here the cost of a longer stop is space.",
+     "answer": "B",
+     "why": "Distance and time are linked through the impact speed, so a small gap caps the crush depth and thus the time.",
      "option_words": [
       10,
+      10,
       9,
-      9,
-      9
+      8
+     ]
+    },
+    {
+     "n": 23,
+     "course": "Physics",
+     "unit": "Labels: units",
+     "stem": "Which answer is labelled correctly?",
+     "options": [
+      "6 m/s",
+      "6 kg·m/s",
+      "6 m/s²",
+      "6 N·s"
+     ],
+     "answer": "C",
+     "why": "Acceleration uses metres per second squared; m/s is velocity, kg·m/s momentum and N·s impulse.",
+     "option_words": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "n": 24,
+     "course": "Physics",
+     "unit": "Labels: direction",
+     "stem": "A force answer reads 225 N with no direction. What is missing?",
+     "options": [
+      "The mass of the object",
+      "The time of the impact",
+      "The unit of the force",
+      "The direction of the force"
+     ],
+     "answer": "D",
+     "why": "Vector answers need a direction as well as a magnitude and a unit, or the label is incomplete.",
+     "option_words": [
+      5,
+      5,
+      5,
+      5
      ]
     },
     {
      "n": 25,
      "course": "Physics",
-     "unit": "Child seat",
-     "stem": "Why does a rear-facing child seat protect an infant better?",
+     "unit": "Labels: vector",
+     "stem": "A velocity answer is given as 12 m/s with no direction. What is wrong?",
      "options": [
-      "It spreads the stop across the whole back and head",
-      "It reduces the momentum the infant carries at impact",
-      "It shortens the time over which the infant stops",
-      "It removes the need for the infant to stop at all"
+      "Velocity is a vector, so direction is required",
+      "Velocity should be in m/s², and not in m/s",
+      "Velocity should be reported in kg·m/s only",
+      "Nothing is wrong, because velocity is a scalar"
      ],
      "answer": "A",
-     "why": "The shell distributes force over a larger area and lets the seat cushion extend the stopping time.",
+     "why": "Velocity has direction by definition, so a bare number describes speed, not velocity.",
      "option_words": [
-      10,
+      8,
       9,
-      9,
-      11
+      7,
+      8
      ]
     },
     {
      "n": 26,
      "course": "Physics",
-     "unit": "Same impulse again",
-     "stem": "Two devices deliver 50 N·s, one in 0.02 s and one in 0.1 s. What differs?",
+     "unit": "Labels: momentum",
+     "stem": "Which answer correctly reports a momentum?",
      "options": [
-      "Only the impulse, which is larger in the short stop",
-      "Only the peak force, much larger in the short stop",
-      "The momentum change, which is larger in the long stop",
-      "Nothing at all, since the impulse values are equal"
+      "500 N east",
+      "500 kg·m/s east",
+      "500 m/s east",
+      "500 kg·m/s² east"
      ],
      "answer": "B",
-     "why": "Equal impulse means equal momentum change; the short stop achieves it with a much larger force.",
+     "why": "Momentum carries kg·m/s; newtons measure force, m/s velocity and kg·m/s² force again.",
      "option_words": [
-      10,
-      10,
-      10,
-      9
+      3,
+      3,
+      3,
+      3
      ]
     },
     {
      "n": 27,
      "course": "Physics",
-     "unit": "Walking person",
-     "stem": "What is the approximate momentum of a 70 kg person walking at 1.4 m/s?",
+     "unit": "Labels: impulse",
+     "stem": "Which unit belongs with impulse?",
      "options": [
-      "About 10 kg·m/s, from mass times velocity",
-      "About 1,000 kg·m/s, from mass times velocity",
-      "About 100 kg·m/s, from mass times velocity",
-      "About 49 kg·m/s, from kinetic energy formula"
+      "the newton, written as N",
+      "the joule, written as J",
+      "the newton second, in N·s",
+      "the watt, written as W"
      ],
      "answer": "C",
-     "why": "70 × 1.4 ≈ 98, so roughly 100 kg·m/s, which is a useful scale check on any answer.",
+     "why": "Impulse is force times time, so the unit is the newton second, equal to kg·m/s.",
      "option_words": [
-      7,
-      7,
-      7,
-      7
+      5,
+      5,
+      5,
+      5
      ]
     },
     {
      "n": 28,
      "course": "Physics",
-     "unit": "Crash magnitude",
-     "stem": "A car crash average force typically falls in which range?",
+     "unit": "Labels: precision",
+     "stem": "A calculation gives 5.000000 mph/s. What should you write?",
      "options": [
-      "Tens of newtons",
-      "A few hundred newtons",
-      "A few thousand newtons",
-      "Tens of thousands of newtons"
+      "5.000000 mph/s forward",
+      "0.005 mph/s forward",
+      "5 mph/s squared forward",
+      "5 mph/s forward"
      ],
      "answer": "D",
-     "why": "Crash forces run into the tens of thousands of newtons, which is why a 500 N answer signals a units error.",
+     "why": "Carry sensible figures and keep her units and the direction; extra decimal places add nothing to the mark.",
      "option_words": [
       3,
+      3,
       4,
-      4,
-      5
+      3
      ]
     },
     {
      "n": 29,
      "course": "Physics",
-     "unit": "Sanity check",
-     "stem": "A student reports 500,000 N for a dropped egg. What went wrong?",
+     "unit": "Sanity: speed",
+     "stem": "Which value is plausible for a walking person's speed?",
      "options": [
-      "The stopping time used was far too small for the surface",
-      "The egg's momentum was far too small for the surface",
-      "The egg's mass was measured in the wrong units",
-      "The impulse was divided by the velocity instead of the time"
+      "1.4 m/s",
+      "14 m/s",
+      "0.014 m/s",
+      "140 m/s"
      ],
      "answer": "A",
-     "why": "A force that large needs a microsecond stop; a real egg on foam stops in hundredths of a second.",
+     "why": "Walking is about 1.4 m/s, so any answer near 14 m/s is running speed and worth re-checking.",
      "option_words": [
-      11,
-      10,
-      9,
-      11
+      2,
+      2,
+      2,
+      2
      ]
     },
     {
      "n": 30,
      "course": "Physics",
-     "unit": "Unit check",
-     "stem": "A calculated force comes out in kg·m/s². What is that?",
+     "unit": "Sanity: crash force",
+     "stem": "Which magnitude is plausible for a car crash average force?",
      "options": [
-      "A joule, which is the correct unit for force",
-      "A newton, which is the correct unit for force",
-      "A watt, which is the correct unit for force",
-      "An impulse, which is the correct unit for force"
+      "Tens of newtons",
+      "Tens of thousands of newtons",
+      "A few hundred newtons",
+      "A few million newtons"
      ],
      "answer": "B",
-     "why": "kg·m/s² is the definition of the newton, so the calculation is dimensionally sound.",
+     "why": "Crash forces run into the tens of thousands of newtons, so an answer of a few hundred signals a units slip.",
      "option_words": [
-      9,
-      9,
-      9,
-      9
+      3,
+      5,
+      4,
+      4
      ]
     },
     {
      "n": 31,
      "course": "Physics",
-     "unit": "Criterion or constraint",
-     "stem": "A team must keep the payload under 300 N and fit inside a 10 cm cube. Which is the constraint?",
+     "unit": "Sanity: momentum",
+     "stem": "Which magnitude is plausible for a walking person's momentum?",
      "options": [
-      "The 300 N limit, because it caps the size",
-      "Both are constraints, because both are numbers",
-      "The 10 cm cube, because it caps the size",
-      "Neither, since both of them describe success"
+      "About 1 kg·m/s",
+      "About 10,000 kg·m/s",
+      "About 100 kg·m/s",
+      "About 1,000,000 kg·m/s"
      ],
      "answer": "C",
-     "why": "The force limit is the criterion for success; the cube is the size constraint on the solution.",
+     "why": "70 kg at roughly 1.4 m/s gives about 100 kg·m/s, a useful scale check on any momentum answer.",
      "option_words": [
-      9,
-      7,
-      9,
-      7
+      3,
+      3,
+      3,
+      3
      ]
     },
     {
      "n": 32,
      "course": "Physics",
-     "unit": "Justifying with data",
-     "stem": "Which answer earns full marks for a design justification?",
+     "unit": "Energy wording",
+     "stem": "Which wording shows the exam expects energy to be conserved as well as momentum?",
      "options": [
-      "A longer time, a lower force, and a claim it felt safer",
-      "A lower force alone, because that is the outcome measured",
-      "A description of the materials with no reference to force",
-      "Fixed momentum change, longer time, lower force, plus drop data"
+      "A perfectly inelastic collision on a frictionless track",
+      "A collision where the objects stick and deform",
+      "A collision where heat and sound are produced",
+      "A perfectly elastic collision on a frictionless track"
      ],
      "answer": "D",
-     "why": "The rubric wants the mechanism, the measurement and the reasoning joined into one chain.",
+     "why": "Elastic is the only case where kinetic energy is kept alongside momentum, so that wording points to elastic.",
      "option_words": [
-      12,
-      10,
-      10,
-      10
+      8,
+      8,
+      8,
+      8
      ]
     },
     {
      "n": 33,
      "course": "Physics",
-     "unit": "Constraint-driven choice",
-     "stem": "A design must fit in a 2 cm gap, ruling out an airbag. What follows?",
+     "unit": "Interpretation",
+     "stem": "Two carts collide and the total momentum after is slightly less than before. Why?",
      "options": [
-      "Use a thin crushable foam that still lengthens the stop",
-      "Use a larger airbag outside the gap instead",
-      "Abandon the force target because the space is limited",
-      "Use a rigid spacer to hold the gap during impact"
+      "Friction and measurement error acted on the system",
+      "Momentum is never conserved in any real collision",
+      "The carts lost mass while colliding with each other",
+      "The recorded velocities were measured in the wrong units"
      ],
      "answer": "A",
-     "why": "Constraints eliminate options, so the design shifts to a material that crushes within the available space.",
+     "why": "Small losses come from external forces like friction and from timing error, which is the excelling explanation.",
      "option_words": [
-      10,
+      8,
       8,
       9,
-      10
+      9
      ]
     }
    ],
@@ -2030,138 +2030,138 @@ module.exports = {
   {
    "n": 1,
    "course": "Physics",
-   "unit": "Criterion",
-   "stem": "In a design task, what is a criterion?",
+   "unit": "Word problem: type",
+   "stem": "A 1,200 kg car at 12 m/s hits a 800 kg car at rest and they move off together. Which type?",
    "options": [
-    "A goal the device must reach, like a force limit",
-    "A limit on size, mass, budget or available material",
-    "A measurement taken during the drop test itself",
-    "A prediction made before any test has been run"
+    "Inelastic, because they move off together as one body",
+    "Elastic, because they move off together as one body",
+    "Inelastic, because each car keeps its own velocity",
+    "Elastic, because each car keeps its own velocity"
    ],
    "answer": "A",
-   "why": "Criteria are what success looks like; constraints are the limits you have to work within.",
+   "why": "Moving off together means a single final velocity and combined mass, which is the inelastic case.",
    "option_words": [
-    10,
+    9,
     9,
     8,
-    9
+    8
    ]
   },
   {
    "n": 2,
    "course": "Physics",
-   "unit": "Constraint",
-   "stem": "Which of these best describes a design constraint?",
+   "unit": "Word problem: solve",
+   "stem": "That crash: 1,200 kg at 12 m/s into 800 kg at rest. What is the shared velocity?",
    "options": [
-    "A target the device must hit, like a force cap",
-    "A limit such as size, mass, budget or material",
-    "The peak force measured during the final trial",
-    "The justification written after the device is built"
+    "12 m/s",
+    "7.2 m/s",
+    "4.8 m/s",
+    "14.4 m/s"
    ],
    "answer": "B",
-   "why": "Constraints bound the solution space; a design that ignores them cannot be built or afforded.",
+   "why": "Momentum is 14,400 kg·m/s over a combined 2,000 kg, giving 7.2 m/s after impact.",
    "option_words": [
-    10,
-    9,
-    8,
-    8
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 3,
    "course": "Physics",
-   "unit": "Design goal",
-   "stem": "What is the goal of a collision-mitigation device?",
+   "unit": "Word problem: energy",
+   "stem": "Which statement about that car crash is true?",
    "options": [
-    "Reduce the change in momentum of the protected object",
-    "Increase the change in momentum of the protected object",
-    "Reduce the peak force on the protected object",
-    "Eliminate all the kinetic energy before impact occurs"
+    "Momentum is lost and kinetic energy is fully conserved",
+    "Both momentum and kinetic energy are conserved exactly",
+    "Momentum is conserved and some kinetic energy becomes heat",
+    "Neither momentum nor kinetic energy is conserved at all"
    ],
    "answer": "C",
-   "why": "The momentum change is fixed by the impact speed, so the only available lever is the force-time profile.",
+   "why": "The cars deform, so kinetic energy converts to sound and heat while total momentum still balances.",
    "option_words": [
     9,
-    9,
     8,
-    8
+    9,
+    9
    ]
   },
   {
    "n": 4,
    "course": "Physics",
-   "unit": "Mechanism",
-   "stem": "By what mechanism does a mitigation device usually work?",
+   "unit": "Word problem: type",
+   "stem": "Two pucks collide on frictionless ice and both leave with different speeds. Which type?",
    "options": [
-    "It decreases the time over which momentum changes",
-    "It reduces the mass of the protected object",
-    "It removes the need for momentum to change",
-    "It increases the time over which momentum changes"
+    "Inelastic, because each puck keeps its own final velocity",
+    "Elastic, because the pucks move off as one mass",
+    "Inelastic, because the pucks move off as one mass",
+    "Elastic, because each puck keeps its own final velocity"
    ],
    "answer": "D",
-   "why": "Stretching the time is what turns a damaging spike into a survivable plateau, since F = Δp/Δt.",
+   "why": "Separate final velocities mean the elastic two-term equation, and frictionless ice supports that model.",
    "option_words": [
-    8,
-    8,
-    8,
-    8
+    9,
+    9,
+    9,
+    9
    ]
   },
   {
    "n": 5,
    "course": "Physics",
-   "unit": "Justification",
-   "stem": "Which sentence best justifies a crumple zone scientifically?",
+   "unit": "Word problem: solve",
+   "stem": "A 4 kg puck at 5 m/s hits a 2 kg puck at rest; they bounce, and the 2 kg leaves at 6 m/s. What is the 4 kg's velocity?",
    "options": [
-    "The same momentum change spread over a longer time lowers the average force",
-    "The same force spread over a longer time lowers the momentum change",
-    "The crumple zone absorbs the momentum so the occupants keep theirs",
-    "The crumple zone increases the impact force but shortens the time"
+    "+2 m/s",
+    "+4 m/s",
+    "−2 m/s",
+    "+18 m/s"
    ],
    "answer": "A",
-   "why": "Naming the fixed Δp, the increased Δt and the resulting lower F is what earns the explanation mark.",
+   "why": "Before: 20 kg·m/s. After: 4v + 12 = 20, so v = +2 m/s, still moving forward.",
    "option_words": [
-    13,
-    12,
-    11,
-    11
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 6,
    "course": "Physics",
-   "unit": "Trade-off distance",
-   "stem": "A softer bumper lowers the peak force. What does it cost?",
+   "unit": "Word problem: impulse",
+   "stem": "A 0.15 kg ball at 20 m/s rebounds at 10 m/s over 0.02 s. What average force?",
    "options": [
-    "Less crush distance, so the car is shorter and repairs cost less",
-    "More crush distance, so the car is longer and repairs cost more",
-    "A larger momentum change, so the occupants feel more force",
-    "A shorter impact time, so the peak force rises again"
+    "75 N",
+    "225 N",
+    "1,500 N",
+    "150 N"
    ],
    "answer": "B",
-   "why": "Every extra millisecond of stopping time is bought with distance, which is the classic trade-off.",
+   "why": "Δv = −10 − 20 = −30 m/s, so Δp = −4.5 kg·m/s and F = 4.5 ÷ 0.02 = 225 N.",
    "option_words": [
-    12,
-    12,
-    10,
-    10
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 7,
    "course": "Physics",
-   "unit": "Trade-off mass",
-   "stem": "A thicker foam liner lowers the peak force. What is the trade-off?",
+   "unit": "Word problem: type",
+   "stem": "A 70 kg athlete lands from a jump and bends their knees. Which change happens?",
    "options": [
-    "Less protection at low impact speeds",
-    "A shorter impact time during the crash",
-    "More mass and bulk inside the helmet",
-    "A larger momentum change for the head"
+    "Impact time decreases and average force decreases",
+    "Impact time increases and average force increases",
+    "Impact time increases and average force decreases",
+    "Impact time decreases and average force increases"
    ],
    "answer": "C",
-   "why": "Thicker foam buys time with mass and volume, which is why liners are optimised rather than maximised.",
+   "why": "Bending the knees stretches the stop, and since Δp is fixed a longer time lowers the force.",
    "option_words": [
-    6,
+    7,
     7,
     7,
     7
@@ -2170,136 +2170,136 @@ module.exports = {
   {
    "n": 8,
    "course": "Physics",
-   "unit": "Evaluating data",
-   "stem": "Two designs are tested at the same drop height. Which is better?",
+   "unit": "Word problem: solve",
+   "stem": "A 0.5 kg ball at 8 m/s is caught in 0.4 s. What average force does the hand feel?",
    "options": [
-    "The one with the higher peak force and longer stopping time",
-    "The one with the lower peak force and shorter stopping time",
-    "The one that looks more damaged after the drop test",
-    "The one with the lower peak force and longer stopping time"
+    "4 N",
+    "16 N",
+    "40 N",
+    "10 N"
    ],
    "answer": "D",
-   "why": "Peak force is the outcome that matters, and stopping time is the mechanism that produced it.",
+   "why": "Δp = 0.5 × 8 = 4 kg·m/s and 4 ÷ 0.4 = 10 N, which is a comfortable catch.",
    "option_words": [
-    11,
-    11,
-    10,
-    11
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 9,
    "course": "Physics",
-   "unit": "Trial differences",
-   "stem": "Two trials of the same rig give slightly different momentum totals. Why?",
+   "unit": "Word problem: design",
+   "stem": "A 2 kg drone at 6 m/s must be stopped under 300 N. What minimum time?",
    "options": [
-    "External forces and measurement error affect real trials",
-    "Momentum is not conserved when objects deform on impact",
-    "The law of conservation fails at speeds below one m/s",
-    "The rig's mass changes between the two trials"
+    "0.04 s",
+    "0.4 s",
+    "0.004 s",
+    "12 s"
    ],
    "answer": "A",
-   "why": "Friction, air resistance and sensor error explain small discrepancies, which the excelling band expects you to name.",
+   "why": "Δp = 12 kg·m/s, and 12 ÷ 300 = 0.04 s is the shortest acceptable stop.",
    "option_words": [
-    8,
-    9,
-    10,
-    8
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 10,
    "course": "Physics",
-   "unit": "Helmet liner",
-   "stem": "What does a helmet's crushable liner do?",
+   "unit": "Word problem: reverse",
+   "stem": "A 10 kg trolley stops from 3 m/s in 0.5 s. What force acted on it?",
    "options": [
-    "It deforms to shorten impact time and lower peak force",
-    "It deforms to lengthen impact time and lower peak force",
-    "It reflects the head so the momentum change is smaller",
-    "It increases the head's mass so the force is spread"
+    "15 N",
+    "60 N",
+    "6 N",
+    "150 N"
    ],
    "answer": "B",
-   "why": "The liner sacrifices itself: controlled crushing converts a short hard stop into a longer softer one.",
+   "why": "Δp = 30 kg·m/s and 30 ÷ 0.5 = 60 N, directed opposite the trolley's motion.",
    "option_words": [
-    10,
-    10,
-    10,
-    10
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 11,
    "course": "Physics",
-   "unit": "Playground surface",
-   "stem": "Why is a rubberised playground surface safer than concrete?",
+   "unit": "Word problem: momentum",
+   "stem": "A 250 kg cart at 2 m/s has what momentum?",
    "options": [
-    "It shortens the stopping time of a falling child",
-    "It reduces the child's momentum before the fall ends",
-    "It lengthens the stopping time of a falling child",
-    "It increases the child's momentum so the landing is soft"
+    "125 kg·m/s",
+    "250 kg·m/s",
+    "500 kg·m/s",
+    "1,000 kg·m/s"
    ],
    "answer": "C",
-   "why": "The child loses the same momentum either way; the rubber spreads that loss over a longer time.",
+   "why": "p = mv = 250 × 2 = 500 kg·m/s in the direction of travel.",
    "option_words": [
-    9,
-    9,
-    9,
-    10
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 12,
    "course": "Physics",
-   "unit": "Packaging",
-   "stem": "Why does foam packaging protect a dropped phone?",
+   "unit": "Word problem: recoil",
+   "stem": "A 4 kg rifle fires a 0.02 kg bullet at 500 m/s. What is the rifle's recoil speed?",
    "options": [
-    "It shortens the impact time and concentrates the force",
-    "It reduces the phone's momentum before it lands",
-    "It cancels the impulse the floor applies to the phone",
-    "It extends the impact time and spreads the force"
+    "10 m/s backward",
+    "0.25 m/s backward",
+    "500 m/s backward",
+    "2.5 m/s backward"
    ],
    "answer": "D",
-   "why": "The floor's impulse is fixed by the phone's momentum; foam delivers it over a longer, gentler interval.",
+   "why": "Bullet momentum is 10 kg·m/s, so the 4 kg rifle must carry 10 kg·m/s backward, giving 2.5 m/s.",
    "option_words": [
-    9,
-    8,
-    10,
-    9
+    3,
+    3,
+    3,
+    3
    ]
   },
   {
    "n": 13,
    "course": "Physics",
-   "unit": "Crumple location",
-   "stem": "Where should a car's crumple zone be, and why?",
+   "unit": "Word problem: two-step",
+   "stem": "A 0.2 kg ball hits a wall at 15 m/s and rebounds at 5 m/s in 0.01 s. What force?",
    "options": [
-    "At the front and rear, away from the occupants' cell",
-    "In the middle of the car, next to the occupants",
-    "Around the fuel tank, to protect it from impact",
-    "Under the floor, to lower the centre of mass"
+    "400 N",
+    "200 N",
+    "100 N",
+    "40 N"
    ],
    "answer": "A",
-   "why": "Deformation has to happen where there is empty structure to give, so the passenger cell stays rigid.",
+   "why": "Δv = −5 − 15 = −20 m/s so Δp = −4 kg·m/s, and 4 ÷ 0.01 = 400 N away from the wall.",
    "option_words": [
-    10,
-    10,
-    9,
-    9
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 14,
    "course": "Physics",
-   "unit": "Belt and bag",
-   "stem": "Why do seatbelts and airbags work together?",
+   "unit": "Design: criterion",
+   "stem": "Which item is a criterion for a phone case design?",
    "options": [
-    "The belt increases the momentum while the bag reduces it",
-    "The belt holds the body while the bag spreads force",
-    "The bag replaces the belt for anyone seated correctly",
-    "The belt shortens the time and the bag lengthens it"
+    "Peak force on the phone must stay under 200 N",
+    "The case must keep the screen from cracking in drops",
+    "The case must fit inside a 2 cm shell",
+    "The case must cost less than ten dollars to make"
    ],
    "answer": "B",
-   "why": "Together they lengthen the occupant's stop and distribute the force over stronger parts of the body.",
+   "why": "The force cap describes success; the shell size, cost and material are constraints on how you get there.",
    "option_words": [
     10,
     10,
@@ -2310,56 +2310,56 @@ module.exports = {
   {
    "n": 15,
    "course": "Physics",
-   "unit": "Drop table",
-   "stem": "A drop table shows design A at 900 N for 0.02 s and design B at 300 N for 0.06 s. What follows?",
+   "unit": "Design: constraint",
+   "stem": "Which of these items is a constraint in the same design?",
    "options": [
-    "B delivers three times the impulse, so it is less safe",
-    "A delivers the same impulse in less time and is safer",
-    "Both deliver the same impulse, but B is gentler",
-    "The two designs cannot be compared from these numbers"
+    "Peak force on the phone must stay under 200 N",
+    "The phone must survive a one metre drop onto tile",
+    "The case must fit inside a 2 cm shell",
+    "The case must stop the screen from cracking in drops"
    ],
    "answer": "C",
-   "why": "900 × 0.02 = 18 and 300 × 0.06 = 18 N·s, so the impulse matches while B's peak force is a third as large.",
+   "why": "Size limits are constraints; force caps and drop survival are the performance criteria.",
    "option_words": [
-    11,
-    11,
+    10,
+    10,
     9,
-    9
+    10
    ]
   },
   {
    "n": 16,
    "course": "Physics",
-   "unit": "Minimum time",
-   "stem": "A 0.2 kg phone at 5 m/s must stop under 200 N. What minimum stopping time?",
+   "unit": "Design: mechanism",
+   "stem": "How does a mitigation device reduce the force on the protected object?",
    "options": [
-    "0.05 s, from 1 divided by 200",
-    "0.5 s, from 1 divided by 200",
-    "5.0 s, from 1 divided by 200",
-    "0.005 s, from 1 divided by 200"
+    "It shortens the time over which momentum changes",
+    "It removes the need for momentum to change",
+    "It increases the mass of the protected object",
+    "It lengthens the time over which momentum changes"
    ],
    "answer": "D",
-   "why": "Δp = 0.2 × 5 = 1 kg·m/s, so Δt = Δp/F = 1/200 = 0.005 s.",
+   "why": "F = Δp/Δt with a fixed Δp means more time is the only route to a smaller force.",
    "option_words": [
-    7,
-    7,
-    7,
-    7
+    8,
+    8,
+    8,
+    8
    ]
   },
   {
    "n": 17,
    "course": "Physics",
-   "unit": "Estimating force",
-   "stem": "A 0.1 kg phone stops from 4 m/s in 0.01 s. What force does it feel?",
+   "unit": "Design: trade-off",
+   "stem": "A softer helmet liner lowers the peak force. What does it cost?",
    "options": [
-    "40 N, from 0.4 divided by 0.01",
-    "4 N, from 0.4 divided by 0.1",
-    "400 N, from 0.4 divided by 0.001",
-    "0.4 N, from 0.4 divided by 1"
+    "More thickness and mass inside the helmet",
+    "A shorter impact time in the crash",
+    "A larger momentum change for the head",
+    "Less protection at high impact speeds only"
    ],
    "answer": "A",
-   "why": "Δp = 0.4 kg·m/s, and dividing by 0.01 s gives 40 N, which is survivable for a phone.",
+   "why": "Softer liners buy time with thickness, which is the trade-off designers have to balance.",
    "option_words": [
     7,
     7,
@@ -2370,321 +2370,321 @@ module.exports = {
   {
    "n": 18,
    "course": "Physics",
-   "unit": "Stiffer material",
-   "stem": "Why does a stiffer material usually increase the peak force?",
+   "unit": "Design: data",
+   "stem": "Design A gives 600 N over 0.03 s; design B gives 400 N over 0.045 s. Which is better?",
    "options": [
-    "It lengthens the stopping distance and therefore the time",
-    "It shortens the stopping distance and therefore the time",
-    "It reduces the momentum that has to be removed",
-    "It increases the impulse that the surface delivers"
+    "A, because its peak force stays higher",
+    "B, because its peak force stays lower",
+    "A, because its contact time is shorter",
+    "Neither, because their impulses differ a lot"
    ],
    "answer": "B",
-   "why": "Less deformation means a faster stop, and the same impulse delivered in less time means a bigger force.",
+   "why": "Both deliver 18 N·s, so the lower peak force decides it, and that is B.",
    "option_words": [
-    9,
-    9,
-    9,
-    8
+    7,
+    7,
+    7,
+    7
    ]
   },
   {
    "n": 19,
    "course": "Physics",
-   "unit": "Bottoming out",
-   "stem": "A foam pad is too thin and the object bottoms out. What happens?",
+   "unit": "Design: evaluation",
+   "stem": "A prototype records 900 N against a 400 N target. What is the best next step?",
    "options": [
-    "The stop becomes gradual and the peak force falls sharply",
-    "The impulse increases because the pad is compressed",
-    "The stop becomes abrupt and the peak force rises sharply",
-    "The momentum change disappears once the pad compresses"
+    "Reduce the crush distance and retest",
+    "Call it success because it survived",
+    "Increase the crush distance and retest",
+    "Raise the target to 900 N and stop"
    ],
    "answer": "C",
-   "why": "Once there is no more crush available, the remaining stop happens against the rigid support.",
+   "why": "The gap is a force gap, so more stopping time is the fix, and the retest proves whether it worked.",
    "option_words": [
-    10,
-    8,
-    10,
+    6,
+    6,
+    6,
     8
    ]
   },
   {
    "n": 20,
    "course": "Physics",
-   "unit": "Design iteration",
-   "stem": "A first prototype records 800 N against a 400 N target. What is the best next step?",
+   "unit": "Design: rubric",
+   "stem": "How do you reach the top band on the collision-design target?",
    "options": [
-    "Reduce the crush depth so the device is stiffer",
-    "Declare success, because the device did protect the payload",
-    "Change the target, because the prototype already works",
-    "Increase the crush depth or use softer material"
+    "State the impulse equation and plug in values",
+    "List the materials that the finished device uses",
+    "Describe the device with no measured values at all",
+    "Justify with data, name trade-offs, apply it"
    ],
    "answer": "D",
-   "why": "The gap is a force gap, so the fix is more stopping time; then the measurement decides whether it worked.",
+   "why": "The rubric's top band wants data, trade-offs and a real-world application, not just a description.",
    "option_words": [
-    9,
-    9,
     8,
-    8
+    8,
+    9,
+    7
    ]
   },
   {
    "n": 21,
    "course": "Physics",
-   "unit": "Choosing a design",
-   "stem": "Three designs give 500 N for 0.02 s, 400 N for 0.03 s and 450 N for 0.08 s. Which is best?",
+   "unit": "Design: real case",
+   "stem": "Why do car makers build crumple zones instead of rigid front ends?",
    "options": [
-    "The 400 N design, because the force is lowest overall",
-    "The 450 N design, because the time is longest overall",
-    "The 500 N design, because the time is shortest overall",
-    "All three are equivalent because each protects the payload"
+    "Crushing lengthens the stop and lowers the force on occupants",
+    "Crushing shortens the stop and raises the force on occupants",
+    "Rigid ends absorb the same force over the same time",
+    "Crushing removes the need for occupants to stop"
    ],
    "answer": "A",
-   "why": "Peak force is the criterion, so the lowest peak wins even though another stop lasted longer.",
+   "why": "A rigid front end stops the car almost instantly, which sends the peak force straight into the passenger cell.",
    "option_words": [
     10,
     10,
-    10,
-    9
-   ]
-  },
-  {
-   "n": 22,
-   "course": "Physics",
-   "unit": "Scoring qualitative",
-   "stem": "What must a qualitative explanation of a safety device contain?",
-   "options": [
-    "A named longer time, a lower mass, and a higher velocity",
-    "A named fixed momentum change, a longer time, and a lower force",
-    "A named higher force, a shorter time, and a smaller impulse",
-    "A named momentum change, a shorter time, and a higher force"
-   ],
-   "answer": "B",
-   "why": "The chain Δp fixed, Δt larger, F smaller is the sentence the rubric is looking for.",
-   "option_words": [
-    11,
-    12,
-    11,
-    11
-   ]
-  },
-  {
-   "n": 23,
-   "course": "Physics",
-   "unit": "Excelling band",
-   "stem": "How do you reach the excelling level on target 3.1?",
-   "options": [
-    "State the momentum equation and substitute numbers correctly",
-    "List the units of momentum and impulse from memory",
-    "Explain differences in total momentum using outside forces or error",
-    "Describe a collision without using any numerical data"
-   ],
-   "answer": "C",
-   "why": "Proficiency is accurate calculation; excellence adds the explanation of why a real total does not match exactly.",
-   "option_words": [
-    8,
-    9,
     10,
     8
    ]
   },
   {
-   "n": 24,
+   "n": 22,
    "course": "Physics",
-   "unit": "Trade-off language",
-   "stem": "Which sentence states a design trade-off correctly?",
+   "unit": "Design: conflict",
+   "stem": "A team must fit a 3 cm gap but needs 0.05 s of crush. What is the issue?",
    "options": [
-    "More stopping time reduces force and also reduces crush distance",
-    "Less stopping time reduces force but increases crush distance",
-    "More stopping time increases force and reduces the impulse",
-    "More stopping time reduces force but increases crush distance"
+    "The force limit is impossible to meet at any length",
+    "The available space limits how much time they can buy",
+    "Crush time does not depend on the available distance",
+    "The gap size changes the momentum change needed"
    ],
-   "answer": "D",
-   "why": "A trade-off pairs a benefit with a cost, and here the cost of a longer stop is space.",
+   "answer": "B",
+   "why": "Distance and time are linked through the impact speed, so a small gap caps the crush depth and thus the time.",
    "option_words": [
     10,
+    10,
     9,
-    9,
-    9
+    8
+   ]
+  },
+  {
+   "n": 23,
+   "course": "Physics",
+   "unit": "Labels: units",
+   "stem": "Which answer is labelled correctly?",
+   "options": [
+    "6 m/s",
+    "6 kg·m/s",
+    "6 m/s²",
+    "6 N·s"
+   ],
+   "answer": "C",
+   "why": "Acceleration uses metres per second squared; m/s is velocity, kg·m/s momentum and N·s impulse.",
+   "option_words": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "n": 24,
+   "course": "Physics",
+   "unit": "Labels: direction",
+   "stem": "A force answer reads 225 N with no direction. What is missing?",
+   "options": [
+    "The mass of the object",
+    "The time of the impact",
+    "The unit of the force",
+    "The direction of the force"
+   ],
+   "answer": "D",
+   "why": "Vector answers need a direction as well as a magnitude and a unit, or the label is incomplete.",
+   "option_words": [
+    5,
+    5,
+    5,
+    5
    ]
   },
   {
    "n": 25,
    "course": "Physics",
-   "unit": "Child seat",
-   "stem": "Why does a rear-facing child seat protect an infant better?",
+   "unit": "Labels: vector",
+   "stem": "A velocity answer is given as 12 m/s with no direction. What is wrong?",
    "options": [
-    "It spreads the stop across the whole back and head",
-    "It reduces the momentum the infant carries at impact",
-    "It shortens the time over which the infant stops",
-    "It removes the need for the infant to stop at all"
+    "Velocity is a vector, so direction is required",
+    "Velocity should be in m/s², and not in m/s",
+    "Velocity should be reported in kg·m/s only",
+    "Nothing is wrong, because velocity is a scalar"
    ],
    "answer": "A",
-   "why": "The shell distributes force over a larger area and lets the seat cushion extend the stopping time.",
+   "why": "Velocity has direction by definition, so a bare number describes speed, not velocity.",
    "option_words": [
-    10,
+    8,
     9,
-    9,
-    11
+    7,
+    8
    ]
   },
   {
    "n": 26,
    "course": "Physics",
-   "unit": "Same impulse again",
-   "stem": "Two devices deliver 50 N·s, one in 0.02 s and one in 0.1 s. What differs?",
+   "unit": "Labels: momentum",
+   "stem": "Which answer correctly reports a momentum?",
    "options": [
-    "Only the impulse, which is larger in the short stop",
-    "Only the peak force, much larger in the short stop",
-    "The momentum change, which is larger in the long stop",
-    "Nothing at all, since the impulse values are equal"
+    "500 N east",
+    "500 kg·m/s east",
+    "500 m/s east",
+    "500 kg·m/s² east"
    ],
    "answer": "B",
-   "why": "Equal impulse means equal momentum change; the short stop achieves it with a much larger force.",
+   "why": "Momentum carries kg·m/s; newtons measure force, m/s velocity and kg·m/s² force again.",
    "option_words": [
-    10,
-    10,
-    10,
-    9
+    3,
+    3,
+    3,
+    3
    ]
   },
   {
    "n": 27,
    "course": "Physics",
-   "unit": "Walking person",
-   "stem": "What is the approximate momentum of a 70 kg person walking at 1.4 m/s?",
+   "unit": "Labels: impulse",
+   "stem": "Which unit belongs with impulse?",
    "options": [
-    "About 10 kg·m/s, from mass times velocity",
-    "About 1,000 kg·m/s, from mass times velocity",
-    "About 100 kg·m/s, from mass times velocity",
-    "About 49 kg·m/s, from kinetic energy formula"
+    "the newton, written as N",
+    "the joule, written as J",
+    "the newton second, in N·s",
+    "the watt, written as W"
    ],
    "answer": "C",
-   "why": "70 × 1.4 ≈ 98, so roughly 100 kg·m/s, which is a useful scale check on any answer.",
+   "why": "Impulse is force times time, so the unit is the newton second, equal to kg·m/s.",
    "option_words": [
-    7,
-    7,
-    7,
-    7
+    5,
+    5,
+    5,
+    5
    ]
   },
   {
    "n": 28,
    "course": "Physics",
-   "unit": "Crash magnitude",
-   "stem": "A car crash average force typically falls in which range?",
+   "unit": "Labels: precision",
+   "stem": "A calculation gives 5.000000 mph/s. What should you write?",
    "options": [
-    "Tens of newtons",
-    "A few hundred newtons",
-    "A few thousand newtons",
-    "Tens of thousands of newtons"
+    "5.000000 mph/s forward",
+    "0.005 mph/s forward",
+    "5 mph/s squared forward",
+    "5 mph/s forward"
    ],
    "answer": "D",
-   "why": "Crash forces run into the tens of thousands of newtons, which is why a 500 N answer signals a units error.",
+   "why": "Carry sensible figures and keep her units and the direction; extra decimal places add nothing to the mark.",
    "option_words": [
     3,
+    3,
     4,
-    4,
-    5
+    3
    ]
   },
   {
    "n": 29,
    "course": "Physics",
-   "unit": "Sanity check",
-   "stem": "A student reports 500,000 N for a dropped egg. What went wrong?",
+   "unit": "Sanity: speed",
+   "stem": "Which value is plausible for a walking person's speed?",
    "options": [
-    "The stopping time used was far too small for the surface",
-    "The egg's momentum was far too small for the surface",
-    "The egg's mass was measured in the wrong units",
-    "The impulse was divided by the velocity instead of the time"
+    "1.4 m/s",
+    "14 m/s",
+    "0.014 m/s",
+    "140 m/s"
    ],
    "answer": "A",
-   "why": "A force that large needs a microsecond stop; a real egg on foam stops in hundredths of a second.",
+   "why": "Walking is about 1.4 m/s, so any answer near 14 m/s is running speed and worth re-checking.",
    "option_words": [
-    11,
-    10,
-    9,
-    11
+    2,
+    2,
+    2,
+    2
    ]
   },
   {
    "n": 30,
    "course": "Physics",
-   "unit": "Unit check",
-   "stem": "A calculated force comes out in kg·m/s². What is that?",
+   "unit": "Sanity: crash force",
+   "stem": "Which magnitude is plausible for a car crash average force?",
    "options": [
-    "A joule, which is the correct unit for force",
-    "A newton, which is the correct unit for force",
-    "A watt, which is the correct unit for force",
-    "An impulse, which is the correct unit for force"
+    "Tens of newtons",
+    "Tens of thousands of newtons",
+    "A few hundred newtons",
+    "A few million newtons"
    ],
    "answer": "B",
-   "why": "kg·m/s² is the definition of the newton, so the calculation is dimensionally sound.",
+   "why": "Crash forces run into the tens of thousands of newtons, so an answer of a few hundred signals a units slip.",
    "option_words": [
-    9,
-    9,
-    9,
-    9
+    3,
+    5,
+    4,
+    4
    ]
   },
   {
    "n": 31,
    "course": "Physics",
-   "unit": "Criterion or constraint",
-   "stem": "A team must keep the payload under 300 N and fit inside a 10 cm cube. Which is the constraint?",
+   "unit": "Sanity: momentum",
+   "stem": "Which magnitude is plausible for a walking person's momentum?",
    "options": [
-    "The 300 N limit, because it caps the size",
-    "Both are constraints, because both are numbers",
-    "The 10 cm cube, because it caps the size",
-    "Neither, since both of them describe success"
+    "About 1 kg·m/s",
+    "About 10,000 kg·m/s",
+    "About 100 kg·m/s",
+    "About 1,000,000 kg·m/s"
    ],
    "answer": "C",
-   "why": "The force limit is the criterion for success; the cube is the size constraint on the solution.",
+   "why": "70 kg at roughly 1.4 m/s gives about 100 kg·m/s, a useful scale check on any momentum answer.",
    "option_words": [
-    9,
-    7,
-    9,
-    7
+    3,
+    3,
+    3,
+    3
    ]
   },
   {
    "n": 32,
    "course": "Physics",
-   "unit": "Justifying with data",
-   "stem": "Which answer earns full marks for a design justification?",
+   "unit": "Energy wording",
+   "stem": "Which wording shows the exam expects energy to be conserved as well as momentum?",
    "options": [
-    "A longer time, a lower force, and a claim it felt safer",
-    "A lower force alone, because that is the outcome measured",
-    "A description of the materials with no reference to force",
-    "Fixed momentum change, longer time, lower force, plus drop data"
+    "A perfectly inelastic collision on a frictionless track",
+    "A collision where the objects stick and deform",
+    "A collision where heat and sound are produced",
+    "A perfectly elastic collision on a frictionless track"
    ],
    "answer": "D",
-   "why": "The rubric wants the mechanism, the measurement and the reasoning joined into one chain.",
+   "why": "Elastic is the only case where kinetic energy is kept alongside momentum, so that wording points to elastic.",
    "option_words": [
-    12,
-    10,
-    10,
-    10
+    8,
+    8,
+    8,
+    8
    ]
   },
   {
    "n": 33,
    "course": "Physics",
-   "unit": "Constraint-driven choice",
-   "stem": "A design must fit in a 2 cm gap, ruling out an airbag. What follows?",
+   "unit": "Interpretation",
+   "stem": "Two carts collide and the total momentum after is slightly less than before. Why?",
    "options": [
-    "Use a thin crushable foam that still lengthens the stop",
-    "Use a larger airbag outside the gap instead",
-    "Abandon the force target because the space is limited",
-    "Use a rigid spacer to hold the gap during impact"
+    "Friction and measurement error acted on the system",
+    "Momentum is never conserved in any real collision",
+    "The carts lost mass while colliding with each other",
+    "The recorded velocities were measured in the wrong units"
    ],
    "answer": "A",
-   "why": "Constraints eliminate options, so the design shifts to a material that crushes within the available space.",
+   "why": "Small losses come from external forces like friction and from timing error, which is the excelling explanation.",
    "option_words": [
-    10,
+    8,
     8,
     9,
-    10
+    9
    ]
   }
  ]
