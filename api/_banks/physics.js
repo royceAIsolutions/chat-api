@@ -1,5 +1,5 @@
-// Offline fallback for the Physics deck (Unit 3 momentum and impulse). The live set is
-// fetched from https://royceai.com/tutor/drill/physics.json; this copy only serves if that fails.
+// Offline fallback for the Physics deck (Unit 3 momentum and impulse; targets 3.1-3.2 only).
+// Live set: https://royceai.com/tutor/drill/physics.json; this copy serves only if that fetch fails.
 module.exports = {
  "id": "physics",
  "title": "Physics — Unit 3 Momentum and Impulse",
@@ -1520,8 +1520,8 @@ module.exports = {
     {
      "n": 9,
      "course": "Physics",
-     "unit": "Word problem: design",
-     "stem": "A 2 kg drone at 6 m/s must be stopped under 300 N. What minimum time?",
+     "unit": "Minimum stopping time",
+     "stem": "A 2 kg drone at 6 m/s must be stopped under 300 N. What minimum stopping time?",
      "options": [
       "0.04 s",
       "0.4 s",
@@ -1620,195 +1620,15 @@ module.exports = {
     {
      "n": 14,
      "course": "Physics",
-     "unit": "Design: criterion",
-     "stem": "Which item is a criterion for a phone case design?",
-     "options": [
-      "Peak force on the phone must stay under 200 N",
-      "The case must keep the screen from cracking in drops",
-      "The case must fit inside a 2 cm shell",
-      "The case must cost less than ten dollars to make"
-     ],
-     "answer": "B",
-     "why": "The force cap describes success; the shell size, cost and material are constraints on how you get there.",
-     "option_words": [
-      10,
-      10,
-      9,
-      10
-     ]
-    },
-    {
-     "n": 15,
-     "course": "Physics",
-     "unit": "Design: constraint",
-     "stem": "Which of these items is a constraint in the same design?",
-     "options": [
-      "Peak force on the phone must stay under 200 N",
-      "The phone must survive a one metre drop onto tile",
-      "The case must fit inside a 2 cm shell",
-      "The case must stop the screen from cracking in drops"
-     ],
-     "answer": "C",
-     "why": "Size limits are constraints; force caps and drop survival are the performance criteria.",
-     "option_words": [
-      10,
-      10,
-      9,
-      10
-     ]
-    },
-    {
-     "n": 16,
-     "course": "Physics",
-     "unit": "Design: mechanism",
-     "stem": "How does a mitigation device reduce the force on the protected object?",
-     "options": [
-      "It shortens the time over which momentum changes",
-      "It removes the need for momentum to change",
-      "It increases the mass of the protected object",
-      "It lengthens the time over which momentum changes"
-     ],
-     "answer": "D",
-     "why": "F = Δp/Δt with a fixed Δp means more time is the only route to a smaller force.",
-     "option_words": [
-      8,
-      8,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 17,
-     "course": "Physics",
-     "unit": "Design: trade-off",
-     "stem": "A softer helmet liner lowers the peak force. What does it cost?",
-     "options": [
-      "More thickness and mass inside the helmet",
-      "A shorter impact time in the crash",
-      "A larger momentum change for the head",
-      "Less protection at high impact speeds only"
-     ],
-     "answer": "A",
-     "why": "Softer liners buy time with thickness, which is the trade-off designers have to balance.",
-     "option_words": [
-      7,
-      7,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 18,
-     "course": "Physics",
-     "unit": "Design: data",
-     "stem": "Design A gives 600 N over 0.03 s; design B gives 400 N over 0.045 s. Which is better?",
-     "options": [
-      "A, because its peak force stays higher",
-      "B, because its peak force stays lower",
-      "A, because its contact time is shorter",
-      "Neither, because their impulses differ a lot"
-     ],
-     "answer": "B",
-     "why": "Both deliver 18 N·s, so the lower peak force decides it, and that is B.",
-     "option_words": [
-      7,
-      7,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 19,
-     "course": "Physics",
-     "unit": "Design: evaluation",
-     "stem": "A prototype records 900 N against a 400 N target. What is the best next step?",
-     "options": [
-      "Reduce the crush distance and retest",
-      "Call it success because it survived",
-      "Increase the crush distance and retest",
-      "Raise the target to 900 N and stop"
-     ],
-     "answer": "C",
-     "why": "The gap is a force gap, so more stopping time is the fix, and the retest proves whether it worked.",
-     "option_words": [
-      6,
-      6,
-      6,
-      8
-     ]
-    },
-    {
-     "n": 20,
-     "course": "Physics",
-     "unit": "Design: rubric",
-     "stem": "How do you reach the top band on the collision-design target?",
-     "options": [
-      "State the impulse equation and plug in values",
-      "List the materials that the finished device uses",
-      "Describe the device with no measured values at all",
-      "Justify with data, name trade-offs, apply it"
-     ],
-     "answer": "D",
-     "why": "The rubric's top band wants data, trade-offs and a real-world application, not just a description.",
-     "option_words": [
-      8,
-      8,
-      9,
-      7
-     ]
-    },
-    {
-     "n": 21,
-     "course": "Physics",
-     "unit": "Design: real case",
-     "stem": "Why do car makers build crumple zones instead of rigid front ends?",
-     "options": [
-      "Crushing lengthens the stop and lowers the force on occupants",
-      "Crushing shortens the stop and raises the force on occupants",
-      "Rigid ends absorb the same force over the same time",
-      "Crushing removes the need for occupants to stop"
-     ],
-     "answer": "A",
-     "why": "A rigid front end stops the car almost instantly, which sends the peak force straight into the passenger cell.",
-     "option_words": [
-      10,
-      10,
-      10,
-      8
-     ]
-    },
-    {
-     "n": 22,
-     "course": "Physics",
-     "unit": "Design: conflict",
-     "stem": "A team must fit a 3 cm gap but needs 0.05 s of crush. What is the issue?",
-     "options": [
-      "The force limit is impossible to meet at any length",
-      "The available space limits how much time they can buy",
-      "Crush time does not depend on the available distance",
-      "The gap size changes the momentum change needed"
-     ],
-     "answer": "B",
-     "why": "Distance and time are linked through the impact speed, so a small gap caps the crush depth and thus the time.",
-     "option_words": [
-      10,
-      10,
-      9,
-      8
-     ]
-    },
-    {
-     "n": 23,
-     "course": "Physics",
      "unit": "Labels: units",
      "stem": "Which answer is labelled correctly?",
      "options": [
       "6 m/s",
-      "6 kg·m/s",
       "6 m/s²",
+      "6 kg·m/s",
       "6 N·s"
      ],
-     "answer": "C",
+     "answer": "B",
      "why": "Acceleration uses metres per second squared; m/s is velocity, kg·m/s momentum and N·s impulse.",
      "option_words": [
       2,
@@ -1818,17 +1638,17 @@ module.exports = {
      ]
     },
     {
-     "n": 24,
+     "n": 15,
      "course": "Physics",
      "unit": "Labels: direction",
      "stem": "A force answer reads 225 N with no direction. What is missing?",
      "options": [
       "The mass of the object",
       "The time of the impact",
-      "The unit of the force",
-      "The direction of the force"
+      "The direction of the force",
+      "The unit of the force"
      ],
-     "answer": "D",
+     "answer": "C",
      "why": "Vector answers need a direction as well as a magnitude and a unit, or the label is incomplete.",
      "option_words": [
       5,
@@ -1838,37 +1658,37 @@ module.exports = {
      ]
     },
     {
-     "n": 25,
+     "n": 16,
      "course": "Physics",
      "unit": "Labels: vector",
      "stem": "A velocity answer is given as 12 m/s with no direction. What is wrong?",
      "options": [
-      "Velocity is a vector, so direction is required",
       "Velocity should be in m/s², and not in m/s",
       "Velocity should be reported in kg·m/s only",
-      "Nothing is wrong, because velocity is a scalar"
+      "Nothing is wrong, because velocity is a scalar",
+      "Velocity is a vector, so direction is required"
      ],
-     "answer": "A",
+     "answer": "D",
      "why": "Velocity has direction by definition, so a bare number describes speed, not velocity.",
      "option_words": [
-      8,
       9,
       7,
+      8,
       8
      ]
     },
     {
-     "n": 26,
+     "n": 17,
      "course": "Physics",
      "unit": "Labels: momentum",
      "stem": "Which answer correctly reports a momentum?",
      "options": [
-      "500 N east",
       "500 kg·m/s east",
+      "500 N east",
       "500 m/s east",
       "500 kg·m/s² east"
      ],
-     "answer": "B",
+     "answer": "A",
      "why": "Momentum carries kg·m/s; newtons measure force, m/s velocity and kg·m/s² force again.",
      "option_words": [
       3,
@@ -1878,17 +1698,17 @@ module.exports = {
      ]
     },
     {
-     "n": 27,
+     "n": 18,
      "course": "Physics",
      "unit": "Labels: impulse",
      "stem": "Which unit belongs with impulse?",
      "options": [
       "the newton, written as N",
-      "the joule, written as J",
       "the newton second, in N·s",
+      "the joule, written as J",
       "the watt, written as W"
      ],
-     "answer": "C",
+     "answer": "B",
      "why": "Impulse is force times time, so the unit is the newton second, equal to kg·m/s.",
      "option_words": [
       5,
@@ -1898,37 +1718,37 @@ module.exports = {
      ]
     },
     {
-     "n": 28,
+     "n": 19,
      "course": "Physics",
      "unit": "Labels: precision",
      "stem": "A calculation gives 5.000000 mph/s. What should you write?",
      "options": [
       "5.000000 mph/s forward",
       "0.005 mph/s forward",
-      "5 mph/s squared forward",
-      "5 mph/s forward"
+      "5 mph/s forward",
+      "5 mph/s squared forward"
      ],
-     "answer": "D",
+     "answer": "C",
      "why": "Carry sensible figures and keep her units and the direction; extra decimal places add nothing to the mark.",
      "option_words": [
       3,
       3,
-      4,
-      3
+      3,
+      4
      ]
     },
     {
-     "n": 29,
+     "n": 20,
      "course": "Physics",
      "unit": "Sanity: speed",
      "stem": "Which value is plausible for a walking person's speed?",
      "options": [
-      "1.4 m/s",
       "14 m/s",
       "0.014 m/s",
-      "140 m/s"
+      "140 m/s",
+      "1.4 m/s"
      ],
-     "answer": "A",
+     "answer": "D",
      "why": "Walking is about 1.4 m/s, so any answer near 14 m/s is running speed and worth re-checking.",
      "option_words": [
       2,
@@ -1938,37 +1758,37 @@ module.exports = {
      ]
     },
     {
-     "n": 30,
+     "n": 21,
      "course": "Physics",
      "unit": "Sanity: crash force",
      "stem": "Which magnitude is plausible for a car crash average force?",
      "options": [
-      "Tens of newtons",
       "Tens of thousands of newtons",
+      "Tens of newtons",
       "A few hundred newtons",
       "A few million newtons"
      ],
-     "answer": "B",
+     "answer": "A",
      "why": "Crash forces run into the tens of thousands of newtons, so an answer of a few hundred signals a units slip.",
      "option_words": [
-      3,
       5,
+      3,
       4,
       4
      ]
     },
     {
-     "n": 31,
+     "n": 22,
      "course": "Physics",
      "unit": "Sanity: momentum",
      "stem": "Which magnitude is plausible for a walking person's momentum?",
      "options": [
       "About 1 kg·m/s",
-      "About 10,000 kg·m/s",
       "About 100 kg·m/s",
+      "About 10,000 kg·m/s",
       "About 1,000,000 kg·m/s"
      ],
-     "answer": "C",
+     "answer": "B",
      "why": "70 kg at roughly 1.4 m/s gives about 100 kg·m/s, a useful scale check on any momentum answer.",
      "option_words": [
       3,
@@ -1978,17 +1798,17 @@ module.exports = {
      ]
     },
     {
-     "n": 32,
+     "n": 23,
      "course": "Physics",
      "unit": "Energy wording",
      "stem": "Which wording shows the exam expects energy to be conserved as well as momentum?",
      "options": [
       "A perfectly inelastic collision on a frictionless track",
       "A collision where the objects stick and deform",
-      "A collision where heat and sound are produced",
-      "A perfectly elastic collision on a frictionless track"
+      "A perfectly elastic collision on a frictionless track",
+      "A collision where heat and sound are produced"
      ],
-     "answer": "D",
+     "answer": "C",
      "why": "Elastic is the only case where kinetic energy is kept alongside momentum, so that wording points to elastic.",
      "option_words": [
       8,
@@ -1998,23 +1818,203 @@ module.exports = {
      ]
     },
     {
-     "n": 33,
+     "n": 24,
      "course": "Physics",
      "unit": "Interpretation",
      "stem": "Two carts collide and the total momentum after is slightly less than before. Why?",
      "options": [
-      "Friction and measurement error acted on the system",
       "Momentum is never conserved in any real collision",
       "The carts lost mass while colliding with each other",
-      "The recorded velocities were measured in the wrong units"
+      "The recorded velocities were measured in the wrong units",
+      "Friction and measurement error acted on the system"
      ],
-     "answer": "A",
+     "answer": "D",
      "why": "Small losses come from external forces like friction and from timing error, which is the excelling explanation.",
      "option_words": [
       8,
-      8,
       9,
-      9
+      9,
+      8
+     ]
+    },
+    {
+     "n": 25,
+     "course": "Physics",
+     "unit": "Momentum table",
+     "stem": "A table lists total momentum before and after a collision. What shows conservation?",
+     "options": [
+      "The two totals match within the stated uncertainty",
+      "The individual momenta stay exactly the same",
+      "The total after is larger than the total before",
+      "The velocities stay the same before and after"
+     ],
+     "answer": "A",
+     "why": "Individual momenta change; the total is what must match, allowing for experimental uncertainty.",
+     "option_words": [
+      8,
+      7,
+      9,
+      8
+     ]
+    },
+    {
+     "n": 26,
+     "course": "Physics",
+     "unit": "Momentum graph",
+     "stem": "On a graph of momentum against time, what does the slope give?",
+     "options": [
+      "The kinetic energy of the object",
+      "The net force acting on the object",
+      "The mass of the object in kilograms",
+      "The distance the object has travelled"
+     ],
+     "answer": "B",
+     "why": "The slope is Δp/Δt, which by Newton's second law equals the net force on the object.",
+     "option_words": [
+      6,
+      7,
+      7,
+      6
+     ]
+    },
+    {
+     "n": 27,
+     "course": "Physics",
+     "unit": "Time from force",
+     "stem": "A 0.5 kg ball at 10 m/s must stop under 25 N. Minimum stopping time?",
+     "options": [
+      "0.5 s, because five divided by twenty-five",
+      "2.0 s, because five divided by twenty-five",
+      "0.2 s, because five divided by twenty-five",
+      "0.02 s, because five divided by twenty-five"
+     ],
+     "answer": "C",
+     "why": "Δp = 0.5 × 10 = 5 kg·m/s, and Δt = Δp/F = 5/25 = 0.2 s.",
+     "option_words": [
+      7,
+      7,
+      7,
+      7
+     ]
+    },
+    {
+     "n": 28,
+     "course": "Physics",
+     "unit": "Mass from impulse",
+     "stem": "A 15 N·s impulse changes an object's velocity by 3 m/s. What is its mass?",
+     "options": [
+      "45 kg, because impulse divided by velocity change",
+      "0.2 kg, because impulse divided by velocity change",
+      "12 kg, because impulse divided by velocity change",
+      "5 kg, because impulse divided by velocity change"
+     ],
+     "answer": "D",
+     "why": "m = J/Δv = 15/3 = 5 kg, which is the rearrangement of Δp = mΔv.",
+     "option_words": [
+      8,
+      8,
+      8,
+      8
+     ]
+    },
+    {
+     "n": 29,
+     "course": "Physics",
+     "unit": "Recoil calculation",
+     "stem": "A 0.5 kg toy cannon fires a 0.1 kg ball at 8 m/s. What is the recoil speed?",
+     "options": [
+      "1.6 m/s backward, because momentum must balance",
+      "0.8 m/s backward, because momentum must balance",
+      "8 m/s backward, because momentum must balance",
+      "0.4 m/s backward, because momentum must balance"
+     ],
+     "answer": "A",
+     "why": "The ball carries 0.8 kg·m/s forward, so the 0.5 kg cannon must carry 0.8 kg·m/s backward, giving 1.6 m/s.",
+     "option_words": [
+      7,
+      7,
+      7,
+      7
+     ]
+    },
+    {
+     "n": 30,
+     "course": "Physics",
+     "unit": "Equal masses bounce",
+     "stem": "A 1 kg cart at 6 m/s hits an identical cart at rest and stops dead. Second cart's speed?",
+     "options": [
+      "3 m/s, because the momentum transfers completely",
+      "6 m/s, because the momentum transfers completely",
+      "0 m/s, because the momentum transfers completely",
+      "12 m/s, because the momentum transfers completely"
+     ],
+     "answer": "B",
+     "why": "All 6 kg·m/s goes into the second 1 kg cart, so its speed is 6 m/s, an elastic exchange between equal masses.",
+     "option_words": [
+      7,
+      7,
+      7,
+      7
+     ]
+    },
+    {
+     "n": 31,
+     "course": "Physics",
+     "unit": "Inelastic same direction",
+     "stem": "A 1,500 kg car at 10 m/s hits a 1,000 kg car at 5 m/s; they stick. Final velocity?",
+     "options": [
+      "6 m/s, because twenty thousand over twenty-five hundred",
+      "7.5 m/s, because twenty thousand over twenty-five hundred",
+      "8 m/s, because twenty thousand over twenty-five hundred",
+      "10 m/s, because twenty thousand over twenty-five hundred"
+     ],
+     "answer": "C",
+     "why": "Total momentum is 15,000 + 5,000 = 20,000 kg·m/s over a combined 2,500 kg, giving 8 m/s.",
+     "option_words": [
+      8,
+      8,
+      8,
+      8
+     ]
+    },
+    {
+     "n": 32,
+     "course": "Physics",
+     "unit": "Which equation",
+     "stem": "A problem gives an object's mass and its acceleration. Which equation finds the force?",
+     "options": [
+      "F = Δp/Δt, because mass and acceleration are the knowns",
+      "J = FΔt, because mass and acceleration are the knowns",
+      "p = mv, because mass and acceleration are the knowns",
+      "F = ma, because mass and acceleration are the knowns"
+     ],
+     "answer": "D",
+     "why": "With mass and acceleration given, Newton's second law applies directly; the impulse form needs a time interval.",
+     "option_words": [
+      10,
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "n": 33,
+     "course": "Physics",
+     "unit": "Impulse then velocity",
+     "stem": "A constant 60 N acts on a 3 kg object for 0.25 s from rest. What is its final speed?",
+     "options": [
+      "5 m/s, because fifteen divided by three",
+      "15 m/s, because fifteen divided by three",
+      "0.2 m/s, because fifteen divided by three",
+      "45 m/s, because fifteen divided by three"
+     ],
+     "answer": "A",
+     "why": "Impulse is 60 × 0.25 = 15 N·s, so Δv = J/m = 15/3 = 5 m/s in the direction of the force.",
+     "option_words": [
+      7,
+      7,
+      7,
+      7
      ]
     }
    ],
