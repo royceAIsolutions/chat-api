@@ -8,7 +8,7 @@ const https = require('https');
 // job that rewrites tutor/drill/<id>.json in the static-site repo, so a fresh
 // bank ships without a Vercel deploy.
 const DRILL_BANKS = { rescue: require('./_banks/rescue'), apbio: require('./_banks/apbio'),
-                      physics: require('./_banks/physics') };
+                      physics: require('./_banks/physics'), ushist: require('./_banks/ushist') };
 const DRILL_REMOTE = 'https://royceai.com/tutor/drill/';
 const BANK_TTL_MS = 3 * 60 * 1000;  // short: post-refresh skew must self-clear fast
 const bankCache = {}; // id -> { at, bank }
@@ -675,6 +675,7 @@ ${quizFormat}`;
     : lowerNoSpace.includes('rescue') ? 'rescue'
     : (lowerNoSpace.includes('apbio') || lower.includes('ap biology') || lower.includes('ap bio')) ? 'apbio'
     : (lowerNoSpace.includes('apeng') || lower.includes('ap english') || lower.includes('ap lang')) ? 'apeng'
+    : (lowerNoSpace.includes('ushist') || lower.includes('us history')) ? 'ushist'
     : lower.includes('physics') ? 'physics'
     : lower.includes('math') ? 'math'
     : null;
