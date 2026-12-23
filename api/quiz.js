@@ -258,7 +258,8 @@ async function levelFor(studentName, clientLevel) {
     const users = await rosterList();
     if (Array.isArray(users)) {
       const rec = users.find(u => NAME_KEY(u.name) === key || NAME_KEY(u.id) === key);
-      if (rec) return { level: rec.difficulty || '', name: rec.name || studentName, source: 'roster' };
+      if (rec) return { level: rec.difficulty || '', name: rec.name || studentName, source: 'roster',
+                        plan: rec.difficultyPlan || null };
       // Roster is readable and this student is not in it: do NOT trust the caller's level —
       // that is exactly how one student's grade bleeds into another's quiz.
       return { level: '', name: studentName, source: 'roster-absent' };
@@ -664,6 +665,23 @@ ${quizFormat}`;
   if (classwork) {
     const fmtAt = system.indexOf('CRITICAL - QUIZ MODE');
     system = fmtAt > 0 ? system.slice(0, fmtAt) + classwork + '\n\n' + system.slice(fmtAt) : system + '\n\n' + classwork;
+  }
+
+  // ── DIFFICULTY FROM GRADES ────────────────────────────────────────────────
+  // The roster's difficultyPlan is written from the student's own course marks,
+  // so depth follows the grade instead of every student getting the same pitch.
+  const planEntry = who.plan && deckKey ? who.plan[deckKey] : null;
+  if (planEntry && planEntry.tier) {
+    const tierLine = {
+      stretch: `GRADE-BASED DEPTH: ${planEntry.course} mark ${planEntry.mark} → STRETCH. Ask the hardest legitimate items this course tests (AP-exam / honors depth, multi-step or synthesis). Never below course level.`,
+      standard: `GRADE-BASED DEPTH: ${planEntry.course} mark ${planEntry.mark} → STANDARD. Standard course-level items at the level of a unit test; no simplification.`,
+      support: `GRADE-BASED DEPTH: ${planEntry.course} mark ${planEntry.mark} → SUPPORT. Stay at course level (never below it) but choose the most tractable item types — no trick chains — and bias stems toward the graded lever so this student can succeed while learning.`,
+      rebuild: `GRADE-BASED DEPTH: ${planEntry.course} mark ${planEntry.mark} → REBUILD. Never drop below course level, but favour single-concept, scaffolded two-step items with clean numbers and target the graded lever; the goal is a student at this mark passing, not being tricked.`,
+    }[planEntry.tier];
+    if (tierLine) {
+      const fmtAt = system.indexOf('CRITICAL - QUIZ MODE');
+      system = fmtAt > 0 ? system.slice(0, fmtAt) + tierLine + '\n\n' + system.slice(fmtAt) : system + '\n\n' + tierLine;
+    }
   }
 
   // Authored decks bypass the model: fixed questions, keyed answers, exact score.
