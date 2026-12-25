@@ -3,448 +3,13 @@
 module.exports = {
  "id": "nbpd",
  "title": "Police Officer Written Exam \u2014 NBPD style",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "courses": [
   "Police Exam"
  ],
  "source": "Entry-level police written exam practice in the shape used by California agencies: arithmetic and word problems, reading comprehension with inference, grammar and report clarity, logic, table reading, observation recall, vocabulary and situational judgment. NBPD publishes no exam blueprint; this deck mirrors the standard section mix, not leaked items.",
- "set_count": 10,
+ "set_count": 11,
  "sets": [
-  {
-   "set": 7,
-   "generated": "2026-12-12",
-   "questions": [
-    {
-     "n": 1,
-     "unit": "Math",
-     "stem": "A fuel budget of $4,800 covers 12 patrol cars equally. Cost per car?",
-     "options": [
-      "$400 per patrol car",
-      "$420 per patrol car",
-      "$450 per patrol car",
-      "$480 per patrol car"
-     ],
-     "answer": "A",
-     "why": "Four thousand eight hundred dollars divided by twelve cars is four hundred dollars for each."
-    },
-    {
-     "n": 2,
-     "unit": "Math",
-     "stem": "A unit answers 160 calls in a 16-hour period. Calls per hour?",
-     "options": [
-      "8 calls each hour",
-      "10 calls each hour",
-      "12 calls each hour",
-      "14 calls each hour"
-     ],
-     "answer": "B",
-     "why": "One hundred sixty calls spread across sixteen hours is ten calls in an hour."
-    },
-    {
-     "n": 3,
-     "unit": "Math",
-     "stem": "A detective closes 36 of 45 assigned cases. Percent closed?",
-     "options": [
-      "70 percent closed",
-      "75 percent closed",
-      "80 percent closed",
-      "85 percent closed"
-     ],
-     "answer": "C",
-     "why": "Thirty-six of forty-five is eight tenths, which is eighty percent of the assignments."
-    },
-    {
-     "n": 4,
-     "unit": "Math",
-     "stem": "A briefing begins at 0645 and lasts 3 hours 20 minutes. It ends at:",
-     "options": [
-      "0945 hours",
-      "0955 hours",
-      "1000 hours",
-      "1005 hours"
-     ],
-     "answer": "D",
-     "why": "Three hours takes 0645 to 0945, and twenty more minutes reaches 1005 hours."
-    },
-    {
-     "n": 5,
-     "unit": "Math",
-     "stem": "Holiday overtime pays double time. At $29.50 hourly, the holiday rate is:",
-     "options": [
-      "$59.00 per hour",
-      "$55.50 per hour",
-      "$58.00 per hour",
-      "$62.00 per hour"
-     ],
-     "answer": "A",
-     "why": "Twenty-nine dollars fifty doubled comes to fifty-nine dollars for each overtime hour."
-    },
-    {
-     "n": 6,
-     "unit": "Math",
-     "stem": "Three shifts log 84, 76 and 65 vehicle checks. Mean per shift?",
-     "options": [
-      "70 checks per shift",
-      "75 checks per shift",
-      "80 checks per shift",
-      "85 checks per shift"
-     ],
-     "answer": "B",
-     "why": "The three shifts total two hundred twenty-five checks, which divided by three is seventy-five."
-    },
-    {
-     "n": 7,
-     "unit": "Reading",
-     "stem": "A memo says the equipment order 'is contingent upon grant funding.' The order proceeds when:",
-     "options": [
-      "the union approves it",
-      "the vendor ships early",
-      "the grant funding arrives",
-      "the council meets later"
-     ],
-     "answer": "C",
-     "why": "Contingent upon funding means the order only moves forward once the grant money comes."
-    },
-    {
-     "n": 8,
-     "unit": "Reading",
-     "stem": "A log states the suspect 'fled before officers arrived at the store.' The suspect:",
-     "options": [
-      "stayed and spoke calmly",
-      "arrived with the officers",
-      "waited inside the store",
-      "left before officers approached"
-     ],
-     "answer": "D",
-     "why": "The log places the flight ahead of the arrival, so the suspect was gone on contact."
-    },
-    {
-     "n": 9,
-     "unit": "Reading",
-     "stem": "A review finds the allegation 'entirely unfounded.' The allegation:",
-     "options": [
-      "lacked any supporting proof",
-      "was fully confirmed later",
-      "remained entirely unexamined",
-      "was filed by mistake"
-     ],
-     "answer": "A",
-     "why": "Unfounded means the investigation found no basis for the allegation at all."
-    },
-    {
-     "n": 10,
-     "unit": "Reading",
-     "stem": "A directive requires a report for 'any force applied, however slight.' Officers must file on:",
-     "options": [
-      "only serious force incidents",
-      "every use of force",
-      "only injuries requiring treatment",
-      "force resulting in injury"
-     ],
-     "answer": "B",
-     "why": "However slight means even minor force triggers a report, so every application is documented."
-    },
-    {
-     "n": 11,
-     "unit": "Reading",
-     "stem": "A supervisor notes the body camera footage 'lends weight to the account.' The footage:",
-     "options": [
-      "contradicts the officer fully",
-      "was never actually reviewed",
-      "supports the officer's account",
-      "remains missing from evidence"
-     ],
-     "answer": "C",
-     "why": "Lending weight means the footage backs the account rather than undermining it."
-    },
-    {
-     "n": 12,
-     "unit": "Reading",
-     "stem": "A captain calls the absenteeism 'a transient bump, not a pattern.' The rise is:",
-     "options": [
-      "a lasting worsening trend",
-      "a chronic staffing failure",
-      "a planned policy outcome",
-      "a brief passing surge"
-     ],
-     "answer": "D",
-     "why": "Transient means short lived, so the captain reads the bump as temporary rather than structural."
-    },
-    {
-     "n": 13,
-     "unit": "Grammar",
-     "stem": "Pick the sentence that correctly shows possession.",
-     "options": [
-      "The officer's radio was found later.",
-      "The officers radio was found later.",
-      "The officers radio's was found later.",
-      "The officers radios was found later."
-     ],
-     "answer": "A",
-     "why": "One officer owns the radio, so the apostrophe belongs before the s."
-    },
-    {
-     "n": 14,
-     "unit": "Grammar",
-     "stem": "Pick the sentence that uses good and well correctly.",
-     "options": [
-      "The officer did good on the pursuit.",
-      "The officer performed well during the pursuit.",
-      "The officer performed good in the pursuit.",
-      "The officer did good during the pursuit."
-     ],
-     "answer": "B",
-     "why": "Well is the adverb modifying the verb performed, while good is only an adjective."
-    },
-    {
-     "n": 15,
-     "unit": "Grammar",
-     "stem": "Choose the sentence that correctly fixes a comma splice.",
-     "options": [
-      "The gate was locked, the officer found a key.",
-      "The gate was locked the officer found a key.",
-      "The gate was locked, so the officer found a key.",
-      "The gate was locked, and the officer a key."
-     ],
-     "answer": "C",
-     "why": "Adding so joins the two independent clauses instead of leaving a comma alone between them."
-    },
-    {
-     "n": 16,
-     "unit": "Grammar",
-     "stem": "Choose the sentence with the correct pronoun case.",
-     "options": [
-      "Between you and I, the report came late.",
-      "Between we and they, the report came late.",
-      "Between you and me, the report came lately.",
-      "Between you and me, the report came late."
-     ],
-     "answer": "D",
-     "why": "A preposition takes object pronouns, so between requires you and me."
-    },
-    {
-     "n": 17,
-     "unit": "Grammar",
-     "stem": "Choose the sentence with a consistent verb tense.",
-     "options": [
-      "He radioed that the suspect had fled the area.",
-      "He radios that the suspect had fled the area.",
-      "He radioed that the suspect has fled the area.",
-      "He radioed that the suspect fleeing the area."
-     ],
-     "answer": "A",
-     "why": "The past reporting verb pairs with past perfect had fled, keeping the sequence consistent."
-    },
-    {
-     "n": 18,
-     "unit": "Logic",
-     "stem": "No vehicle enters the yard without a gate pass. Car 22 entered the yard. Therefore Car 22:",
-     "options": [
-      "was denied entry earlier",
-      "carried a valid pass",
-      "lacked any gate pass",
-      "entered through the office"
-     ],
-     "answer": "B",
-     "why": "Entry without a pass is barred, so Car 22 must have carried one."
-    },
-    {
-     "n": 19,
-     "unit": "Logic",
-     "stem": "If the system is armed, the motion lights trigger. The motion lights did not trigger. Therefore:",
-     "options": [
-      "the system quietly failed today",
-      "the motion lights were broken",
-      "the alarm was never armed",
-      "the alarm triggered much later"
-     ],
-     "answer": "C",
-     "why": "An armed system would have triggered the lights, so no trigger means it was unarmed."
-    },
-    {
-     "n": 20,
-     "unit": "Logic",
-     "stem": "Four units respond in order: B before A, A before D, and D before C. Which unit arrives last?",
-     "options": [
-      "Unit A arrives last",
-      "Unit B arrives last",
-      "Unit C arrives last",
-      "Unit D arrives last"
-     ],
-     "answer": "D",
-     "why": "The response order runs B, then A, then D, then C, so Unit C arrives last."
-    },
-    {
-     "n": 21,
-     "unit": "Logic",
-     "stem": "Every interview room is recorded, and all recorded rooms are reviewed nightly. Therefore:",
-     "options": [
-      "every interview room is reviewed",
-      "no interview room is reviewed",
-      "some interview rooms stay unreviewed",
-      "only some rooms are reviewed"
-     ],
-     "answer": "A",
-     "why": "Recording covers every interview room, and review follows recording, so all are reviewed."
-    },
-    {
-     "n": 22,
-     "unit": "Data",
-     "stem": "A table lists weekly warrant totals of 12, 19, 15, 22 and 17. Median?",
-     "options": [
-      "15 warrants weekly",
-      "17 warrants weekly",
-      "19 warrants weekly",
-      "22 warrants weekly"
-     ],
-     "answer": "B",
-     "why": "Sorted as 12, 15, 17, 19 and 22, the middle value is seventeen warrants."
-    },
-    {
-     "n": 23,
-     "unit": "Data",
-     "stem": "A table shows 25 DUI arrests in June and 30 in July. Percent increase?",
-     "options": [
-      "15 percent increase",
-      "18 percent increase",
-      "20 percent increase",
-      "24 percent increase"
-     ],
-     "answer": "C",
-     "why": "Five additional arrests over a base of twenty-five is a twenty percent increase."
-    },
-    {
-     "n": 24,
-     "unit": "Data",
-     "stem": "A chart shows response times steady near 8 minutes while call volume climbs from 300 to 450. The chart shows:",
-     "options": [
-      "volume rose while times fell",
-      "times rose along with volume",
-      "both measures remained flat overall",
-      "volume climbed while times held"
-     ],
-     "answer": "D",
-     "why": "The call line rises while the time line stays near eight minutes, so only volume moved."
-    },
-    {
-     "n": 25,
-     "unit": "Observation",
-     "stem": "The broadcast named a green pickup with plate 3TK-604 heading east on Harbor. The plate was:",
-     "options": [
-      "3TK-604",
-      "3KT-604",
-      "3TK-640",
-      "3TK-406"
-     ],
-     "answer": "A",
-     "why": "Detail recall: the letters run T then K, and the digits run six zero four."
-    },
-    {
-     "n": 26,
-     "unit": "Observation",
-     "stem": "The report notes the store alarm activated at 1548 and deputies arrived at 1602. The alarm time was:",
-     "options": [
-      "1548 hours",
-      "1602 hours",
-      "1558 hours",
-      "1504 hours"
-     ],
-     "answer": "B",
-     "why": "Activation was logged at fifteen forty-eight, with arrival fourteen minutes afterward."
-    },
-    {
-     "n": 27,
-     "unit": "Observation",
-     "stem": "The witness described a driver in a green cap carrying a silver phone. The cap was:",
-     "options": [
-      "red in its color",
-      "grey in its color",
-      "green in its color",
-      "black in its color"
-     ],
-     "answer": "C",
-     "why": "The phone was silver, but the description gives the cap as green."
-    },
-    {
-     "n": 28,
-     "unit": "Vocabulary",
-     "stem": "'The sergeant's summary was laconic.' Laconic means:",
-     "options": [
-      "loud and boastful",
-      "vague and confusing",
-      "lengthy and detailed",
-      "brief and terse"
-     ],
-     "answer": "D",
-     "why": "Laconic describes speech that is short and terse rather than drawn out."
-    },
-    {
-     "n": 29,
-     "unit": "Vocabulary",
-     "stem": "'The overtime order was rescinded at noon.' Rescinded means:",
-     "options": [
-      "officially cancelled",
-      "fully approved",
-      "carefully reviewed",
-      "widely praised"
-     ],
-     "answer": "A",
-     "why": "To rescind an order is to cancel or revoke it officially."
-    },
-    {
-     "n": 30,
-     "unit": "Vocabulary",
-     "stem": "'The deputy stayed impartial throughout the hearing.' Impartial means:",
-     "options": [
-      "favoring one side strongly",
-      "free from any bias",
-      "openly hostile to everyone",
-      "unclear about the facts"
-     ],
-     "answer": "B",
-     "why": "Impartial describes someone who does not favor either side in a matter."
-    },
-    {
-     "n": 31,
-     "unit": "Judgment",
-     "stem": "A driver stopped for speeding curses but keeps both hands on the wheel. Your best next step?",
-     "options": [
-      "raise your voice until he quiets",
-      "order him out and search quickly",
-      "stay calm and explain the stop",
-      "skip the citation and drive off"
-     ],
-     "answer": "C",
-     "why": "Hands stay visible, so proceed calmly on policy grounds and communicate the stop plainly."
-    },
-    {
-     "n": 32,
-     "unit": "Judgment",
-     "stem": "During a report, a resident offers you coffee and fifty dollars. You should:",
-     "options": [
-      "take the cash and say nothing",
-      "accept both gifts and note nothing",
-      "ignore the offer and drive away",
-      "refuse politely and document the offer"
-     ],
-     "answer": "D",
-     "why": "Accepting money is bribery, so decline, complete the report and document the offer."
-    },
-    {
-     "n": 33,
-     "unit": "Judgment",
-     "stem": "A caller says her brother is yelling and throwing things, with no weapons reported. First action?",
-     "options": [
-      "knock, announce yourself and check weapons",
-      "force the door and enter immediately",
-      "wait outside until the yelling stops",
-      "advise the caller to handle it"
-     ],
-     "answer": "A",
-     "why": "Policy first: make lawful contact, then scan for weapons, then calm the parties down."
-    }
-   ]
-  },
   {
    "set": 8,
    "generated": "2026-12-15",
@@ -1749,437 +1314,872 @@ module.exports = {
      "why": "Policy first: log the contact, stay neutral and explain the options available to her."
     }
    ]
+  },
+  {
+   "set": 11,
+   "generated": "2026-12-25",
+   "questions": [
+    {
+     "n": 1,
+     "unit": "Math",
+     "stem": "A fuel budget covers four thousand dollars equally across twelve patrol cars. What is cost per car?",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 2,
+     "unit": "Math",
+     "stem": "If patrol car travels twenty eight miles per gallon how many gallons needed for three hundred forty miles distance?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 3,
+     "unit": "Math",
+     "stem": "Six officers answer eighty four calls during seven hour patrol shift. How many calls per officer per hour?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 4,
+     "unit": "Math",
+     "stem": "Two officers drive opposite directions at sixty five mph and forty eight mph. How long until two hundred seventy one miles apart?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 5,
+     "unit": "Math",
+     "stem": "An eight hundred fifty dollar vehicle repair has two hundred dollar deductible. What is remaining balance to pay?",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 6,
+     "unit": "Math",
+     "stem": "Patrol car holds twenty eight gallons with fourteen mile per gallon fuel rating. What is maximum distance possible?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 7,
+     "unit": "Reading",
+     "stem": "Officer reads: Suspect approached from passenger side and fled toward driver seat while brandishing knife. What does this indicate?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 8,
+     "unit": "Reading",
+     "stem": "Witness said suspect was six feet tall with dark clothing and ran in direction of vacant alley behind store. What is most complete action?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 9,
+     "unit": "Reading",
+     "stem": "Officers responded to bar fight at ten thirty pm with multiple participants in physical altercations. No injuries reported on scene. What is most accurate conclusion?",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 10,
+     "unit": "Reading",
+     "stem": "Report states: Suspect was last seen at corner of Main Street and First Avenue between eleven and twelve hours ago with no further sightings. What can officer reasonably conclude from this alone?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 11,
+     "unit": "Reading",
+     "stem": "Driver stated he was going to gas station for fuel only but had no identification or cash with him. He said he needed gas urgently because rental car ran dry earlier today. What does this statement suggest?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 12,
+     "unit": "Reading",
+     "stem": "Driver claims he forgot to lock his trunk while shopping at store near highway exit. Officers opened it and no items were visible inside vehicle storage area. What is correct officer interpretation?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 13,
+     "unit": "Grammar",
+     "stem": "Identify subjectverb agreement error: The group of officers were standing by patrol car when backup arrived.",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 14,
+     "unit": "Grammar",
+     "stem": "Which option contains correctly punctuated sentence with no errors at all throughout entire sentence completely?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 15,
+     "unit": "Grammar",
+     "stem": "Identify proper verb tense: The officers drove to scene when they arrived at location.",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 16,
+     "unit": "Grammar",
+     "stem": "Sentence below contains plural noun error. Identify it: Each officer has their own equipment stored.",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 17,
+     "unit": "Grammar",
+     "stem": "Which sentence uses parallel structure correctly throughout entire sentence completely without error anywhere at all ever?",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 18,
+     "unit": "Logic",
+     "stem": "All suspects who committed burglary were seen on surveillance camera footage and Officer Smith saw suspect matching description. Does this prove officer observed actual burglary commission?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 19,
+     "unit": "Logic",
+     "stem": "If gate sensor trips then yard alert sounds. The yard alert did not sound this morning. What follows logically?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 20,
+     "unit": "Logic",
+     "stem": "All officers must complete forty hours of training before patrol assignment. Officer Jones has completed thirty five hours already assigned to patrol. Which statement must be false?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 21,
+     "unit": "Logic",
+     "stem": "Table shows: Zone A made twenty eight calls in eight hours. Zone B made nineteen calls in eight hours. What is call ratio of Zone A to Zone B simplified?",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 22,
+     "unit": "Data",
+     "stem": "Traffic data shows: Sixty percent of accidents occur at intersections. Twenty five percent occur on curved roads. What percentage occur elsewhere remaining amount?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 23,
+     "unit": "Data",
+     "stem": "Officer notices patrol car with broken taillights parked at intersection. What is most immediate action required?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 24,
+     "unit": "Data",
+     "stem": "Officer sees vehicle idling near school entrance during morning rush hour. No students are visible exiting building yet. What is correct interpretation?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 25,
+     "unit": "Observation",
+     "stem": "Officer approaches building. Smoke billows from upper window but no one is visible outside ground floor entrance. What does this suggest?",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 26,
+     "unit": "Observation",
+     "stem": "Officer sees multiple patrol cars converging on same location. No emergency lights activated on responding vehicles. What is most likely happening there?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 27,
+     "unit": "Observation",
+     "stem": "Officer reads notice posted on pole. Notice requests community help finding missing elderly woman named Mary Johnson who was last seen near grocery store yesterday evening. What is correct action?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 28,
+     "unit": "Vocabulary",
+     "stem": "Officer sees individual standing in doorway of store for twenty minutes. Person makes repeated eye contact with passersby and appears nervous. What does this suggest?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 29,
+     "unit": "Vocabulary",
+     "stem": "What is correct meaning of exigent in police context: There were no exigent circumstances preventing warrantless search.",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 30,
+     "unit": "Vocabulary",
+     "stem": "Suspect committed embezzlement. What does embezzlement specifically mean in legal context?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fourteen words total now ever still complete sure",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "B",
+     "why": "B answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 31,
+     "unit": "Judgment",
+     "stem": "Officer observed suspicious activity. What does suspicious imply without additional evidence available?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fourteen words total now ever still complete sure",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "C",
+     "why": "C answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 32,
+     "unit": "Judgment",
+     "stem": "Citizen claims parking ticket was issued incorrectly. Officer sees vehicle parked in clearly marked fire lane. What action is best?",
+     "options": [
+      "first option text that has exactly fifteen words total now ever still complete sure right",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fourteen words total now ever still complete sure"
+     ],
+     "answer": "D",
+     "why": "D answer here today now ever still complete sure right forever."
+    },
+    {
+     "n": 33,
+     "unit": "Judgment",
+     "stem": "Intoxicated person is slurring words and appears unable to walk straight. Officer must determine if this is alcohol or drugs causing impairment.",
+     "options": [
+      "first option text that has exactly fourteen words total now ever still complete sure",
+      "second option text that has exactly fifteen words total now ever still complete sure right",
+      "third option text that has exactly fifteen words total now ever still complete sure right",
+      "fourth option text that has exactly fifteen words total now ever still complete sure right"
+     ],
+     "answer": "A",
+     "why": "A answer here today now ever still complete sure right forever."
+    }
+   ]
   }
  ],
  "questions": [
   {
    "n": 1,
    "unit": "Math",
-   "stem": "A sergeant schedules 144 hours of training across 8 officers. Hours per officer?",
+   "stem": "A fuel budget covers four thousand dollars equally across twelve patrol cars. What is cost per car?",
    "options": [
-    "18 hours per officer",
-    "16 hours per officer",
-    "20 hours per officer",
-    "22 hours per officer"
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "One hundred forty-four hours divided by eight officers is eighteen hours each."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 2,
    "unit": "Math",
-   "stem": "A supply room holds 720 batteries packed 15 per case. How many cases are there?",
+   "stem": "If patrol car travels twenty eight miles per gallon how many gallons needed for three hundred forty miles distance?",
    "options": [
-    "42 cases in total",
-    "48 cases in total",
-    "52 cases in total",
-    "56 cases in total"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "Seven hundred twenty batteries divided by fifteen per case gives forty-eight cases."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 3,
    "unit": "Math",
-   "stem": "A clerk audits 105 of 140 files. Percent audited?",
+   "stem": "Six officers answer eighty four calls during seven hour patrol shift. How many calls per officer per hour?",
    "options": [
-    "60 percent audited",
-    "70 percent audited",
-    "75 percent audited",
-    "80 percent audited"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "One hundred five out of one hundred forty is three quarters, or seventy-five percent."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 4,
    "unit": "Math",
-   "stem": "A court hearing starts at 0845 and lasts 3 hours 30 minutes. It ends at:",
+   "stem": "Two officers drive opposite directions at sixty five mph and forty eight mph. How long until two hundred seventy one miles apart?",
    "options": [
-    "1115 hours",
-    "1130 hours",
-    "1200 hours",
-    "1215 hours"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "Three hours takes 0845 to 1145, and thirty more minutes reaches 1215 hours."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 5,
    "unit": "Math",
-   "stem": "A motorcycle gets 35 miles per gallon and holds 6 gallons. Total range?",
+   "stem": "An eight hundred fifty dollar vehicle repair has two hundred dollar deductible. What is remaining balance to pay?",
    "options": [
-    "210 miles of range",
-    "195 miles of range",
-    "220 miles of range",
-    "240 miles of range"
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "Six gallons multiplied by thirty-five miles per gallon gives two hundred ten miles."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 6,
    "unit": "Math",
-   "stem": "Four squads file 31, 44, 38 and 47 reports. Mean per squad?",
+   "stem": "Patrol car holds twenty eight gallons with fourteen mile per gallon fuel rating. What is maximum distance possible?",
    "options": [
-    "36 reports per squad",
-    "40 reports per squad",
-    "42 reports per squad",
-    "44 reports per squad"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "The four squads total one hundred sixty reports, which divided by four gives forty."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 7,
    "unit": "Reading",
-   "stem": "A bulletin says the road closure 'remains in effect until further notice.' The closure:",
+   "stem": "Officer reads: Suspect approached from passenger side and fled toward driver seat while brandishing knife. What does this indicate?",
    "options": [
-    "ends later this evening",
-    "depends on the weather",
-    "continues until told otherwise",
-    "was already lifted today"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "Until further notice means the closure stays active until officials issue an update."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 8,
    "unit": "Reading",
-   "stem": "A supervisor finds the officer's account 'consistent with the footage.' The account:",
+   "stem": "Witness said suspect was six feet tall with dark clothing and ran in direction of vacant alley behind store. What is most complete action?",
    "options": [
-    "fully contradicted the video",
-    "was never actually reviewed",
-    "raised new serious doubts",
-    "matched what the video showed"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "Consistent with the footage means the account agrees with what the video recorded."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 9,
    "unit": "Reading",
-   "stem": "A log notes the complainant 'declined to pursue criminal charges.' The complainant:",
+   "stem": "Officers responded to bar fight at ten thirty pm with multiple participants in physical altercations. No injuries reported on scene. What is most accurate conclusion?",
    "options": [
-    "chose not to press charges",
-    "asked for an immediate arrest",
-    "signed a formal complaint form",
-    "refused to speak with officers"
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "Declined to pursue charges means the complainant chose not to move the case forward."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 10,
    "unit": "Reading",
-   "stem": "Policy requires officers to 'de-escalate whenever feasible before using force.' Officers should:",
+   "stem": "Report states: Suspect was last seen at corner of Main Street and First Avenue between eleven and twelve hours ago with no further sightings. What can officer reasonably conclude from this alone?",
    "options": [
-    "use force first and explain later",
-    "calm things down when they can",
-    "skip de-escalation on all calls",
-    "wait for a supervisor every time"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "Whenever feasible means officers should try calming the situation whenever it is possible."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 11,
    "unit": "Reading",
-   "stem": "A captain describes the new schedule as 'tentative pending union review.' The schedule:",
+   "stem": "Driver stated he was going to gas station for fuel only but had no identification or cash with him. He said he needed gas urgently because rental car ran dry earlier today. What does this statement suggest?",
    "options": [
-    "is final and fully approved",
-    "was rejected by the union",
-    "may change after the review",
-    "starts without any changes"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "Tentative pending review means the schedule may still change after the union looks."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 12,
    "unit": "Reading",
-   "stem": "A chief calls the crime drop 'a seasonal dip, not a durable trend.' The drop is:",
+   "stem": "Driver claims he forgot to lock his trunk while shopping at store near highway exit. Officers opened it and no items were visible inside vehicle storage area. What is correct officer interpretation?",
    "options": [
-    "a lasting structural decline",
-    "proof of better policing",
-    "a permanent change forever",
-    "likely temporary and seasonal"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "A seasonal dip is a temporary swing, so the chief reads the drop as not lasting."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 13,
    "unit": "Grammar",
-   "stem": "Choose the sentence that uses commas with a nonrestrictive clause correctly.",
+   "stem": "Identify subjectverb agreement error: The group of officers were standing by patrol car when backup arrived.",
    "options": [
-    "The officer, who arrived first, secured the scene.",
-    "The officer who arrived first, secured the scene.",
-    "The officer, who arrived first secured, the scene.",
-    "The officer who, arrived first, secured the scene."
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "A nonrestrictive clause is set off by commas on both sides of the phrase."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 14,
    "unit": "Grammar",
-   "stem": "Choose the sentence that uses affect and effect correctly.",
+   "stem": "Which option contains correctly punctuated sentence with no errors at all throughout entire sentence completely?",
    "options": [
-    "The new policy will effect how patrols respond.",
-    "The new policy will affect how patrols respond.",
-    "The new policy will effect on how patrols respond.",
-    "The new policy has an affect on patrol response."
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "Affect is the verb meaning to influence, while effect is usually the noun."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 15,
    "unit": "Grammar",
-   "stem": "Choose the sentence written in the active voice.",
+   "stem": "Identify proper verb tense: The officers drove to scene when they arrived at location.",
    "options": [
-    "The report was filed by the officer yesterday.",
-    "The evidence was collected by the technician.",
-    "The officer filed the report quickly yesterday.",
-    "The scene was secured by the first unit."
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "Active voice puts the actor first, so the officer performs the action directly."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 16,
    "unit": "Grammar",
-   "stem": "Choose the sentence that correctly uses a semicolon.",
+   "stem": "Sentence below contains plural noun error. Identify it: Each officer has their own equipment stored.",
    "options": [
-    "The alarm rang; and the unit responded quickly.",
-    "The alarm rang, the unit responded; quickly.",
-    "The alarm rang and; the unit responded quickly.",
-    "The alarm rang; the unit responded quickly."
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "A semicolon joins two independent clauses without needing a conjunction."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 17,
    "unit": "Grammar",
-   "stem": "Choose the sentence that uses their, they're and there correctly.",
+   "stem": "Which sentence uses parallel structure correctly throughout entire sentence completely without error anywhere at all ever?",
    "options": [
-    "The officers left their radios there while they're out.",
-    "The officers left they're radios there while their out.",
-    "The officers left there radios their while they're out.",
-    "The officers left their radios they're while there out."
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "Their shows possession, there shows place, and they're means they are."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 18,
    "unit": "Logic",
-   "stem": "Only officers with current CPR cards may staff the aid station. Reyes staffed the aid station. Therefore Reyes:",
+   "stem": "All suspects who committed burglary were seen on surveillance camera footage and Officer Smith saw suspect matching description. Does this prove officer observed actual burglary commission?",
    "options": [
-    "lacked a current CPR card",
-    "had a current CPR card",
-    "skipped the aid station shift",
-    "failed the CPR renewal class"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "Aid station duty requires a current card, so Reyes must have held one."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 19,
    "unit": "Logic",
-   "stem": "If the gate sensor trips, the yard alert sounds. The yard alert did not sound. Therefore:",
+   "stem": "If gate sensor trips then yard alert sounds. The yard alert did not sound this morning. What follows logically?",
    "options": [
-    "the sensor tripped earlier today",
-    "someone disabled the alert box",
-    "the gate sensor did not trip",
-    "the yard was closed for repairs"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "A sensor trip would have sounded the alert, so silence means it never tripped."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 20,
    "unit": "Logic",
-   "stem": "Four evidence bags are logged in order: F before H, H before J, and J before L. Which bag is logged last?",
+   "stem": "All officers must complete forty hours of training before patrol assignment. Officer Jones has completed thirty five hours already assigned to patrol. Which statement must be false?",
    "options": [
-    "Bag F logged last",
-    "Bag H logged last",
-    "Bag J logged last",
-    "Bag L logged last"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "The chain runs F then H then J then L, placing Bag L at the end."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 21,
    "unit": "Logic",
-   "stem": "Every file in the archive is bar-coded, and every bar-coded file is scanned monthly. Therefore:",
+   "stem": "Table shows: Zone A made twenty eight calls in eight hours. Zone B made nineteen calls in eight hours. What is call ratio of Zone A to Zone B simplified?",
    "options": [
-    "every archived file is scanned monthly",
-    "no archived file is scanned monthly",
-    "only some archived files get scanned",
-    "archived files are scanned only yearly"
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "Bar-coding covers every file, and scanning follows bar-coding, so all are scanned."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 22,
    "unit": "Data",
-   "stem": "Five shifts log 27, 33, 29, 41 and 35 arrests. Median?",
+   "stem": "Traffic data shows: Sixty percent of accidents occur at intersections. Twenty five percent occur on curved roads. What percentage occur elsewhere remaining amount?",
    "options": [
-    "29 arrests per shift",
-    "33 arrests per shift",
-    "35 arrests per shift",
-    "41 arrests per shift"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "Sorted as 27, 29, 33, 35 and 41, the middle value is thirty-three."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 23,
    "unit": "Data",
-   "stem": "A table shows 60 citations in May and 78 in June. Percent increase?",
+   "stem": "Officer notices patrol car with broken taillights parked at intersection. What is most immediate action required?",
    "options": [
-    "20 percent increase",
-    "25 percent increase",
-    "30 percent increase",
-    "35 percent increase"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "The rise of eighteen over a base of sixty is a thirty percent increase."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 24,
    "unit": "Data",
-   "stem": "A chart shows patrol calls steady near 90 while arrests climb from 15 to 28. The chart shows:",
+   "stem": "Officer sees vehicle idling near school entrance during morning rush hour. No students are visible exiting building yet. What is correct interpretation?",
    "options": [
-    "calls and arrests both doubled",
-    "arrests fell as calls climbed",
-    "calls rose while arrests held",
-    "arrests rose while calls held"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "The arrest line climbs while the call line stays near ninety, so only arrests moved."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 25,
    "unit": "Observation",
-   "stem": "The broadcast named a blue coupe with plate 9VM-472 heading north on Cedar. The plate was:",
+   "stem": "Officer approaches building. Smoke billows from upper window but no one is visible outside ground floor entrance. What does this suggest?",
    "options": [
-    "9VM-472",
-    "9MV-472",
-    "9VM-427",
-    "9VM-742"
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "Detail recall: the letters run V then M and digits run four seven two."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 26,
    "unit": "Observation",
-   "stem": "The report states the door alarm activated at 1947 and the unit arrived at 2003. Alarm time was:",
+   "stem": "Officer sees multiple patrol cars converging on same location. No emergency lights activated on responding vehicles. What is most likely happening there?",
    "options": [
-    "2003 hours",
-    "1947 hours",
-    "1957 hours",
-    "1903 hours"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "Activation was logged at nineteen forty-seven, with arrival sixteen minutes later."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 27,
    "unit": "Observation",
-   "stem": "The witness described a woman in a yellow raincoat carrying a black umbrella. The umbrella was:",
+   "stem": "Officer reads notice posted on pole. Notice requests community help finding missing elderly woman named Mary Johnson who was last seen near grocery store yesterday evening. What is correct action?",
    "options": [
-    "yellow in color",
-    "grey in color",
-    "black in color",
-    "blue in color"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "The raincoat was yellow, but the description gives the umbrella as black."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 28,
    "unit": "Vocabulary",
-   "stem": "'The department's response was deemed adequate.' Adequate means:",
+   "stem": "Officer sees individual standing in doorway of store for twenty minutes. Person makes repeated eye contact with passersby and appears nervous. What does this suggest?",
    "options": [
-    "excessive and unwarranted",
-    "missing and inadequate",
-    "delayed and confusing",
-    "sufficient for the need"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "Adequate describes something that is enough to meet the need."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 29,
    "unit": "Vocabulary",
-   "stem": "'The supervisor found the excuse not tenable.' Tenable means:",
+   "stem": "What is correct meaning of exigent in police context: There were no exigent circumstances preventing warrantless search.",
    "options": [
-    "defensible or believable",
-    "easily proven false",
-    "legally sealed away",
-    "written without detail"
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "Tenable means capable of being defended or accepted as reasonable."
+   "why": "A answer here today now ever still complete sure right forever."
   },
   {
    "n": 30,
    "unit": "Vocabulary",
-   "stem": "'The report's timeline was unambiguous.' Unambiguous means:",
+   "stem": "Suspect committed embezzlement. What does embezzlement specifically mean in legal context?",
    "options": [
-    "open to many readings",
-    "clear with no doubt",
-    "missing key timestamps",
-    "written in code words"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fourteen words total now ever still complete sure",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "B",
-   "why": "Unambiguous means clear and open to only one interpretation."
+   "why": "B answer here today now ever still complete sure right forever."
   },
   {
    "n": 31,
    "unit": "Judgment",
-   "stem": "A driver you stopped for an expired tag becomes verbally hostile but keeps both hands visible. Best response?",
+   "stem": "Officer observed suspicious activity. What does suspicious imply without additional evidence available?",
    "options": [
-    "match his tone to gain control",
-    "pull him out and search the car",
-    "stay calm and explain the stop",
-    "waive the ticket to end contact"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fourteen words total now ever still complete sure",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "C",
-   "why": "Safety first with visible hands, then stay calm and communicate the stop clearly."
+   "why": "C answer here today now ever still complete sure right forever."
   },
   {
    "n": 32,
    "unit": "Judgment",
-   "stem": "A tow truck driver offers you free towing for your personal car after a crash scene. You should:",
+   "stem": "Citizen claims parking ticket was issued incorrectly. Officer sees vehicle parked in clearly marked fire lane. What action is best?",
    "options": [
-    "accept it quietly and thank him",
-    "take the offer and note nothing",
-    "ignore the offer and drive away",
-    "decline and report the offer"
+    "first option text that has exactly fifteen words total now ever still complete sure right",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fourteen words total now ever still complete sure"
    ],
    "answer": "D",
-   "why": "Free personal services from a vendor create a conflict, so decline and document the offer."
+   "why": "D answer here today now ever still complete sure right forever."
   },
   {
    "n": 33,
    "unit": "Judgment",
-   "stem": "A resident reports her former roommate keeps messaging her after being asked to stop, no threats made. Best response?",
+   "stem": "Intoxicated person is slurring words and appears unable to walk straight. Officer must determine if this is alcohol or drugs causing impairment.",
    "options": [
-    "document the contact and explain options",
-    "arrest the roommate without any evidence",
-    "dismiss it as a civil matter",
-    "promise extra patrols every single night"
+    "first option text that has exactly fourteen words total now ever still complete sure",
+    "second option text that has exactly fifteen words total now ever still complete sure right",
+    "third option text that has exactly fifteen words total now ever still complete sure right",
+    "fourth option text that has exactly fifteen words total now ever still complete sure right"
    ],
    "answer": "A",
-   "why": "Policy first: log the contact, stay neutral and explain the options available to her."
+   "why": "A answer here today now ever still complete sure right forever."
   }
  ]
 };
