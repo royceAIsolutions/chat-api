@@ -9,7 +9,9 @@ const https = require('https');
 // bank ships without a Vercel deploy.
 const DRILL_BANKS = { rescue: require('./_banks/rescue'), apbio: require('./_banks/apbio'),
                       physics: require('./_banks/physics'), ushist: require('./_banks/ushist'),
-                      enzymes: require('./_banks/enzymes') };
+                      enzymes: require('./_banks/enzymes'), bio31: require('./_banks/bio31'),
+                      bio33: require('./_banks/bio33'), bio34: require('./_banks/bio34'),
+                      bio35: require('./_banks/bio35') };
 const DRILL_REMOTE = 'https://royceai.com/tutor/drill/';
 const BANK_TTL_MS = 3 * 60 * 1000;  // short: post-refresh skew must self-clear fast
 const bankCache = {}; // id -> { at, bank }
@@ -657,6 +659,10 @@ ${quizFormat}`;
   // Which deck did we actually route to? Classwork is keyed per deck.
   const deckKey = (lowerNoSpace.includes('nbpd') || lower.includes('police')) ? 'nbpd'
     : lower.includes('enzyme') ? 'enzymes'
+    : lowerNoSpace.includes('bio31') ? 'bio31'
+    : lowerNoSpace.includes('bio33') ? 'bio33'
+    : lowerNoSpace.includes('bio34') ? 'bio34'
+    : lowerNoSpace.includes('bio35') ? 'bio35'
     : lower.includes('rescue') ? 'rescue'
     : (lowerNoSpace.includes('apeng') || lower.includes('ap english') || lower.includes('ap lang')) ? 'apeng'
     : (lowerNoSpace.includes('apbio') || lower.includes('ap biology') || lower.includes('ap bio')) ? 'apbio'
@@ -694,6 +700,10 @@ ${quizFormat}`;
   // falls back to the model prompt plus his coursework line.
   const bankKey = (lowerNoSpace.includes('nbpd') || lower.includes('police')) ? 'nbpd'
     : lower.includes('enzyme') ? 'enzymes'
+    : lowerNoSpace.includes('bio31') ? 'bio31'
+    : lowerNoSpace.includes('bio33') ? 'bio33'
+    : lowerNoSpace.includes('bio34') ? 'bio34'
+    : lowerNoSpace.includes('bio35') ? 'bio35'
     : lowerNoSpace.includes('rescue') ? 'rescue'
     : (lowerNoSpace.includes('apbio') || lower.includes('ap biology') || lower.includes('ap bio')) ? 'apbio'
     : (lowerNoSpace.includes('apeng') || lower.includes('ap english') || lower.includes('ap lang')) ? 'apeng'
