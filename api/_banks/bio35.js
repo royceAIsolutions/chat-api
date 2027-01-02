@@ -26,12 +26,12 @@ module.exports = {
      "why": "The data show 32 of the roughly 36 ATP coming from the electron transport chain, so oxidative phosphorylation dwarfs the 2 ATP from glycolysis; the distractors misassign the largest yield to glycolysis or the Krebs cycle or reverse the comparison.",
      "n": 1,
      "options": [
+      "Glycolysis yields far more ATP than the Krebs cycle and chain combined.",
       "The electron transport chain yields far more ATP than glycolysis alone.",
       "The Krebs cycle yields far more ATP than glycolysis and chain combined.",
-      "Glycolysis yields far more ATP than the Krebs cycle and chain combined.",
       "The transport chain and glycolysis together yield less than Krebs alone."
      ],
-     "answer": "A"
+     "answer": "B"
     },
     {
      "course": "AP Biology",
@@ -46,12 +46,12 @@ module.exports = {
      "why": "CO2 release appears only with the matrix fraction, matching the Krebs cycle's location inside the inner membrane; the distractors place glycolysis or the chain in the matrix, put the chain in the cytosol, or put the Krebs cycle in the intermembrane space.",
      "n": 2,
      "options": [
-      "The electron transport chain reactions occur in the cytosol.",
-      "Krebs cycle reactions occur in the mitochondrial matrix.",
+      "Glycolysis reactions take place inside the cell's mitochondrial matrix.",
       "The Krebs cycle reactions occur in the intermembrane space.",
-      "Glycolysis reactions take place inside the cell's mitochondrial matrix."
+      "Krebs cycle reactions occur in the mitochondrial matrix.",
+      "The electron transport chain reactions occur in the cytosol."
      ],
-     "answer": "B"
+     "answer": "C"
     },
     {
      "course": "AP Biology",
@@ -66,12 +66,12 @@ module.exports = {
      "why": "No oxygen plus ethanol and only 2 ATP per glucose is the signature of fermentation, which lets glycolysis continue without oxygen; the distractors wrongly keep the Krebs cycle or chain running anaerobically or inflate the fermentation yield.",
      "n": 3,
      "options": [
-      "Without oxygen, cells keep the electron transport chain running.",
       "Without oxygen, cells run the Krebs cycle to make ATP.",
-      "Without oxygen, cells rely only on glycolysis and fermentation.",
-      "Without oxygen, fermentation raises the yield to thirty ATP."
+      "Without oxygen, fermentation raises the yield to thirty ATP.",
+      "Without oxygen, cells keep the electron transport chain running.",
+      "Without oxygen, cells rely only on glycolysis and fermentation."
      ],
-     "answer": "C"
+     "answer": "D"
     },
     {
      "course": "AP Biology",
@@ -86,12 +86,12 @@ module.exports = {
      "why": "The pH drop means protons piled up in the intermembrane space because they cannot re-enter through blocked ATP synthase; the matrix distractor reverses the gradient, while oxygen and electrons are not the gradient's stored particles.",
      "n": 4,
      "options": [
-      "Blocking ATP synthase traps all electrons in the intermembrane space, halting ATP production.",
-      "Blocking ATP synthase traps all oxygen in the matrix, halting ATP production.",
       "Blocking ATP synthase always traps protons in the matrix, halting ATP production.",
-      "Blocking ATP synthase traps protons in the intermembrane space, halting ATP production."
+      "Blocking ATP synthase traps protons in the intermembrane space, halting ATP production.",
+      "Blocking ATP synthase traps all oxygen in the matrix, halting ATP production.",
+      "Blocking ATP synthase traps all electrons in the intermembrane space, halting ATP production."
      ],
-     "answer": "D"
+     "answer": "B"
     },
     {
      "course": "AP Biology",
@@ -107,9 +107,9 @@ module.exports = {
      "n": 5,
      "options": [
       "Aerobic prokaryotes carry out oxidative phosphorylation on their plasma membrane.",
-      "Aerobic prokaryotes run the Krebs cycle on the plasma membrane.",
+      "Aerobic prokaryotes lack electron transport chains and rely only on fermentation.",
       "Eukaryotes carry out oxidative phosphorylation on their own plasma membrane.",
-      "Aerobic prokaryotes lack electron transport chains and rely only on fermentation."
+      "Aerobic prokaryotes run the Krebs cycle on the plasma membrane."
      ],
      "answer": "A"
     },
@@ -126,10 +126,10 @@ module.exports = {
      "why": "Labeled O2 ending up in water shows oxygen is the terminal electron acceptor that combines with spent electrons and H+; the distractors make oxygen an electron donor, send the label into CO2 and ATP, or cast NADH as the acceptor.",
      "n": 6,
      "options": [
-      "Oxygen donates the electrons that start the transport chain and later becomes water.",
+      "Oxygen accepts the spent electrons and is converted into carbon dioxide and ATP.",
       "Oxygen accepts the spent electrons and protons at the chain's end, forming water.",
       "NADH accepts all the spent electrons and is converted into water inside the matrix.",
-      "Oxygen accepts the spent electrons and is converted into carbon dioxide and ATP."
+      "Oxygen donates the electrons that start the transport chain and later becomes water."
      ],
      "answer": "B"
     },
@@ -148,10 +148,10 @@ module.exports = {
      "options": [
       "Fermentation without oxygen releases all the carbon dioxide exhaled from glucose.",
       "Glycolysis in the cytosol releases the carbon dioxide exhaled from glucose.",
-      "The Krebs cycle releases the carbon dioxide exhaled from the glucose.",
-      "Electron transport chain reactions release all the carbon dioxide exhaled from glucose."
+      "Electron transport chain reactions release all the carbon dioxide exhaled from glucose.",
+      "The Krebs cycle releases the carbon dioxide exhaled from the glucose."
      ],
-     "answer": "C"
+     "answer": "D"
     },
     {
      "course": "AP Biology",
@@ -166,9 +166,9 @@ module.exports = {
      "why": "The data pair more inner membrane folding with a faster ATP production rate, consistent with cristae increasing the surface area holding electron transport proteins; the distractors reverse the trend or attribute it to the matrix or outer membrane.",
      "n": 8,
      "options": [
-      "Extensive outer membrane folding supports a higher rate of ATP synthesis.",
-      "Extensive inner matrix folding supports a higher rate of ATP synthesis.",
       "Extensive inner membrane folding greatly lowers the cell's rate of ATP synthesis.",
+      "Extensive inner matrix folding supports a higher rate of ATP synthesis.",
+      "Extensive outer membrane folding supports a higher rate of ATP synthesis.",
       "Extensive inner membrane folding supports a higher rate of ATP synthesis."
      ],
      "answer": "D"
@@ -187,9 +187,9 @@ module.exports = {
      "n": 9,
      "options": [
       "With too little oxygen, muscle relies on glycolysis and lactate formation.",
-      "With too little oxygen, muscle makes thirty ATP per glucose by fermentation.",
       "With too little oxygen, muscle runs the Krebs cycle and transport chain.",
-      "With too little oxygen, muscle stops making ATP and accumulates pyruvate only."
+      "With too little oxygen, muscle stops making ATP and accumulates pyruvate only.",
+      "With too little oxygen, muscle makes thirty ATP per glucose by fermentation."
      ],
      "answer": "A"
     },
@@ -206,12 +206,12 @@ module.exports = {
      "why": "High oxygen use with heat but little ATP points to the electron transport chain dissipating its gradient as heat, a known role in endotherms; the distractors deny heat release or attribute it to glycolysis or the Krebs cycle.",
      "n": 10,
      "options": [
-      "The electron transport chain can release stored energy only as ATP in mitochondria.",
       "The electron transport chain can release stored energy as heat instead of ATP.",
+      "Glycolysis in the cytosol can release stored energy as heat instead of ATP.",
       "The Krebs cycle can also release stored energy mainly as heat instead of ATP.",
-      "Glycolysis in the cytosol can release stored energy as heat instead of ATP."
+      "The electron transport chain can release stored energy only as ATP in mitochondria."
      ],
-     "answer": "B"
+     "answer": "A"
     },
     {
      "course": "AP Biology",
@@ -227,9 +227,9 @@ module.exports = {
      "n": 11,
      "options": [
       "Oxygen alone is enough to drive ATP synthesis through the entire electron transport chain.",
-      "ATP synthase alone is enough to make ATP without any proton gradient present.",
+      "Electron carriers such as NADH and FADH2 are needed to accept oxygen's electrons.",
       "Electron carriers such as NADH and FADH2 are needed to feed the chain.",
-      "Electron carriers such as NADH and FADH2 are needed to accept oxygen's electrons."
+      "ATP synthase alone is enough to make ATP without any proton gradient present."
      ],
      "answer": "C"
     },
@@ -246,12 +246,12 @@ module.exports = {
      "why": "The video defines cellular respiration as enzyme-mediated ATP synthesis from macromolecules in all life; lacking mitochondria or O2 does not exclude it. The wrong options treat mitochondria or oxygen as universal requirements.",
      "n": 12,
      "options": [
-      "It is only possible in oxygen-rich living environments.",
-      "It is not respiration when mitochondria are absent.",
+      "It is cellular respiration in all life forms.",
       "It is a form of photosynthesis using glucose.",
-      "It is cellular respiration in all life forms."
+      "It is not respiration when mitochondria are absent.",
+      "It is only possible in oxygen-rich living environments."
      ],
-     "answer": "D"
+     "answer": "A"
     },
     {
      "course": "AP Biology",
@@ -266,12 +266,12 @@ module.exports = {
      "why": "The mitochondrion is described as a swallowed free-living aerobic prokaryote; its smooth outer membrane and folded inner membrane fit that origin. The wrong options invoke Golgi infolding, chloroplast loss, or viral enclosure, none in the account.",
      "n": 13,
      "options": [
-      "A free-living aerobic prokaryote swallowed by another cell.",
-      "A virus that entered the cell and became enclosed.",
       "A chloroplast that lost pigments and photosynthetic role.",
+      "A virus that entered the cell and became enclosed.",
+      "A free-living aerobic prokaryote swallowed by another cell.",
       "An infolding of the cell's Golgi membrane system."
      ],
-     "answer": "A"
+     "answer": "C"
     },
     {
      "course": "AP Biology",
@@ -286,12 +286,12 @@ module.exports = {
      "why": "OIL RIG says reduction is gaining an electron, so NAD+ becoming NADH is reduction. The distractors swap reduction and oxidation or electron gain and loss, the common OIL RIG reversal error.",
      "n": 14,
      "options": [
-      "NAD+ was reduced because it lost an electron.",
       "NAD+ was reduced because it gained an electron.",
-      "NAD+ was oxidized because it lost an electron.",
-      "NAD+ was oxidized because it gained an electron."
+      "NAD+ was oxidized because it gained an electron.",
+      "NAD+ was reduced because it lost an electron.",
+      "NAD+ was oxidized because it lost an electron."
      ],
-     "answer": "B"
+     "answer": "A"
     },
     {
      "course": "AP Biology",
@@ -306,12 +306,12 @@ module.exports = {
      "why": "NADH and FADH2 are reducing agents: they donate electrons to inner-membrane proteins and are oxidized. The distractors confuse them with oxidizing agents, terminal oxygen, or ATP synthase.",
      "n": 15,
      "options": [
+      "They accept terminal electrons and combine with oxygen gas.",
       "They phosphorylate ADP directly by using their stored electrons.",
       "They accept electrons as oxidizing agents and become reduced.",
-      "They donate electrons as reducing agents and become oxidized.",
-      "They accept terminal electrons and combine with oxygen gas."
+      "They donate electrons as reducing agents and become oxidized."
      ],
-     "answer": "C"
+     "answer": "D"
     },
     {
      "course": "AP Biology",
@@ -326,12 +326,12 @@ module.exports = {
      "why": "The video states NADH and FADH2 are made mainly by glycolysis and the Krebs cycle; the ETC consumes them. ATP synthase and oxidative phosphorylation use the carriers rather than produce them, and fermentation is not their main source.",
      "n": 16,
      "options": [
-      "Krebs cycle and ATP synthase.",
-      "Oxidative phosphorylation and the fermentation pathway.",
       "Glycolysis and the fermentation pathway.",
-      "Glycolysis and the Krebs cycle."
+      "Glycolysis and the Krebs cycle.",
+      "Oxidative phosphorylation and the fermentation pathway.",
+      "Krebs cycle and ATP synthase."
      ],
-     "answer": "D"
+     "answer": "B"
     },
     {
      "course": "AP Biology",
@@ -346,12 +346,12 @@ module.exports = {
      "why": "Glycolysis is the cytosol phase and needs no oxygen, yielding 2 pyruvate, 2 ATP, and 2 NADH per glucose. The wrong options name mitochondrial phases that would be blocked when mitochondria are poisoned.",
      "n": 17,
      "options": [
-      "Glycolysis, which occurs outside the mitochondrion.",
-      "Oxidative phosphorylation, occurring in the matrix.",
       "Electron transport chain, on inner membrane.",
-      "Krebs cycle, occurring in the matrix."
+      "Oxidative phosphorylation, occurring in the matrix.",
+      "Krebs cycle, occurring in the matrix.",
+      "Glycolysis, which occurs outside the mitochondrion."
      ],
-     "answer": "A"
+     "answer": "D"
     },
     {
      "course": "AP Biology",
@@ -366,10 +366,10 @@ module.exports = {
      "why": "Krebs makes few ATP directly but supplies NADH and FADH2 to the ETC, where oxidative phosphorylation yields 30+ ATP per glucose. The distractors make carriers terminal acceptors, glycolysis reactants, or ATP synthase.",
      "n": 18,
      "options": [
-      "Those carriers act as terminal acceptors and form water.",
+      "Those carriers are used in glycolysis to split glucose.",
       "Those carriers drive the ETC, which makes most ATP.",
       "Those carriers directly phosphorylate ADP into many ATP molecules.",
-      "Those carriers are used in glycolysis to split glucose."
+      "Those carriers act as terminal acceptors and form water."
      ],
      "answer": "B"
     },
@@ -386,12 +386,12 @@ module.exports = {
      "why": "The video says pyruvate enters the Krebs cycle when oxygen is present; without oxygen the cycle does not run. Wrong options place ethanol in the matrix, make oxygen an electron donor, or make glycolysis oxygen-dependent.",
      "n": 19,
      "options": [
-      "Glycolysis requires oxygen before it can produce any pyruvate molecules.",
+      "Pyruvate is converted to ethanol in the matrix without oxygen.",
       "The Krebs cycle uses oxygen directly as its electron donor.",
-      "Pyruvate enters the Krebs cycle only when oxygen is present.",
-      "Pyruvate is converted to ethanol in the matrix without oxygen."
+      "Glycolysis requires oxygen before it can produce any pyruvate molecules.",
+      "Pyruvate enters the Krebs cycle only when oxygen is present."
      ],
-     "answer": "C"
+     "answer": "D"
     },
     {
      "course": "AP Biology",
@@ -406,9 +406,9 @@ module.exports = {
      "why": "The ETC uses energy released by electron transfer to pump protons from the matrix into the intermembrane space. ATP hydrolysis and backflow through ATP synthase consume the gradient, and oxygen accepts electrons rather than powering the pumps.",
      "n": 20,
      "options": [
+      "Proton flow back through ATP synthase to matrix.",
       "Splitting of oxygen to form water in matrix.",
       "ATP hydrolysis by ATP synthase in the membrane.",
-      "Proton flow back through ATP synthase to matrix.",
       "Energy released as electrons pass along the chain."
      ],
      "answer": "D"
@@ -426,12 +426,12 @@ module.exports = {
      "why": "Protons flow down their gradient through ATP synthase from the intermembrane space back into the matrix, driving ADP phosphorylation. The wrong routes reverse the direction, use an ETC protein, or exit through the outer membrane.",
      "n": 21,
      "options": [
+      "Through an ETC protein back into the matrix.",
       "Through ATP synthase back into the matrix.",
       "Through the outer membrane into the cytosol.",
-      "Through ATP synthase into the intermembrane space.",
-      "Through an ETC protein back into the matrix."
+      "Through ATP synthase into the intermembrane space."
      ],
-     "answer": "A"
+     "answer": "B"
     },
     {
      "course": "AP Biology",
@@ -447,11 +447,11 @@ module.exports = {
      "n": 22,
      "options": [
       "Glycolysis occurring in the cytosol fluid.",
-      "Oxidative phosphorylation on the inner membrane.",
+      "Krebs cycle occurring in matrix fluid.",
       "Fermentation occurring in the cytosol fluid.",
-      "Krebs cycle occurring in matrix fluid."
+      "Oxidative phosphorylation on the inner membrane."
      ],
-     "answer": "B"
+     "answer": "D"
     },
     {
      "course": "AP Biology",
@@ -467,9 +467,9 @@ module.exports = {
      "n": 23,
      "options": [
       "smooth outer membrane covering the organelle",
-      "fluid matrix inside the inner membrane",
+      "space between the two mitochondrial membranes",
       "inner folded membrane of the mitochondrion",
-      "space between the two mitochondrial membranes"
+      "fluid matrix inside the inner membrane"
      ],
      "answer": "C"
     },
@@ -486,12 +486,12 @@ module.exports = {
      "why": "O2 is the terminal electron acceptor; without it electrons back up and NADH/FADH2 remain reduced. The distractors promote O2 as donor, NADH as acceptor, or reversed proton flow.",
      "n": 24,
      "options": [
-      "Protons stop moving into the matrix, so ATP synthase reverses direction",
       "NADH becomes the terminal acceptor, so electrons stop arriving at proteins",
+      "O2 can no longer accept spent electrons, so carriers stay reduced",
       "O2 can no longer donate electrons, so the chain lacks input",
-      "O2 can no longer accept spent electrons, so carriers stay reduced"
+      "Protons stop moving into the matrix, so ATP synthase reverses direction"
      ],
-     "answer": "D"
+     "answer": "B"
     },
     {
      "course": "AP Biology",
@@ -526,12 +526,12 @@ module.exports = {
      "why": "Crossing the smooth outer membrane places the molecule in the intermembrane space; the matrix lies inside the inner membrane, not just outside it.",
      "n": 26,
      "options": [
-      "the mitochondrial matrix inside the inner membrane",
       "the intermembrane space between the two membranes",
-      "the cytosol that lies outside the mitochondrion",
-      "the outer membrane surface facing the cytosol"
+      "the outer membrane surface facing the cytosol",
+      "the mitochondrial matrix inside the inner membrane",
+      "the cytosol that lies outside the mitochondrion"
      ],
-     "answer": "B"
+     "answer": "A"
     },
     {
      "course": "AP Biology",
@@ -547,9 +547,9 @@ module.exports = {
      "n": 27,
      "options": [
       "ethanol from the bacteria and lactate from the yeast",
-      "ethanol from both the bacteria and the yeast cells",
+      "lactate from both the bacteria and the yeast cells",
       "lactate from the bacteria and ethanol from the yeast",
-      "lactate from both the bacteria and the yeast cells"
+      "ethanol from both the bacteria and the yeast cells"
      ],
      "answer": "C"
     },
@@ -566,12 +566,12 @@ module.exports = {
      "why": "NADH loses electrons (oxidation) as it drops them at proteins, while O2 gains electrons and H+ to form water (reduction). The reversed option mistakes OIL RIG.",
      "n": 28,
      "options": [
-      "NADH is reduced and O2 is oxidized.",
       "NADH is reduced and O2 is reduced.",
       "NADH is oxidized and O2 is oxidized.",
-      "NADH is oxidized and O2 is reduced."
+      "NADH is oxidized and O2 is reduced.",
+      "NADH is reduced and O2 is oxidized."
      ],
-     "answer": "D"
+     "answer": "C"
     },
     {
      "course": "AP Biology",
@@ -587,8 +587,8 @@ module.exports = {
      "n": 29,
      "options": [
       "It is enzyme-mediated ATP synthesis from macromolecules in all life.",
-      "It is oxygen uptake by lungs in animals and plants",
       "It is fermentation making ethanol in microbes and yeast only",
+      "It is oxygen uptake by lungs in animals and plants",
       "It is ATP synthesis inside the mitochondria of eukaryotes only"
      ],
      "answer": "A"
@@ -606,10 +606,10 @@ module.exports = {
      "why": "CO2 is released by the Krebs cycle in the matrix, while O2 is reduced to water at the end of the electron transport chain; the distractors place CO2 release in the ETC or glycolysis.",
      "n": 30,
      "options": [
-      "CO2 leaves the ETC; water forms in the cell cytosol",
+      "CO2 leaves the ETC; water forms in the Krebs cycle",
       "CO2 leaves the Krebs cycle; water forms in the ETC",
-      "CO2 leaves glycolysis; water forms in the inner mitochondrial matrix",
-      "CO2 leaves the ETC; water forms in the Krebs cycle"
+      "CO2 leaves the ETC; water forms in the cell cytosol",
+      "CO2 leaves glycolysis; water forms in the inner mitochondrial matrix"
      ],
      "answer": "B"
     },
@@ -627,9 +627,9 @@ module.exports = {
      "n": 31,
      "options": [
       "Pyruvate and glucose accumulate because the Krebs cycle stalls",
-      "O2 and water accumulate because the chain has stopped",
+      "CO2 and ATP accumulate because rapid fermentation now begins",
       "NADH and FADH2 accumulate because they cannot be oxidized",
-      "CO2 and ATP accumulate because rapid fermentation now begins"
+      "O2 and water accumulate because the chain has stopped"
      ],
      "answer": "C"
     },
@@ -646,12 +646,12 @@ module.exports = {
      "why": "Electron transport pumps protons to build the gradient, and ATP synthase lets protons flow back to phosphorylate ADP; the first distractor reverses those roles.",
      "n": 32,
      "options": [
-      "The Krebs cycle builds the proton gradient; glycolysis uses it.",
       "Glycolysis builds the proton gradient; the Krebs cycle uses it.",
-      "ATP synthase builds the proton gradient; the ETC uses it.",
-      "The ETC builds the proton gradient; ATP synthase uses it."
+      "The Krebs cycle builds the proton gradient; glycolysis uses it.",
+      "The ETC builds the proton gradient; ATP synthase uses it.",
+      "ATP synthase builds the proton gradient; the ETC uses it."
      ],
-     "answer": "D"
+     "answer": "C"
     },
     {
      "course": "AP Biology",
@@ -668,8 +668,8 @@ module.exports = {
      "options": [
       "O2 decreases while CO2 increases.",
       "CO2 decreases while O2 increases.",
-      "O2 and CO2 both decrease.",
-      "O2 and CO2 both increase."
+      "O2 and CO2 both increase.",
+      "O2 and CO2 both decrease."
      ],
      "answer": "A"
     }
@@ -690,12 +690,12 @@ module.exports = {
    "why": "The data show 32 of the roughly 36 ATP coming from the electron transport chain, so oxidative phosphorylation dwarfs the 2 ATP from glycolysis; the distractors misassign the largest yield to glycolysis or the Krebs cycle or reverse the comparison.",
    "n": 1,
    "options": [
+    "Glycolysis yields far more ATP than the Krebs cycle and chain combined.",
     "The electron transport chain yields far more ATP than glycolysis alone.",
     "The Krebs cycle yields far more ATP than glycolysis and chain combined.",
-    "Glycolysis yields far more ATP than the Krebs cycle and chain combined.",
     "The transport chain and glycolysis together yield less than Krebs alone."
    ],
-   "answer": "A"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
@@ -710,12 +710,12 @@ module.exports = {
    "why": "CO2 release appears only with the matrix fraction, matching the Krebs cycle's location inside the inner membrane; the distractors place glycolysis or the chain in the matrix, put the chain in the cytosol, or put the Krebs cycle in the intermembrane space.",
    "n": 2,
    "options": [
-    "The electron transport chain reactions occur in the cytosol.",
-    "Krebs cycle reactions occur in the mitochondrial matrix.",
+    "Glycolysis reactions take place inside the cell's mitochondrial matrix.",
     "The Krebs cycle reactions occur in the intermembrane space.",
-    "Glycolysis reactions take place inside the cell's mitochondrial matrix."
+    "Krebs cycle reactions occur in the mitochondrial matrix.",
+    "The electron transport chain reactions occur in the cytosol."
    ],
-   "answer": "B"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
@@ -730,12 +730,12 @@ module.exports = {
    "why": "No oxygen plus ethanol and only 2 ATP per glucose is the signature of fermentation, which lets glycolysis continue without oxygen; the distractors wrongly keep the Krebs cycle or chain running anaerobically or inflate the fermentation yield.",
    "n": 3,
    "options": [
-    "Without oxygen, cells keep the electron transport chain running.",
     "Without oxygen, cells run the Krebs cycle to make ATP.",
-    "Without oxygen, cells rely only on glycolysis and fermentation.",
-    "Without oxygen, fermentation raises the yield to thirty ATP."
+    "Without oxygen, fermentation raises the yield to thirty ATP.",
+    "Without oxygen, cells keep the electron transport chain running.",
+    "Without oxygen, cells rely only on glycolysis and fermentation."
    ],
-   "answer": "C"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
@@ -750,12 +750,12 @@ module.exports = {
    "why": "The pH drop means protons piled up in the intermembrane space because they cannot re-enter through blocked ATP synthase; the matrix distractor reverses the gradient, while oxygen and electrons are not the gradient's stored particles.",
    "n": 4,
    "options": [
-    "Blocking ATP synthase traps all electrons in the intermembrane space, halting ATP production.",
-    "Blocking ATP synthase traps all oxygen in the matrix, halting ATP production.",
     "Blocking ATP synthase always traps protons in the matrix, halting ATP production.",
-    "Blocking ATP synthase traps protons in the intermembrane space, halting ATP production."
+    "Blocking ATP synthase traps protons in the intermembrane space, halting ATP production.",
+    "Blocking ATP synthase traps all oxygen in the matrix, halting ATP production.",
+    "Blocking ATP synthase traps all electrons in the intermembrane space, halting ATP production."
    ],
-   "answer": "D"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
@@ -771,9 +771,9 @@ module.exports = {
    "n": 5,
    "options": [
     "Aerobic prokaryotes carry out oxidative phosphorylation on their plasma membrane.",
-    "Aerobic prokaryotes run the Krebs cycle on the plasma membrane.",
+    "Aerobic prokaryotes lack electron transport chains and rely only on fermentation.",
     "Eukaryotes carry out oxidative phosphorylation on their own plasma membrane.",
-    "Aerobic prokaryotes lack electron transport chains and rely only on fermentation."
+    "Aerobic prokaryotes run the Krebs cycle on the plasma membrane."
    ],
    "answer": "A"
   },
@@ -790,10 +790,10 @@ module.exports = {
    "why": "Labeled O2 ending up in water shows oxygen is the terminal electron acceptor that combines with spent electrons and H+; the distractors make oxygen an electron donor, send the label into CO2 and ATP, or cast NADH as the acceptor.",
    "n": 6,
    "options": [
-    "Oxygen donates the electrons that start the transport chain and later becomes water.",
+    "Oxygen accepts the spent electrons and is converted into carbon dioxide and ATP.",
     "Oxygen accepts the spent electrons and protons at the chain's end, forming water.",
     "NADH accepts all the spent electrons and is converted into water inside the matrix.",
-    "Oxygen accepts the spent electrons and is converted into carbon dioxide and ATP."
+    "Oxygen donates the electrons that start the transport chain and later becomes water."
    ],
    "answer": "B"
   },
@@ -812,10 +812,10 @@ module.exports = {
    "options": [
     "Fermentation without oxygen releases all the carbon dioxide exhaled from glucose.",
     "Glycolysis in the cytosol releases the carbon dioxide exhaled from glucose.",
-    "The Krebs cycle releases the carbon dioxide exhaled from the glucose.",
-    "Electron transport chain reactions release all the carbon dioxide exhaled from glucose."
+    "Electron transport chain reactions release all the carbon dioxide exhaled from glucose.",
+    "The Krebs cycle releases the carbon dioxide exhaled from the glucose."
    ],
-   "answer": "C"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
@@ -830,9 +830,9 @@ module.exports = {
    "why": "The data pair more inner membrane folding with a faster ATP production rate, consistent with cristae increasing the surface area holding electron transport proteins; the distractors reverse the trend or attribute it to the matrix or outer membrane.",
    "n": 8,
    "options": [
-    "Extensive outer membrane folding supports a higher rate of ATP synthesis.",
-    "Extensive inner matrix folding supports a higher rate of ATP synthesis.",
     "Extensive inner membrane folding greatly lowers the cell's rate of ATP synthesis.",
+    "Extensive inner matrix folding supports a higher rate of ATP synthesis.",
+    "Extensive outer membrane folding supports a higher rate of ATP synthesis.",
     "Extensive inner membrane folding supports a higher rate of ATP synthesis."
    ],
    "answer": "D"
@@ -851,9 +851,9 @@ module.exports = {
    "n": 9,
    "options": [
     "With too little oxygen, muscle relies on glycolysis and lactate formation.",
-    "With too little oxygen, muscle makes thirty ATP per glucose by fermentation.",
     "With too little oxygen, muscle runs the Krebs cycle and transport chain.",
-    "With too little oxygen, muscle stops making ATP and accumulates pyruvate only."
+    "With too little oxygen, muscle stops making ATP and accumulates pyruvate only.",
+    "With too little oxygen, muscle makes thirty ATP per glucose by fermentation."
    ],
    "answer": "A"
   },
@@ -870,12 +870,12 @@ module.exports = {
    "why": "High oxygen use with heat but little ATP points to the electron transport chain dissipating its gradient as heat, a known role in endotherms; the distractors deny heat release or attribute it to glycolysis or the Krebs cycle.",
    "n": 10,
    "options": [
-    "The electron transport chain can release stored energy only as ATP in mitochondria.",
     "The electron transport chain can release stored energy as heat instead of ATP.",
+    "Glycolysis in the cytosol can release stored energy as heat instead of ATP.",
     "The Krebs cycle can also release stored energy mainly as heat instead of ATP.",
-    "Glycolysis in the cytosol can release stored energy as heat instead of ATP."
+    "The electron transport chain can release stored energy only as ATP in mitochondria."
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
@@ -891,9 +891,9 @@ module.exports = {
    "n": 11,
    "options": [
     "Oxygen alone is enough to drive ATP synthesis through the entire electron transport chain.",
-    "ATP synthase alone is enough to make ATP without any proton gradient present.",
+    "Electron carriers such as NADH and FADH2 are needed to accept oxygen's electrons.",
     "Electron carriers such as NADH and FADH2 are needed to feed the chain.",
-    "Electron carriers such as NADH and FADH2 are needed to accept oxygen's electrons."
+    "ATP synthase alone is enough to make ATP without any proton gradient present."
    ],
    "answer": "C"
   },
@@ -910,12 +910,12 @@ module.exports = {
    "why": "The video defines cellular respiration as enzyme-mediated ATP synthesis from macromolecules in all life; lacking mitochondria or O2 does not exclude it. The wrong options treat mitochondria or oxygen as universal requirements.",
    "n": 12,
    "options": [
-    "It is only possible in oxygen-rich living environments.",
-    "It is not respiration when mitochondria are absent.",
+    "It is cellular respiration in all life forms.",
     "It is a form of photosynthesis using glucose.",
-    "It is cellular respiration in all life forms."
+    "It is not respiration when mitochondria are absent.",
+    "It is only possible in oxygen-rich living environments."
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
@@ -930,12 +930,12 @@ module.exports = {
    "why": "The mitochondrion is described as a swallowed free-living aerobic prokaryote; its smooth outer membrane and folded inner membrane fit that origin. The wrong options invoke Golgi infolding, chloroplast loss, or viral enclosure, none in the account.",
    "n": 13,
    "options": [
-    "A free-living aerobic prokaryote swallowed by another cell.",
-    "A virus that entered the cell and became enclosed.",
     "A chloroplast that lost pigments and photosynthetic role.",
+    "A virus that entered the cell and became enclosed.",
+    "A free-living aerobic prokaryote swallowed by another cell.",
     "An infolding of the cell's Golgi membrane system."
    ],
-   "answer": "A"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
@@ -950,12 +950,12 @@ module.exports = {
    "why": "OIL RIG says reduction is gaining an electron, so NAD+ becoming NADH is reduction. The distractors swap reduction and oxidation or electron gain and loss, the common OIL RIG reversal error.",
    "n": 14,
    "options": [
-    "NAD+ was reduced because it lost an electron.",
     "NAD+ was reduced because it gained an electron.",
-    "NAD+ was oxidized because it lost an electron.",
-    "NAD+ was oxidized because it gained an electron."
+    "NAD+ was oxidized because it gained an electron.",
+    "NAD+ was reduced because it lost an electron.",
+    "NAD+ was oxidized because it lost an electron."
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
@@ -970,12 +970,12 @@ module.exports = {
    "why": "NADH and FADH2 are reducing agents: they donate electrons to inner-membrane proteins and are oxidized. The distractors confuse them with oxidizing agents, terminal oxygen, or ATP synthase.",
    "n": 15,
    "options": [
+    "They accept terminal electrons and combine with oxygen gas.",
     "They phosphorylate ADP directly by using their stored electrons.",
     "They accept electrons as oxidizing agents and become reduced.",
-    "They donate electrons as reducing agents and become oxidized.",
-    "They accept terminal electrons and combine with oxygen gas."
+    "They donate electrons as reducing agents and become oxidized."
    ],
-   "answer": "C"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
@@ -990,12 +990,12 @@ module.exports = {
    "why": "The video states NADH and FADH2 are made mainly by glycolysis and the Krebs cycle; the ETC consumes them. ATP synthase and oxidative phosphorylation use the carriers rather than produce them, and fermentation is not their main source.",
    "n": 16,
    "options": [
-    "Krebs cycle and ATP synthase.",
-    "Oxidative phosphorylation and the fermentation pathway.",
     "Glycolysis and the fermentation pathway.",
-    "Glycolysis and the Krebs cycle."
+    "Glycolysis and the Krebs cycle.",
+    "Oxidative phosphorylation and the fermentation pathway.",
+    "Krebs cycle and ATP synthase."
    ],
-   "answer": "D"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
@@ -1010,12 +1010,12 @@ module.exports = {
    "why": "Glycolysis is the cytosol phase and needs no oxygen, yielding 2 pyruvate, 2 ATP, and 2 NADH per glucose. The wrong options name mitochondrial phases that would be blocked when mitochondria are poisoned.",
    "n": 17,
    "options": [
-    "Glycolysis, which occurs outside the mitochondrion.",
-    "Oxidative phosphorylation, occurring in the matrix.",
     "Electron transport chain, on inner membrane.",
-    "Krebs cycle, occurring in the matrix."
+    "Oxidative phosphorylation, occurring in the matrix.",
+    "Krebs cycle, occurring in the matrix.",
+    "Glycolysis, which occurs outside the mitochondrion."
    ],
-   "answer": "A"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
@@ -1030,10 +1030,10 @@ module.exports = {
    "why": "Krebs makes few ATP directly but supplies NADH and FADH2 to the ETC, where oxidative phosphorylation yields 30+ ATP per glucose. The distractors make carriers terminal acceptors, glycolysis reactants, or ATP synthase.",
    "n": 18,
    "options": [
-    "Those carriers act as terminal acceptors and form water.",
+    "Those carriers are used in glycolysis to split glucose.",
     "Those carriers drive the ETC, which makes most ATP.",
     "Those carriers directly phosphorylate ADP into many ATP molecules.",
-    "Those carriers are used in glycolysis to split glucose."
+    "Those carriers act as terminal acceptors and form water."
    ],
    "answer": "B"
   },
@@ -1050,12 +1050,12 @@ module.exports = {
    "why": "The video says pyruvate enters the Krebs cycle when oxygen is present; without oxygen the cycle does not run. Wrong options place ethanol in the matrix, make oxygen an electron donor, or make glycolysis oxygen-dependent.",
    "n": 19,
    "options": [
-    "Glycolysis requires oxygen before it can produce any pyruvate molecules.",
+    "Pyruvate is converted to ethanol in the matrix without oxygen.",
     "The Krebs cycle uses oxygen directly as its electron donor.",
-    "Pyruvate enters the Krebs cycle only when oxygen is present.",
-    "Pyruvate is converted to ethanol in the matrix without oxygen."
+    "Glycolysis requires oxygen before it can produce any pyruvate molecules.",
+    "Pyruvate enters the Krebs cycle only when oxygen is present."
    ],
-   "answer": "C"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
@@ -1070,9 +1070,9 @@ module.exports = {
    "why": "The ETC uses energy released by electron transfer to pump protons from the matrix into the intermembrane space. ATP hydrolysis and backflow through ATP synthase consume the gradient, and oxygen accepts electrons rather than powering the pumps.",
    "n": 20,
    "options": [
+    "Proton flow back through ATP synthase to matrix.",
     "Splitting of oxygen to form water in matrix.",
     "ATP hydrolysis by ATP synthase in the membrane.",
-    "Proton flow back through ATP synthase to matrix.",
     "Energy released as electrons pass along the chain."
    ],
    "answer": "D"
@@ -1090,12 +1090,12 @@ module.exports = {
    "why": "Protons flow down their gradient through ATP synthase from the intermembrane space back into the matrix, driving ADP phosphorylation. The wrong routes reverse the direction, use an ETC protein, or exit through the outer membrane.",
    "n": 21,
    "options": [
+    "Through an ETC protein back into the matrix.",
     "Through ATP synthase back into the matrix.",
     "Through the outer membrane into the cytosol.",
-    "Through ATP synthase into the intermembrane space.",
-    "Through an ETC protein back into the matrix."
+    "Through ATP synthase into the intermembrane space."
    ],
-   "answer": "A"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
@@ -1111,11 +1111,11 @@ module.exports = {
    "n": 22,
    "options": [
     "Glycolysis occurring in the cytosol fluid.",
-    "Oxidative phosphorylation on the inner membrane.",
+    "Krebs cycle occurring in matrix fluid.",
     "Fermentation occurring in the cytosol fluid.",
-    "Krebs cycle occurring in matrix fluid."
+    "Oxidative phosphorylation on the inner membrane."
    ],
-   "answer": "B"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
@@ -1131,9 +1131,9 @@ module.exports = {
    "n": 23,
    "options": [
     "smooth outer membrane covering the organelle",
-    "fluid matrix inside the inner membrane",
+    "space between the two mitochondrial membranes",
     "inner folded membrane of the mitochondrion",
-    "space between the two mitochondrial membranes"
+    "fluid matrix inside the inner membrane"
    ],
    "answer": "C"
   },
@@ -1150,12 +1150,12 @@ module.exports = {
    "why": "O2 is the terminal electron acceptor; without it electrons back up and NADH/FADH2 remain reduced. The distractors promote O2 as donor, NADH as acceptor, or reversed proton flow.",
    "n": 24,
    "options": [
-    "Protons stop moving into the matrix, so ATP synthase reverses direction",
     "NADH becomes the terminal acceptor, so electrons stop arriving at proteins",
+    "O2 can no longer accept spent electrons, so carriers stay reduced",
     "O2 can no longer donate electrons, so the chain lacks input",
-    "O2 can no longer accept spent electrons, so carriers stay reduced"
+    "Protons stop moving into the matrix, so ATP synthase reverses direction"
    ],
-   "answer": "D"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
@@ -1190,12 +1190,12 @@ module.exports = {
    "why": "Crossing the smooth outer membrane places the molecule in the intermembrane space; the matrix lies inside the inner membrane, not just outside it.",
    "n": 26,
    "options": [
-    "the mitochondrial matrix inside the inner membrane",
     "the intermembrane space between the two membranes",
-    "the cytosol that lies outside the mitochondrion",
-    "the outer membrane surface facing the cytosol"
+    "the outer membrane surface facing the cytosol",
+    "the mitochondrial matrix inside the inner membrane",
+    "the cytosol that lies outside the mitochondrion"
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
@@ -1211,9 +1211,9 @@ module.exports = {
    "n": 27,
    "options": [
     "ethanol from the bacteria and lactate from the yeast",
-    "ethanol from both the bacteria and the yeast cells",
+    "lactate from both the bacteria and the yeast cells",
     "lactate from the bacteria and ethanol from the yeast",
-    "lactate from both the bacteria and the yeast cells"
+    "ethanol from both the bacteria and the yeast cells"
    ],
    "answer": "C"
   },
@@ -1230,12 +1230,12 @@ module.exports = {
    "why": "NADH loses electrons (oxidation) as it drops them at proteins, while O2 gains electrons and H+ to form water (reduction). The reversed option mistakes OIL RIG.",
    "n": 28,
    "options": [
-    "NADH is reduced and O2 is oxidized.",
     "NADH is reduced and O2 is reduced.",
     "NADH is oxidized and O2 is oxidized.",
-    "NADH is oxidized and O2 is reduced."
+    "NADH is oxidized and O2 is reduced.",
+    "NADH is reduced and O2 is oxidized."
    ],
-   "answer": "D"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
@@ -1251,8 +1251,8 @@ module.exports = {
    "n": 29,
    "options": [
     "It is enzyme-mediated ATP synthesis from macromolecules in all life.",
-    "It is oxygen uptake by lungs in animals and plants",
     "It is fermentation making ethanol in microbes and yeast only",
+    "It is oxygen uptake by lungs in animals and plants",
     "It is ATP synthesis inside the mitochondria of eukaryotes only"
    ],
    "answer": "A"
@@ -1270,10 +1270,10 @@ module.exports = {
    "why": "CO2 is released by the Krebs cycle in the matrix, while O2 is reduced to water at the end of the electron transport chain; the distractors place CO2 release in the ETC or glycolysis.",
    "n": 30,
    "options": [
-    "CO2 leaves the ETC; water forms in the cell cytosol",
+    "CO2 leaves the ETC; water forms in the Krebs cycle",
     "CO2 leaves the Krebs cycle; water forms in the ETC",
-    "CO2 leaves glycolysis; water forms in the inner mitochondrial matrix",
-    "CO2 leaves the ETC; water forms in the Krebs cycle"
+    "CO2 leaves the ETC; water forms in the cell cytosol",
+    "CO2 leaves glycolysis; water forms in the inner mitochondrial matrix"
    ],
    "answer": "B"
   },
@@ -1291,9 +1291,9 @@ module.exports = {
    "n": 31,
    "options": [
     "Pyruvate and glucose accumulate because the Krebs cycle stalls",
-    "O2 and water accumulate because the chain has stopped",
+    "CO2 and ATP accumulate because rapid fermentation now begins",
     "NADH and FADH2 accumulate because they cannot be oxidized",
-    "CO2 and ATP accumulate because rapid fermentation now begins"
+    "O2 and water accumulate because the chain has stopped"
    ],
    "answer": "C"
   },
@@ -1310,12 +1310,12 @@ module.exports = {
    "why": "Electron transport pumps protons to build the gradient, and ATP synthase lets protons flow back to phosphorylate ADP; the first distractor reverses those roles.",
    "n": 32,
    "options": [
-    "The Krebs cycle builds the proton gradient; glycolysis uses it.",
     "Glycolysis builds the proton gradient; the Krebs cycle uses it.",
-    "ATP synthase builds the proton gradient; the ETC uses it.",
-    "The ETC builds the proton gradient; ATP synthase uses it."
+    "The Krebs cycle builds the proton gradient; glycolysis uses it.",
+    "The ETC builds the proton gradient; ATP synthase uses it.",
+    "ATP synthase builds the proton gradient; the ETC uses it."
    ],
-   "answer": "D"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
@@ -1332,8 +1332,8 @@ module.exports = {
    "options": [
     "O2 decreases while CO2 increases.",
     "CO2 decreases while O2 increases.",
-    "O2 and CO2 both decrease.",
-    "O2 and CO2 both increase."
+    "O2 and CO2 both increase.",
+    "O2 and CO2 both decrease."
    ],
    "answer": "A"
   }
