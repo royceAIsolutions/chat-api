@@ -1340,668 +1340,1334 @@ module.exports = {
      "answer": "D"
     }
    ]
+  },
+  {
+   "set": 3,
+   "generated": "2027-01-01",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Energy budgets",
+     "stem": "A cell performs 60 kJ of useful work and excretes 25 kJ of waste products. It also must release heat. Which nutrient energy input could keep it running indefinitely without using stored reserves?",
+     "correct": "100 kJ of nutrient energy",
+     "distractors": [
+      "70 kJ of nutrient energy",
+      "80 kJ of nutrient energy",
+      "85 kJ of nutrient energy"
+     ],
+     "why": "Work plus waste is already 85 kJ, and heat loss is unavoidable, so input must exceed 85 kJ. The wrong options treat output as equal to or less than input, ignoring heat.",
+     "n": 1,
+     "options": [
+      "85 kJ of nutrient energy",
+      "70 kJ of nutrient energy",
+      "100 kJ of nutrient energy",
+      "80 kJ of nutrient energy"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Energy coupling",
+     "stem": "A cell needs 40 kJ of energy to assemble a protein. A nearby exergonic reaction releases exactly 40 kJ. A student claims coupling these two reactions can power the assembly with no heat loss. Which correction is best?",
+     "correct": "Coupling cannot be 100% efficient; some energy is lost as heat, so more than 40 kJ is needed.",
+     "distractors": [
+      "Coupling can be 100% efficient; all 40 kJ is stored in the protein with no heat ever lost.",
+      "Coupling cannot be 100% efficient; the reaction releases no heat, so exactly 40 kJ is needed for assembly.",
+      "Coupling can be 100% efficient; the missing energy is destroyed, so exactly 40 kJ alone powers the assembly."
+     ],
+     "why": "No transformation is 100% efficient; even a coupled exergonic reaction loses some energy as heat, so an exact 40 kJ release cannot supply a full 40 kJ task. The wrong options claim zero heat loss or destroyed energy.",
+     "n": 2,
+     "options": [
+      "Coupling cannot be 100% efficient; some energy is lost as heat, so more than 40 kJ is needed.",
+      "Coupling can be 100% efficient; the missing energy is destroyed, so exactly 40 kJ alone powers the assembly.",
+      "Coupling can be 100% efficient; all 40 kJ is stored in the protein with no heat ever lost.",
+      "Coupling cannot be 100% efficient; the reaction releases no heat, so exactly 40 kJ is needed for assembly."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Conservation of energy",
+     "stem": "A cell uses 30 kJ released from ATP hydrolysis to build a protein. During the process, 10 kJ leaves the cell as heat. Assuming no other energy losses, how much energy is stored in the new protein's bonds?",
+     "correct": "20 kJ",
+     "distractors": [
+      "10 kJ",
+      "30 kJ",
+      "40 kJ"
+     ],
+     "why": "By conservation, the 30 kJ input is split between 10 kJ heat and 20 kJ stored in the protein's new bonds. The 30 kJ option ignores heat loss, and 40 kJ wrongly adds heat to input.",
+     "n": 3,
+     "options": [
+      "30 kJ",
+      "40 kJ",
+      "10 kJ",
+      "20 kJ"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Metabolic pathways",
+     "stem": "A cell's metabolic map shows A → B → C and B → D. A drug blocks only the enzyme that converts B to D. Which outcome best follows from this pathway organization?",
+     "correct": "C is still made, but D is not formed.",
+     "distractors": [
+      "D is still made, but C is not formed.",
+      "C and D stop because B is not made.",
+      "A builds up because B cannot be converted onward."
+     ],
+     "why": "Blocking only the B → D branch leaves the main A → B → C route able to make C, while D cannot be produced. The wrong options assume B is not made or that both branches share the blocked step.",
+     "n": 4,
+     "options": [
+      "C is still made, but D is not formed.",
+      "C and D stop because B is not made.",
+      "A builds up because B cannot be converted onward.",
+      "D is still made, but C is not formed."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pathway energy accounting",
+     "stem": "On a cell's metabolic map, A → B releases 18 kJ, B → C requires 7 kJ, and C → D releases 12 kJ. Assuming no other losses, what is the net energy released by converting A to D?",
+     "correct": "23 kJ",
+     "distractors": [
+      "37 kJ",
+      "13 kJ",
+      "7 kJ"
+     ],
+     "why": "The net is 18 − 7 + 12 = 23 kJ; energy-requiring steps are subtracted and energy-releasing steps are added. The 37 kJ option adds all three values, ignoring that B → C requires input.",
+     "n": 5,
+     "options": [
+      "13 kJ",
+      "37 kJ",
+      "23 kJ",
+      "7 kJ"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Requirements of life",
+     "stem": "A crystal in a saturated solution grows by adding molecules and releases heat. It has no cells, no plasma membrane, and no enzymes. A student says it is alive because it grows and releases heat. Which requirement of living things is most clearly missing?",
+     "correct": "It is not made of living cells.",
+     "distractors": [
+      "It cannot obtain more energy than used.",
+      "It cannot release waste products to surroundings.",
+      "It cannot keep its internal temperature stable."
+     ],
+     "why": "The object lacks cells, so it fails the requirement that living things be made of cells; growth by adding molecules and heat release alone do not make it alive. The other options describe requirements not directly ruled out by the observations.",
+     "n": 6,
+     "options": [
+      "It cannot release waste products to surroundings.",
+      "It is not made of living cells.",
+      "It cannot obtain more energy than used.",
+      "It cannot keep its internal temperature stable."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Internal environment",
+     "stem": "A cell in a pond keeps internal pH near 7.2 and temperature near 37°C while the pond swings widely. A student says this stability shows the cell needs no energy. Which correction is best?",
+     "correct": "Stability requires energy, so the cell must keep taking in nutrients.",
+     "distractors": [
+      "Stability is automatic once the membrane is intact, needing no energy.",
+      "Stability means the cell has stopped metabolism and needs no nutrients.",
+      "Stability proves the cell creates energy to maintain its internal conditions."
+     ],
+     "why": "Holding pH and temperature steady while the pond changes requires work by transport proteins and enzymes, so the cell must continually obtain energy from nutrients. The wrong options treat stability as automatic or as evidence that energy is created or metabolism stops.",
+     "n": 7,
+     "options": [
+      "Stability proves the cell creates energy to maintain its internal conditions.",
+      "Stability is automatic once the membrane is intact, needing no energy.",
+      "Stability requires energy, so the cell must keep taking in nutrients.",
+      "Stability means the cell has stopped metabolism and needs no nutrients."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Nutrients and waste",
+     "stem": "A cell can take in nutrients and keep its pH stable, but a blocked transporter prevents a waste molecule from leaving. A student says waste removal is optional. Which correction best follows from the requirements of living things?",
+     "correct": "Waste removal is required; buildup can disrupt the cell's internal environment.",
+     "distractors": [
+      "Waste removal is optional when nutrient intake supplies plenty of energy.",
+      "Waste removal matters only for multicellular organisms, not for single cells.",
+      "Waste removal is unnecessary because accumulated waste is converted to energy."
+     ],
+     "why": "Living things must get rid of waste; if a waste transporter is blocked, accumulation can upset internal pH and enzyme function. The wrong options treat waste disposal as optional, limited to multicellular life, or as an energy source.",
+     "n": 8,
+     "options": [
+      "Waste removal is required; buildup can disrupt the cell's internal environment.",
+      "Waste removal is unnecessary because accumulated waste is converted to energy.",
+      "Waste removal is optional when nutrient intake supplies plenty of energy.",
+      "Waste removal matters only for multicellular organisms, not for single cells."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Domain conservation",
+     "stem": "A researcher compares metabolic maps from a bacterium, an archaeon, and a yeast. All three run glycolysis followed by oxidative phosphorylation in the same order. Which conclusion is best supported?",
+     "correct": "The shared pathway order suggests common ancestry.",
+     "distractors": [
+      "Each domain independently invented these two pathways.",
+      "All three organisms are the same species.",
+      "The shared order proves perfect pathway efficiency."
+     ],
+     "why": "Finding the same pathways in the same order across Archaea, Bacteria, and Eukarya points to inheritance from a common ancestor, not independent invention, identical species, or perfect efficiency.",
+     "n": 9,
+     "options": [
+      "Each domain independently invented these two pathways.",
+      "All three organisms are the same species.",
+      "The shared pathway order suggests common ancestry.",
+      "The shared order proves perfect pathway efficiency."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Sequential pathways",
+     "stem": "A cell converts 100 kJ of nutrient X to product Z through three enzyme-catalyzed steps. Each step releases 10 kJ as heat, and the rest is captured in carrier molecules. How much energy is captured?",
+     "correct": "70 kJ of energy",
+     "distractors": [
+      "30 kJ of energy",
+      "10 kJ of energy",
+      "100 kJ of energy"
+     ],
+     "why": "Three 10 kJ heat losses total 30 kJ, so 100 − 30 = 70 kJ is captured; sequencing reactions reduces heat release rather than destroying energy. The 30 kJ option counts only the heat lost.",
+     "n": 10,
+     "options": [
+      "10 kJ of energy",
+      "100 kJ of energy",
+      "70 kJ of energy",
+      "30 kJ of energy"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Borrowed energy",
+     "stem": "A seedling grows in the dark using starch stored in its seed. A student says the seedling creates the energy for growth because it gets larger. Which correction is best?",
+     "correct": "It transforms energy stored in starch that was borrowed from its parent.",
+     "distractors": [
+      "It creates new energy as it grows, so the first law fails.",
+      "It obtains energy by releasing heat, then uses that heat for growth.",
+      "It destroys starch energy and replaces it with energy newly created inside."
+     ],
+     "why": "The seedling cannot create energy; it transforms chemical energy stored in seed starch, which was originally borrowed from the parent plant's food supply. Growth adds mass but does not create energy, and heat release is a loss, not a source.",
+     "n": 11,
+     "options": [
+      "It obtains energy by releasing heat, then uses that heat for growth.",
+      "It creates new energy as it grows, so the first law fails.",
+      "It destroys starch energy and replaces it with energy newly created inside.",
+      "It transforms energy stored in starch that was borrowed from its parent."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "First law measurement",
+     "stem": "A student wants to test whether a yeast culture obeys the first law of thermodynamics. She measures the chemical energy in the glucose before and after the experiment and the chemical energy stored in new yeast cells. Which additional measurement is essential?",
+     "correct": "Heat exchanged with the surroundings",
+     "distractors": [
+      "The number of cells produced",
+      "The concentration of each enzyme",
+      "The pH of the culture medium"
+     ],
+     "why": "The first law requires all energy to be accounted for, not destroyed; energy not left in glucose or cells must appear as heat or another output. Counting only chemical energy treats heat as lost energy.",
+     "n": 12,
+     "options": [
+      "Heat exchanged with the surroundings",
+      "The concentration of each enzyme",
+      "The pH of the culture medium",
+      "The number of cells produced"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Efficiency comparison",
+     "stem": "Two cell cultures receive nutrient energy for one hour. Culture X takes in 200 kJ and captures 140 kJ in ATP; culture Y takes in 300 kJ and captures 180 kJ in ATP. Which conclusion is best supported?",
+     "correct": "X is more efficient, and both must release heat.",
+     "distractors": [
+      "Y is more efficient, and both must release heat.",
+      "X is more efficient, and neither need release heat.",
+      "Y is more efficient, and neither need release heat."
+     ],
+     "why": "Culture X captures 70% of its input while Y captures 60%, so X is more efficient; the second law still requires some energy to leave as heat. A larger absolute ATP capture does not mean higher efficiency.",
+     "n": 13,
+     "options": [
+      "Y is more efficient, and both must release heat.",
+      "Y is more efficient, and neither need release heat.",
+      "X is more efficient, and both must release heat.",
+      "X is more efficient, and neither need release heat."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Domain inference",
+     "stem": "A microscope shows that a newly isolated single-celled organism has no nucleus. In the lab it runs glycolysis followed by oxidative phosphorylation in the usual order. Which conclusion about its domain is best supported?",
+     "correct": "It could be either an archaeon or bacterium.",
+     "distractors": [
+      "It must be a eukaryote with a nucleus.",
+      "It must be a bacterium, not an archaeon.",
+      "It cannot belong to any of the domains."
+     ],
+     "why": "No nucleus makes it a prokaryote, and both Archaea and Bacteria are prokaryotes; the shared pathway does not separate those domains. Assuming no nucleus means bacterium ignores Archaea.",
+     "n": 14,
+     "options": [
+      "It could be either an archaeon or bacterium.",
+      "It cannot belong to any of the domains.",
+      "It must be a eukaryote with a nucleus.",
+      "It must be a bacterium, not an archaeon."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Convergent pathway",
+     "stem": "A cell's metabolic map shows A → B, X → B, and B → C. The cell is given X but cannot take up A. If the enzymes for X → B and B → C work normally, which outcome is most likely?",
+     "correct": "C is still made from X through B.",
+     "distractors": [
+      "C cannot be made because A is absent.",
+      "B accumulates because the step to C stops.",
+      "A accumulates inside because its uptake is blocked."
+     ],
+     "why": "X can be converted to B, and B is then the reactant for B → C, so C still forms without A. Treating A as the only required starting material misreads the converging map.",
+     "n": 15,
+     "options": [
+      "C is still made from X through B.",
+      "A accumulates inside because its uptake is blocked.",
+      "C cannot be made because A is absent.",
+      "B accumulates because the step to C stops."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pathway order",
+     "stem": "A cell is fed labeled X. After one minute, the label appears first in B and then in C. When the cell is instead fed labeled C directly, no label appears in X. Which pathway order is best supported?",
+     "correct": "X → B → C",
+     "distractors": [
+      "C → B → X",
+      "B → X → C",
+      "X → C → B"
+     ],
+     "why": "Label moves from X to B to C in that order, and label on C does not move backward to X, so each product is the next reactant in a one-way sequence. Reversibility is not supported.",
+     "n": 16,
+     "options": [
+      "B → X → C",
+      "C → B → X",
+      "X → B → C",
+      "X → C → B"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Waste removal rate",
+     "stem": "A cell produces waste at 3 units per hour and exports waste at 2 units per hour. If production and export stay constant, how much waste has accumulated inside the cell after 6 hours?",
+     "correct": "6 units",
+     "distractors": [
+      "3 units",
+      "12 units",
+      "18 units"
+     ],
+     "why": "The cell retains 3 − 2 = 1 unit per hour, so 6 units accumulate in 6 hours; waste removal is a requirement of living things. Using total production (18) or export (12) ignores net accumulation.",
+     "n": 17,
+     "options": [
+      "12 units",
+      "3 units",
+      "18 units",
+      "6 units"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Energy coupling",
+     "stem": "In a cell, reaction P releases 30 kJ and reaction Q requires 25 kJ. When the two are coupled, Q proceeds and the cell warms slightly. Which explanation is best?",
+     "correct": "Some of P's energy leaves as heat.",
+     "distractors": [
+      "Q releases the extra energy as heat.",
+      "Coupling destroys energy, violating the first law.",
+      "P and Q must share one enzyme."
+     ],
+     "why": "Coupling transfers energy from P to power Q, but the transfer is not perfectly efficient, so some energy leaves as heat. Coupling does not let Q release energy or require one shared enzyme.",
+     "n": 18,
+     "options": [
+      "Q releases the extra energy as heat.",
+      "P and Q must share one enzyme.",
+      "Coupling destroys energy, violating the first law.",
+      "Some of P's energy leaves as heat."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Entropy accounting",
+     "stem": "A cell pumps calcium ions into a small compartment, creating a steep gradient. The surrounding medium warms slightly. A student says the cell has locally decreased disorder, so the second law is violated. Which response is best?",
+     "correct": "Total disorder still increases because heat is released.",
+     "distractors": [
+      "Total disorder decreases because ions become more ordered.",
+      "Energy is destroyed when ions move against a gradient.",
+      "The cell created energy to move the ions uphill."
+     ],
+     "why": "The second law applies to the cell plus surroundings; heat released during pumping raises total disorder even if ions are locally ordered. Local order does not mean energy was destroyed or created.",
+     "n": 19,
+     "options": [
+      "The cell created energy to move the ions uphill.",
+      "Total disorder still increases because heat is released.",
+      "Total disorder decreases because ions become more ordered.",
+      "Energy is destroyed when ions move against a gradient."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Energy requirement",
+     "stem": "A microscopic organism takes in nutrients, releases waste, is made of cells, and keeps its internal pH near 7.2. In a sealed chamber with no new nutrients, its stored energy falls steadily and it eventually stops moving. Which requirement best explains the failure?",
+     "correct": "Obtaining more energy than it uses",
+     "distractors": [
+      "Maintaining a stable internal chemical environment",
+      "Being composed of many living cells",
+      "Removing waste before it accumulates inside"
+     ],
+     "why": "With no new nutrient input, stored energy is consumed while the organism still uses energy, so it fails the requirement that energy input exceed output. Its pH, cell structure, and waste release are not the immediate problem.",
+     "n": 20,
+     "options": [
+      "Being composed of many living cells",
+      "Removing waste before it accumulates inside",
+      "Obtaining more energy than it uses",
+      "Maintaining a stable internal chemical environment"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Energy transformation",
+     "stem": "A leaf is sealed in a transparent chamber with carbon dioxide and water and then illuminated. Starch increases in the leaf, and the chamber warms slightly. Which statement best accounts for these observations?",
+     "correct": "Light energy becomes bond energy and heat.",
+     "distractors": [
+      "The leaf creates energy stored as starch.",
+      "Light energy is destroyed as bonds form.",
+      "Starch stores no energy because it is matter."
+     ],
+     "why": "The first law says light energy is transformed, not created; some becomes chemical bonds in starch and some dissipates as heat. Claiming light is destroyed or starch lacks energy misstates conservation.",
+     "n": 21,
+     "options": [
+      "Light energy becomes bond energy and heat.",
+      "Light energy is destroyed as bonds form.",
+      "The leaf creates energy stored as starch.",
+      "Starch stores no energy because it is matter."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pathway energy conservation",
+     "stem": "A cell can convert nutrient N to product P in one reaction that releases 80 kJ as heat, or through six enzyme-catalyzed steps that release 8 kJ as heat each and capture the rest in carrier molecules. Which statement best explains the six-step route's advantage?",
+     "correct": "It captures more energy and releases less heat.",
+     "distractors": [
+      "It creates extra energy for the cell to store.",
+      "It destroys energy so the cell will not overheat.",
+      "It hides extra energy inside the enzymes themselves."
+     ],
+     "why": "Running reactions in sequence conserves energy and lowers the energy released to the environment as heat; one reaction wastes all 80 kJ as heat. The steps do not create or destroy energy, and enzymes do not hide it.",
+     "n": 22,
+     "options": [
+      "It hides extra energy inside the enzymes themselves.",
+      "It destroys energy so the cell will not overheat.",
+      "It creates extra energy for the cell to store.",
+      "It captures more energy and releases less heat."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Entropy and the second law",
+     "stem": "For four isolated trials, a sensor reports the change in total disorder (entropy) of each cell plus its surroundings: -4, 0, +2, +7 units. Which reported change is impossible under the second law of thermodynamics?",
+     "correct": "Total disorder falls by four units",
+     "distractors": [
+      "Total disorder stays at unchanged level",
+      "Total disorder rises by two units",
+      "Total disorder rises by seven units"
+     ],
+     "why": "The second law requires total disorder of a cell plus surroundings to increase when energy is used; a decrease would reverse entropy. The -4 reading mistakes local ordering for a violation.",
+     "n": 23,
+     "options": [
+      "Total disorder stays at unchanged level",
+      "Total disorder rises by seven units",
+      "Total disorder rises by two units",
+      "Total disorder falls by four units"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Energy coupling",
+     "stem": "Four coupled pairs are tested: an exergonic reaction releases energy, an endergonic reaction requires energy, and each row gives released/required/heat (kJ) and whether product forms: Pair 1 50/40/10 yes; Pair 2 40/50/0 yes; Pair 3 60/20/40 yes; Pair 4 30/10/20 yes. Which pair's result is impossible?",
+     "correct": "Pair 2",
+     "distractors": [
+      "Pair 1",
+      "Pair 3",
+      "Pair 4"
+     ],
+     "why": "In Pair 2 the released energy is less than the energy required, and no heat is lost, so the product cannot form. The other pairs have released energy at least equal to required energy plus heat.",
+     "n": 24,
+     "options": [
+      "Pair 1",
+      "Pair 2",
+      "Pair 3",
+      "Pair 4"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Internal pH homeostasis",
+     "stem": "Four cells sit in baths at pH 7, 5, 3, and 9. Each keeps its internal pH near 7.2, and each uses ATP for proton transport at 2, 6, 10, and 5 units per minute, respectively. Which conclusion is best supported?",
+     "correct": "Proton transport costs rise with the pH gap",
+     "distractors": [
+      "Proton transport costs fall with the pH gap",
+      "Proton transport costs stay equal at every pH",
+      "Proton transport stops whenever the pH gap widens"
+     ],
+     "why": "Cells farthest from pH 7.2 spend the most ATP on proton transport, showing that holding internal pH stable requires energy. The equal-cost option assumes stability is free.",
+     "n": 25,
+     "options": [
+      "Proton transport stops whenever the pH gap widens",
+      "Proton transport costs fall with the pH gap",
+      "Proton transport costs stay equal at every pH",
+      "Proton transport costs rise with the pH gap"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Energy input and output",
+     "stem": "Four isolated cells produce and consume ATP over one hour: Cell 1 produces 90 and uses 85; Cell 2 produces 80 and uses 80; Cell 3 produces 70 and uses 75; Cell 4 produces 100 and uses 105. Which cell is the only one with a net positive ATP balance?",
+     "correct": "Cell 1",
+     "distractors": [
+      "Cell 2",
+      "Cell 3",
+      "Cell 4"
+     ],
+     "why": "Only Cell 1 produces more ATP than it consumes; equal or negative balance cannot keep the cell running because energy input must exceed output. The exact-balance option reflects the misconception that perfect balance is healthy.",
+     "n": 26,
+     "options": [
+      "Cell 2",
+      "Cell 1",
+      "Cell 3",
+      "Cell 4"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Membrane transport",
+     "stem": "A pond cell's cytoplasm contains 120 units K+, 15 units glucose, and 4 units waste; pond water contains 5 units K+, 8 units glucose, and 20 units waste. After a drug blocks membrane transport proteins, all three internal values shift toward the pond values and the cell stops working. Which conclusion is best supported?",
+     "correct": "Membrane proteins maintain internal concentrations different from pond",
+     "distractors": [
+      "Pond water keeps all cell contents equal to itself",
+      "The drug supplies energy so transport proteins stop working",
+      "Diffusion alone explains these contents without transport proteins"
+     ],
+     "why": "Before the drug, internal K+, glucose, and waste differ sharply from pond water because membrane proteins control entry and exit; blocking them collapses the gradients. The diffusion-only option ignores selective permeability.",
+     "n": 27,
+     "options": [
+      "The drug supplies energy so transport proteins stop working",
+      "Membrane proteins maintain internal concentrations different from pond",
+      "Diffusion alone explains these contents without transport proteins",
+      "Pond water keeps all cell contents equal to itself"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Waste removal",
+     "stem": "A cell produces 8 units of waste per minute. Its membrane pumps export waste at 8 units per minute at first, but after a poison blocks ATP production, export falls to 2 units per minute while production stays at 8. After 10 minutes, what is the most direct conclusion?",
+     "correct": "Waste accumulates because export now lags behind production",
+     "distractors": [
+      "Waste export is independent of the cell's energy supply",
+      "Waste production will fall to match export rate",
+      "The cell remains stable because waste is still leaving"
+     ],
+     "why": "Waste is produced faster than it is exported, so it builds up inside; the poison shows waste removal depends on energy and membrane pumps. The still-leaving option confuses any export with sufficient export.",
+     "n": 28,
+     "options": [
+      "Waste production will fall to match export rate",
+      "Waste export is independent of the cell's energy supply",
+      "The cell remains stable because waste is still leaving",
+      "Waste accumulates because export now lags behind production"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Metabolic pathway order",
+     "stem": "Three cell-free mixtures are tested. Mixture 1 has enzyme 1 only: S falls and M rises. Mixture 2 has enzyme 2 only: S is unchanged and no P forms. Mixture 3 has both enzymes: S falls, M stays low, and P rises. Which conclusion is best supported?",
+     "correct": "Enzyme 1 makes the molecule enzyme 2 consumes",
+     "distractors": [
+      "Enzyme 2 makes the molecule enzyme 1 consumes",
+      "Enzyme 1 and enzyme 2 act on unrelated molecules",
+      "Enzyme 2 blocks enzyme 1 from making its molecule"
+     ],
+     "why": "M accumulates when only enzyme 1 is present, and P appears only when both enzymes are present, so M is the intermediate made by enzyme 1 and consumed by enzyme 2. The unrelated option treats intermediates as waste.",
+     "n": 29,
+     "options": [
+      "Enzyme 1 makes the molecule enzyme 2 consumes",
+      "Enzyme 1 and enzyme 2 act on unrelated molecules",
+      "Enzyme 2 makes the molecule enzyme 1 consumes",
+      "Enzyme 2 blocks enzyme 1 from making its molecule"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Metabolism",
+     "stem": "In one hour, a cell carries out four measured reactions: glucose breakdown releases 120 kJ, protein assembly uses 50 kJ, lipid storage uses 30 kJ, and waste export uses 10 kJ. Which statement best describes the cell's metabolism?",
+     "correct": "All four reactions together are the cell's metabolism",
+     "distractors": [
+      "Only glucose breakdown counts as the cell's metabolism",
+      "Only the reactions that use energy count as metabolism",
+      "Only reactions releasing heat count as the cell's metabolism"
+     ],
+     "why": "Metabolism is all the reactions in a living thing, including both energy-releasing breakdown and energy-requiring synthesis and transport. The only-breakdown option reflects the common misconception that metabolism means catabolism alone.",
+     "n": 30,
+     "options": [
+      "Only the reactions that use energy count as metabolism",
+      "All four reactions together are the cell's metabolism",
+      "Only glucose breakdown counts as the cell's metabolism",
+      "Only reactions releasing heat count as the cell's metabolism"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Conserved pathways",
+     "stem": "A comparison table shows glycolysis followed by oxidative phosphorylation, in that same order, in representative Archaea, Bacteria, and Eukarya. Which conclusion about these pathways is best supported?",
+     "correct": "They were inherited from a common ancestor",
+     "distractors": [
+      "They evolved independently in the three domains",
+      "They are the most efficient pathways possible",
+      "They occur only in cells with nuclei"
+     ],
+     "why": "Finding the same pathways in the same order across all three domains supports inheritance from a common ancestor rather than separate evolution or optimal efficiency. The nucleus option wrongly equates Eukarya-only traits with all life.",
+     "n": 31,
+     "options": [
+      "They are the most efficient pathways possible",
+      "They were inherited from a common ancestor",
+      "They occur only in cells with nuclei",
+      "They evolved independently in the three domains"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "First law of thermodynamics",
+     "stem": "A sealed flask holds glucose, buffer, and yeast. Initially glucose holds 300 kJ. After one hour, glucose holds 180 kJ, heat in the flask is 70 kJ, and new yeast material holds 50 kJ. A second flask with boiled yeast shows no changes. Which conclusion is best supported?",
+     "correct": "Live yeast transformed glucose energy into heat and stored material",
+     "distractors": [
+      "Live yeast created new energy while boiled yeast destroyed energy",
+      "Boiled yeast changed glucose energy into heat and stored material",
+      "Neither flask changed energy because sealed flasks conserve all matter"
+     ],
+     "why": "The 120 kJ lost from glucose equals 70 kJ heat plus 50 kJ stored in new material, so energy was transformed, not created; boiled yeast did nothing. The created-energy option mistakes growth for energy creation.",
+     "n": 32,
+     "options": [
+      "Live yeast transformed glucose energy into heat and stored material",
+      "Boiled yeast changed glucose energy into heat and stored material",
+      "Live yeast created new energy while boiled yeast destroyed energy",
+      "Neither flask changed energy because sealed flasks conserve all matter"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Made of cells",
+     "stem": "Four samples are tested. Sample 1 is one intact bacterium. Sample 2 is a cell-free extract that releases heat while breaking down nutrients. Sample 3 is a tissue containing many cells. Sample 4 is a salt crystal that grows in solution. Which samples satisfy the requirement that living things are made of cells?",
+     "correct": "Samples 1 and 3 only",
+     "distractors": [
+      "Samples 1, 2, and 3",
+      "Samples 2 and 4 only",
+      "Samples 1, 2, 3, and 4"
+     ],
+     "why": "Only the intact bacterium and the tissue are made of cells; a cell-free extract and a growing crystal do not meet that requirement even if they show activity. The all-samples option treats heat release or growth as proof of life.",
+     "n": 33,
+     "options": [
+      "Samples 1, 2, 3, and 4",
+      "Samples 1 and 3 only",
+      "Samples 1, 2, and 3",
+      "Samples 2 and 4 only"
+     ],
+     "answer": "B"
+    }
+   ]
   }
  ],
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "First law of thermodynamics",
-   "stem": "A mouse, food, and air are sealed inside an insulated chamber. Over an hour the mouse moves, food is digested, and the air warms, while no energy crosses the walls. The total energy in the chamber is unchanged. Which principle best explains this observation?",
-   "correct": "First law: energy is conserved and only transformed.",
+   "unit": "Energy budgets",
+   "stem": "A cell performs 60 kJ of useful work and excretes 25 kJ of waste products. It also must release heat. Which nutrient energy input could keep it running indefinitely without using stored reserves?",
+   "correct": "100 kJ of nutrient energy",
    "distractors": [
-    "Second law: energy is destroyed when heat forms.",
-    "First law: living things create energy from food.",
-    "Second law: heat is always conserved while motion disappears."
+    "70 kJ of nutrient energy",
+    "80 kJ of nutrient energy",
+    "85 kJ of nutrient energy"
    ],
-   "why": "The chamber's total energy stays constant because chemical energy becomes motion and heat, so nothing is created or destroyed. The creation option exploits the idea that life makes energy; the destruction option treats heat as lost energy.",
+   "why": "Work plus waste is already 85 kJ, and heat loss is unavoidable, so input must exceed 85 kJ. The wrong options treat output as equal to or less than input, ignoring heat.",
    "n": 1,
    "options": [
-    "First law: living things create energy from food.",
-    "First law: energy is conserved and only transformed.",
-    "Second law: energy is destroyed when heat forms.",
-    "Second law: heat is always conserved while motion disappears."
+    "85 kJ of nutrient energy",
+    "70 kJ of nutrient energy",
+    "100 kJ of nutrient energy",
+    "80 kJ of nutrient energy"
    ],
-   "answer": "B"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Entropy and energy dissipation",
-   "stem": "A falling weight turns a paddle in a tank of water. The weight slows to a stop and the water warms slightly. No mechanism in the tank can raise the weight back to its original height. Which principle best explains this?",
-   "correct": "Second law: useful energy dissipated as heat, raising entropy.",
+   "unit": "Energy coupling",
+   "stem": "A cell needs 40 kJ of energy to assemble a protein. A nearby exergonic reaction releases exactly 40 kJ. A student claims coupling these two reactions can power the assembly with no heat loss. Which correction is best?",
+   "correct": "Coupling cannot be 100% efficient; some energy is lost as heat, so more than 40 kJ is needed.",
    "distractors": [
-    "First law: the weight's energy was destroyed by friction.",
-    "First law: the water created heat energy from nothing.",
-    "Second law: the water's heat cannot spread to cooler water."
+    "Coupling can be 100% efficient; all 40 kJ is stored in the protein with no heat ever lost.",
+    "Coupling cannot be 100% efficient; the reaction releases no heat, so exactly 40 kJ is needed for assembly.",
+    "Coupling can be 100% efficient; the missing energy is destroyed, so exactly 40 kJ alone powers the assembly."
    ],
-   "why": "The weight's motion ends as dispersed heat, so the water's entropy rises and that energy cannot be fully reused. The first-law options confuse conservation with creation or destruction; the last reverses heat spreading.",
+   "why": "No transformation is 100% efficient; even a coupled exergonic reaction loses some energy as heat, so an exact 40 kJ release cannot supply a full 40 kJ task. The wrong options claim zero heat loss or destroyed energy.",
    "n": 2,
    "options": [
-    "First law: the water created heat energy from nothing.",
-    "Second law: the water's heat cannot spread to cooler water.",
-    "First law: the weight's energy was destroyed by friction.",
-    "Second law: useful energy dissipated as heat, raising entropy."
+    "Coupling cannot be 100% efficient; some energy is lost as heat, so more than 40 kJ is needed.",
+    "Coupling can be 100% efficient; the missing energy is destroyed, so exactly 40 kJ alone powers the assembly.",
+    "Coupling can be 100% efficient; all 40 kJ is stored in the protein with no heat ever lost.",
+    "Coupling cannot be 100% efficient; the reaction releases no heat, so exactly 40 kJ is needed for assembly."
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Borrowed energy",
-   "stem": "An electric eel delivers a shock using energy stored from fish it ate. Those fish ate smaller organisms that lived on algae. Which statement best describes the energy the eel uses?",
-   "correct": "Borrowed energy originally captured from sunlight by algae.",
+   "unit": "Conservation of energy",
+   "stem": "A cell uses 30 kJ released from ATP hydrolysis to build a protein. During the process, 10 kJ leaves the cell as heat. Assuming no other energy losses, how much energy is stored in the new protein's bonds?",
+   "correct": "20 kJ",
    "distractors": [
-    "Energy created inside the eel when its cells fire.",
-    "Energy destroyed during digestion and recreated by muscles.",
-    "Energy borrowed from sunlight but made by the fish."
+    "10 kJ",
+    "30 kJ",
+    "40 kJ"
    ],
-   "why": "The eel's energy traces back to sunlight captured by algae and was transformed along the food chain, not created. One option invents creation, one destruction, and one misassigns sunlight capture to fish.",
+   "why": "By conservation, the 30 kJ input is split between 10 kJ heat and 20 kJ stored in the protein's new bonds. The 30 kJ option ignores heat loss, and 40 kJ wrongly adds heat to input.",
    "n": 3,
    "options": [
-    "Energy borrowed from sunlight but made by the fish.",
-    "Energy created inside the eel when its cells fire.",
-    "Energy destroyed during digestion and recreated by muscles.",
-    "Borrowed energy originally captured from sunlight by algae."
+    "30 kJ",
+    "40 kJ",
+    "10 kJ",
+    "20 kJ"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
    "unit": "Metabolic pathways",
-   "stem": "A metabolic map of a cell shows molecule W being made by one enzyme, then consumed by two different enzymes that start two separate branches. Which statement best describes W?",
-   "correct": "It is a shared intermediate linking metabolic pathways.",
+   "stem": "A cell's metabolic map shows A → B → C and B → D. A drug blocks only the enzyme that converts B to D. Which outcome best follows from this pathway organization?",
+   "correct": "C is still made, but D is not formed.",
    "distractors": [
-    "It is an enzyme that catalyzes both branch reactions.",
-    "It is a waste product cells must always excrete.",
-    "It is the final product of both metabolic branches."
+    "D is still made, but C is not formed.",
+    "C and D stop because B is not made.",
+    "A builds up because B cannot be converted onward."
    ],
-   "why": "W is the product of one step and the reactant for two later steps, so it links branches as an intermediate. Calling it an enzyme, waste, or final product misreads the pathway map.",
+   "why": "Blocking only the B → D branch leaves the main A → B → C route able to make C, while D cannot be produced. The wrong options assume B is not made or that both branches share the blocked step.",
    "n": 4,
    "options": [
-    "It is the final product of both metabolic branches.",
-    "It is a shared intermediate linking metabolic pathways.",
-    "It is a waste product cells must always excrete.",
-    "It is an enzyme that catalyzes both branch reactions."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Energy coupling",
-   "stem": "A cell builds a long protein, an energy-requiring process, while breaking high-energy bonds that release energy. The two reactions are paired so the protein still forms. Which term best describes this pairing and its benefit?",
-   "correct": "Energy coupling; the exergonic reaction powers the endergonic one.",
-   "distractors": [
-    "Metabolism; separate pathways share one enzyme for both reactions.",
-    "Entropy; disorder from one reaction drives the other reaction forward.",
-    "Conservation; energy is destroyed in one reaction and recreated later."
-   ],
-   "why": "Coupling lets energy released by an exergonic reaction drive an endergonic one instead of escaping as heat. The enzyme-sharing option repeats the coupling misconception; entropy and destruction misuse the laws.",
-   "n": 5,
-   "options": [
-    "Metabolism; separate pathways share one enzyme for both reactions.",
-    "Entropy; disorder from one reaction drives the other reaction forward.",
-    "Energy coupling; the exergonic reaction powers the endergonic one.",
-    "Conservation; energy is destroyed in one reaction and recreated later."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Conserved pathways",
-   "stem": "A newly discovered microbe from deep rock has no nucleus but runs glycolysis followed by oxidative phosphorylation, in that order. What is the most reasonable inference about these pathways?",
-   "correct": "They are conserved and point to common ancestry.",
-   "distractors": [
-    "They are the most efficient possible metabolic pathways.",
-    "They occur only in prokaryotes and never in eukaryotes.",
-    "They prove this microbe is really a eukaryote."
-   ],
-   "why": "Glycolysis and oxidative phosphorylation occur in the same order across all three domains, suggesting conserved inheritance rather than maximal efficiency. The other options misread conservation as efficiency, domain restriction, or eukaryotic identity.",
-   "n": 6,
-   "options": [
-    "They are conserved and point to common ancestry.",
-    "They prove this microbe is really a eukaryote.",
-    "They are the most efficient possible metabolic pathways.",
-    "They occur only in prokaryotes and never in eukaryotes."
+    "C is still made, but D is not formed.",
+    "C and D stop because B is not made.",
+    "A builds up because B cannot be converted onward.",
+    "D is still made, but C is not formed."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Stable internal environment",
-   "stem": "A kangaroo rat is active in a desert where air temperature swings widely. Its body temperature and blood pH stay within narrow ranges, and its cells keep working. Which requirement of living things does this best illustrate?",
-   "correct": "Maintaining a stable internal environment for enzymatic reactions.",
+   "unit": "Pathway energy accounting",
+   "stem": "On a cell's metabolic map, A → B releases 18 kJ, B → C requires 7 kJ, and C → D releases 12 kJ. Assuming no other losses, what is the net energy released by converting A to D?",
+   "correct": "23 kJ",
    "distractors": [
-    "Obtaining more energy than the organism uses each day.",
-    "Taking in nutrients and getting rid of cellular waste.",
-    "Being made of many specialized cells working together."
+    "37 kJ",
+    "13 kJ",
+    "7 kJ"
    ],
-   "why": "Holding temperature and pH steady despite outside swings is maintaining a stable internal environment, which keeps enzymes working. Energy intake, nutrient and waste handling, and cell makeup are different requirements.",
+   "why": "The net is 18 − 7 + 12 = 23 kJ; energy-requiring steps are subtracted and energy-releasing steps are added. The 37 kJ option adds all three values, ignoring that B → C requires input.",
+   "n": 5,
+   "options": [
+    "13 kJ",
+    "37 kJ",
+    "23 kJ",
+    "7 kJ"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Requirements of life",
+   "stem": "A crystal in a saturated solution grows by adding molecules and releases heat. It has no cells, no plasma membrane, and no enzymes. A student says it is alive because it grows and releases heat. Which requirement of living things is most clearly missing?",
+   "correct": "It is not made of living cells.",
+   "distractors": [
+    "It cannot obtain more energy than used.",
+    "It cannot release waste products to surroundings.",
+    "It cannot keep its internal temperature stable."
+   ],
+   "why": "The object lacks cells, so it fails the requirement that living things be made of cells; growth by adding molecules and heat release alone do not make it alive. The other options describe requirements not directly ruled out by the observations.",
+   "n": 6,
+   "options": [
+    "It cannot release waste products to surroundings.",
+    "It is not made of living cells.",
+    "It cannot obtain more energy than used.",
+    "It cannot keep its internal temperature stable."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Internal environment",
+   "stem": "A cell in a pond keeps internal pH near 7.2 and temperature near 37°C while the pond swings widely. A student says this stability shows the cell needs no energy. Which correction is best?",
+   "correct": "Stability requires energy, so the cell must keep taking in nutrients.",
+   "distractors": [
+    "Stability is automatic once the membrane is intact, needing no energy.",
+    "Stability means the cell has stopped metabolism and needs no nutrients.",
+    "Stability proves the cell creates energy to maintain its internal conditions."
+   ],
+   "why": "Holding pH and temperature steady while the pond changes requires work by transport proteins and enzymes, so the cell must continually obtain energy from nutrients. The wrong options treat stability as automatic or as evidence that energy is created or metabolism stops.",
    "n": 7,
    "options": [
-    "Being made of many specialized cells working together.",
-    "Obtaining more energy than the organism uses each day.",
-    "Maintaining a stable internal environment for enzymatic reactions.",
-    "Taking in nutrients and getting rid of cellular waste."
+    "Stability proves the cell creates energy to maintain its internal conditions.",
+    "Stability is automatic once the membrane is intact, needing no energy.",
+    "Stability requires energy, so the cell must keep taking in nutrients.",
+    "Stability means the cell has stopped metabolism and needs no nutrients."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
    "unit": "Nutrients and waste",
-   "stem": "A kidney cell continually takes in glucose and amino acids and releases carbon dioxide and urea across its membrane. Which pair of requirements of living things does this most directly demonstrate?",
-   "correct": "Taking in nutrients and eliminating waste products.",
+   "stem": "A cell can take in nutrients and keep its pH stable, but a blocked transporter prevents a waste molecule from leaving. A student says waste removal is optional. Which correction best follows from the requirements of living things?",
+   "correct": "Waste removal is required; buildup can disrupt the cell's internal environment.",
    "distractors": [
-    "Maintaining a stable internal environment and growing larger.",
-    "Obtaining more energy than used, and being cellular.",
-    "Reproducing new cells and responding to external stimuli."
+    "Waste removal is optional when nutrient intake supplies plenty of energy.",
+    "Waste removal matters only for multicellular organisms, not for single cells.",
+    "Waste removal is unnecessary because accumulated waste is converted to energy."
    ],
-   "why": "Glucose and amino acids are nutrients taken in; carbon dioxide and urea are wastes released. The other pairs name different requirements, such as homeostasis, energy balance, cell makeup, or responses not shown.",
+   "why": "Living things must get rid of waste; if a waste transporter is blocked, accumulation can upset internal pH and enzyme function. The wrong options treat waste disposal as optional, limited to multicellular life, or as an energy source.",
    "n": 8,
    "options": [
-    "Taking in nutrients and eliminating waste products.",
-    "Maintaining a stable internal environment and growing larger.",
-    "Reproducing new cells and responding to external stimuli.",
-    "Obtaining more energy than used, and being cellular."
+    "Waste removal is required; buildup can disrupt the cell's internal environment.",
+    "Waste removal is unnecessary because accumulated waste is converted to energy.",
+    "Waste removal is optional when nutrient intake supplies plenty of energy.",
+    "Waste removal matters only for multicellular organisms, not for single cells."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Metabolism",
-   "stem": "A plant carries out photosynthesis, cellular respiration, starch storage, and mineral uptake in different tissues. A student asks which of these counts as the plant's metabolism. Which answer is correct?",
-   "correct": "All of them together make up the plant's metabolism.",
+   "unit": "Domain conservation",
+   "stem": "A researcher compares metabolic maps from a bacterium, an archaeon, and a yeast. All three run glycolysis followed by oxidative phosphorylation in the same order. Which conclusion is best supported?",
+   "correct": "The shared pathway order suggests common ancestry.",
    "distractors": [
-    "Only the reactions that release energy count as metabolism.",
-    "Only photosynthesis and respiration count as the plant's metabolism.",
-    "Metabolism is one enzyme that speeds all four cellular processes."
+    "Each domain independently invented these two pathways.",
+    "All three organisms are the same species.",
+    "The shared order proves perfect pathway efficiency."
    ],
-   "why": "Metabolism means all the chemical reactions in a living thing, including photosynthesis, respiration, storage, and uptake. The other options wrongly limit metabolism to energy release or two processes, or call it one enzyme.",
+   "why": "Finding the same pathways in the same order across Archaea, Bacteria, and Eukarya points to inheritance from a common ancestor, not independent invention, identical species, or perfect efficiency.",
    "n": 9,
    "options": [
-    "All of them together make up the plant's metabolism.",
-    "Only photosynthesis and respiration count as the plant's metabolism.",
-    "Only the reactions that release energy count as metabolism.",
-    "Metabolism is one enzyme that speeds all four cellular processes."
+    "Each domain independently invented these two pathways.",
+    "All three organisms are the same species.",
+    "The shared pathway order suggests common ancestry.",
+    "The shared order proves perfect pathway efficiency."
    ],
-   "answer": "A"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Membrane control",
-   "stem": "A cell sits in pond water containing many dissolved substances. Its internal chemistry stays different from the pond because transport proteins in the plasma membrane admit some molecules and block others. Which requirement does this illustrate?",
-   "correct": "The plasma membrane controls what enters and leaves.",
+   "unit": "Sequential pathways",
+   "stem": "A cell converts 100 kJ of nutrient X to product Z through three enzyme-catalyzed steps. Each step releases 10 kJ as heat, and the rest is captured in carrier molecules. How much energy is captured?",
+   "correct": "70 kJ of energy",
    "distractors": [
-    "The cell obtains more energy than it uses daily.",
-    "The cell is made of many smaller living cells.",
-    "The cell releases heat and increases pond disorder."
+    "30 kJ of energy",
+    "10 kJ of energy",
+    "100 kJ of energy"
    ],
-   "why": "Selective transport keeps the cell's internal chemistry distinct from the pond, showing membrane control of entry and exit. The other options describe energy balance, cell composition, or entropy rather than this selective barrier.",
+   "why": "Three 10 kJ heat losses total 30 kJ, so 100 − 30 = 70 kJ is captured; sequencing reactions reduces heat release rather than destroying energy. The 30 kJ option counts only the heat lost.",
    "n": 10,
    "options": [
-    "The cell is made of many smaller living cells.",
-    "The plasma membrane controls what enters and leaves.",
-    "The cell releases heat and increases pond disorder.",
-    "The cell obtains more energy than it uses daily."
+    "10 kJ of energy",
+    "100 kJ of energy",
+    "70 kJ of energy",
+    "30 kJ of energy"
    ],
-   "answer": "B"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Energy input and output",
-   "stem": "A poison stops a cell's nutrient breakdown, but its ion pumps and repair enzymes keep using energy for several minutes. What must happen to the cell, and why?",
-   "correct": "It dies because energy output exceeds input.",
+   "unit": "Borrowed energy",
+   "stem": "A seedling grows in the dark using starch stored in its seed. A student says the seedling creates the energy for growth because it gets larger. Which correction is best?",
+   "correct": "It transforms energy stored in starch that was borrowed from its parent.",
    "distractors": [
-    "It grows because pumps create stored energy.",
-    "It stays healthy because stored energy lasts forever.",
-    "It becomes orderly because no heat is released."
+    "It creates new energy as it grows, so the first law fails.",
+    "It obtains energy by releasing heat, then uses that heat for growth.",
+    "It destroys starch energy and replaces it with energy newly created inside."
    ],
-   "why": "With no new energy input, continued output drains reserves until the cell can no longer maintain itself and dies. The other options assume energy can be created, stored indefinitely, or used without heat loss.",
+   "why": "The seedling cannot create energy; it transforms chemical energy stored in seed starch, which was originally borrowed from the parent plant's food supply. Growth adds mass but does not create energy, and heat release is a loss, not a source.",
    "n": 11,
    "options": [
-    "It stays healthy because stored energy lasts forever.",
-    "It grows because pumps create stored energy.",
-    "It dies because energy output exceeds input.",
-    "It becomes orderly because no heat is released."
+    "It obtains energy by releasing heat, then uses that heat for growth.",
+    "It creates new energy as it grows, so the first law fails.",
+    "It destroys starch energy and replaces it with energy newly created inside.",
+    "It transforms energy stored in starch that was borrowed from its parent."
    ],
-   "answer": "C"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Thermodynamics Laws",
-   "stem": "A student's notes say: 'The first law means cells must release heat, and the second law means energy cannot be destroyed.' Which correction best states both laws as they apply to a cell?",
-   "correct": "The first law says energy is conserved; the second says use increases disorder and heat.",
+   "unit": "First law measurement",
+   "stem": "A student wants to test whether a yeast culture obeys the first law of thermodynamics. She measures the chemical energy in the glucose before and after the experiment and the chemical energy stored in new yeast cells. Which additional measurement is essential?",
+   "correct": "Heat exchanged with the surroundings",
    "distractors": [
-    "The first law says use increases disorder; the second says energy is conserved as heat.",
-    "The first law says cells create heat; the second says disorder decreases whenever energy is used.",
-    "The first law says heat is destroyed; the second says energy is conserved while disorder falls."
+    "The number of cells produced",
+    "The concentration of each enzyme",
+    "The pH of the culture medium"
    ],
-   "why": "The first law is conservation, not heat production; the second law describes rising disorder and heat loss, not energy conservation. Swapping the two is the common misconception.",
+   "why": "The first law requires all energy to be accounted for, not destroyed; energy not left in glucose or cells must appear as heat or another output. Counting only chemical energy treats heat as lost energy.",
    "n": 12,
    "options": [
-    "The first law says cells create heat; the second says disorder decreases whenever energy is used.",
-    "The first law says use increases disorder; the second says energy is conserved as heat.",
-    "The first law says heat is destroyed; the second says energy is conserved while disorder falls.",
-    "The first law says energy is conserved; the second says use increases disorder and heat."
+    "Heat exchanged with the surroundings",
+    "The concentration of each enzyme",
+    "The pH of the culture medium",
+    "The number of cells produced"
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Entropy and Conservation",
-   "stem": "A student says that because metabolism makes a cell's molecules more disordered, some energy must have been destroyed, violating the first law. Which response best resolves this?",
-   "correct": "Energy is conserved but spreads as heat, so total disorder increases.",
+   "unit": "Efficiency comparison",
+   "stem": "Two cell cultures receive nutrient energy for one hour. Culture X takes in 200 kJ and captures 140 kJ in ATP; culture Y takes in 300 kJ and captures 180 kJ in ATP. Which conclusion is best supported?",
+   "correct": "X is more efficient, and both must release heat.",
    "distractors": [
-    "Energy is destroyed when disorder rises, but cells replace it from nutrients.",
-    "Energy is created as molecules disorder, keeping the cell's total energy constant.",
-    "Disorder falls when heat is released, restoring energy that was destroyed."
+    "Y is more efficient, and both must release heat.",
+    "X is more efficient, and neither need release heat.",
+    "Y is more efficient, and neither need release heat."
    ],
-   "why": "The first law conserves energy; the second law says used energy disperses as heat and disorder rises. 'Destroyed energy' confuses increasing entropy with loss of energy.",
+   "why": "Culture X captures 70% of its input while Y captures 60%, so X is more efficient; the second law still requires some energy to leave as heat. A larger absolute ATP capture does not mean higher efficiency.",
    "n": 13,
    "options": [
-    "Energy is conserved but spreads as heat, so total disorder increases.",
-    "Disorder falls when heat is released, restoring energy that was destroyed.",
-    "Energy is destroyed when disorder rises, but cells replace it from nutrients.",
-    "Energy is created as molecules disorder, keeping the cell's total energy constant."
+    "Y is more efficient, and both must release heat.",
+    "Y is more efficient, and neither need release heat.",
+    "X is more efficient, and both must release heat.",
+    "X is more efficient, and neither need release heat."
    ],
-   "answer": "A"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Domains and Conserved Pathways",
-   "stem": "A single-celled organism with a nucleus carries out glycolysis and oxidative phosphorylation. A student calls it a bacterium because it is unicellular. Which correction is best?",
-   "correct": "It belongs to Eukarya, since protists are eukaryotes; those pathways are widespread anyway.",
+   "unit": "Domain inference",
+   "stem": "A microscope shows that a newly isolated single-celled organism has no nucleus. In the lab it runs glycolysis followed by oxidative phosphorylation in the usual order. Which conclusion about its domain is best supported?",
+   "correct": "It could be either an archaeon or bacterium.",
    "distractors": [
-    "It belongs to Bacteria, since all unicellular organisms are prokaryotes despite the nucleus.",
-    "It belongs to Archaea, since Archaea are eukaryotes with nuclei and the same pathways.",
-    "It belongs to Eukarya, since all eukaryotes are single-celled and lack bacterial pathways."
+    "It must be a eukaryote with a nucleus.",
+    "It must be a bacterium, not an archaeon.",
+    "It cannot belong to any of the domains."
    ],
-   "why": "Eukarya includes protists, animals, plants, and fungi, while Bacteria and Archaea are prokaryotes; the pathways do not determine domain. Treating every unicellular organism as a bacterium confuses cell number with domain.",
+   "why": "No nucleus makes it a prokaryote, and both Archaea and Bacteria are prokaryotes; the shared pathway does not separate those domains. Assuming no nucleus means bacterium ignores Archaea.",
    "n": 14,
    "options": [
-    "It belongs to Eukarya, since all eukaryotes are single-celled and lack bacterial pathways.",
-    "It belongs to Archaea, since Archaea are eukaryotes with nuclei and the same pathways.",
-    "It belongs to Eukarya, since protists are eukaryotes; those pathways are widespread anyway.",
-    "It belongs to Bacteria, since all unicellular organisms are prokaryotes despite the nucleus."
+    "It could be either an archaeon or bacterium.",
+    "It cannot belong to any of the domains.",
+    "It must be a eukaryote with a nucleus.",
+    "It must be a bacterium, not an archaeon."
    ],
-   "answer": "C"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Waste and Internal Environment",
-   "stem": "A cell's waste is not removed, and its internal pH begins to fall; its enzymes slow and stop. Which requirement of living things is most directly failing here?",
-   "correct": "Removing waste to keep internal conditions stable for working enzymes.",
+   "unit": "Convergent pathway",
+   "stem": "A cell's metabolic map shows A → B, X → B, and B → C. The cell is given X but cannot take up A. If the enzymes for X → B and B → C work normally, which outcome is most likely?",
+   "correct": "C is still made from X through B.",
    "distractors": [
-    "Taking in nutrients to build new cells and release energy.",
-    "Being made of cells so membranes control all internal reactions.",
-    "Obtaining more energy than used so growth continues despite waste."
+    "C cannot be made because A is absent.",
+    "B accumulates because the step to C stops.",
+    "A accumulates inside because its uptake is blocked."
    ],
-   "why": "Waste retention shifts internal pH and disables enzymes, so the cell fails to maintain stable internal conditions. Treating waste removal as optional ignores that it protects internal chemistry.",
+   "why": "X can be converted to B, and B is then the reactant for B → C, so C still forms without A. Treating A as the only required starting material misreads the converging map.",
    "n": 15,
    "options": [
-    "Being made of cells so membranes control all internal reactions.",
-    "Obtaining more energy than used so growth continues despite waste.",
-    "Taking in nutrients to build new cells and release energy.",
-    "Removing waste to keep internal conditions stable for working enzymes."
+    "C is still made from X through B.",
+    "A accumulates inside because its uptake is blocked.",
+    "C cannot be made because A is absent.",
+    "B accumulates because the step to C stops."
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Membrane Control",
-   "stem": "A student claims a cell would be fine with a fully permeable membrane because its contents would simply equilibrate with the pond. Which requirement does this reasoning ignore?",
-   "correct": "The membrane must control entry and exit to maintain internal conditions.",
+   "unit": "Pathway order",
+   "stem": "A cell is fed labeled X. After one minute, the label appears first in B and then in C. When the cell is instead fed labeled C directly, no label appears in X. Which pathway order is best supported?",
+   "correct": "X → B → C",
    "distractors": [
-    "The cell must obtain more energy than it uses while equilibrating.",
-    "The cell must be made of many cells to control a pond.",
-    "The cell must remove all waste before it can equilibrate safely."
+    "C → B → X",
+    "B → X → C",
+    "X → C → B"
    ],
-   "why": "The plasma membrane selectively controls what enters and leaves, keeping internal conditions different from the pond. Full permeability would erase those conditions rather than make the cell healthy.",
+   "why": "Label moves from X to B to C in that order, and label on C does not move backward to X, so each product is the next reactant in a one-way sequence. Reversibility is not supported.",
    "n": 16,
    "options": [
-    "The cell must remove all waste before it can equilibrate safely.",
-    "The membrane must control entry and exit to maintain internal conditions.",
-    "The cell must obtain more energy than it uses while equilibrating.",
-    "The cell must be made of many cells to control a pond."
+    "B → X → C",
+    "C → B → X",
+    "X → B → C",
+    "X → C → B"
    ],
-   "answer": "B"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Energy Coupling",
-   "stem": "Reaction L releases energy and reaction M requires energy. When the cell couples them, M proceeds. A student says coupling must make both reactions energy-releasing. Which correction is best?",
-   "correct": "L remains energy-releasing and its released energy drives the energy-requiring M.",
+   "unit": "Waste removal rate",
+   "stem": "A cell produces waste at 3 units per hour and exports waste at 2 units per hour. If production and export stay constant, how much waste has accumulated inside the cell after 6 hours?",
+   "correct": "6 units",
    "distractors": [
-    "M becomes energy-releasing too, while L absorbs energy to stay balanced.",
-    "Both reactions absorb energy, with L's enzyme supplying the energy directly.",
-    "L and M merge into one reaction releasing energy without any enzyme."
+    "3 units",
+    "12 units",
+    "18 units"
    ],
-   "why": "Coupling pairs an exergonic reaction with an endergonic one, using the first's released energy to power the second; it does not convert both into energy-releasing reactions or merge them.",
+   "why": "The cell retains 3 − 2 = 1 unit per hour, so 6 units accumulate in 6 hours; waste removal is a requirement of living things. Using total production (18) or export (12) ignores net accumulation.",
    "n": 17,
    "options": [
-    "L remains energy-releasing and its released energy drives the energy-requiring M.",
-    "Both reactions absorb energy, with L's enzyme supplying the energy directly.",
-    "L and M merge into one reaction releasing energy without any enzyme.",
-    "M becomes energy-releasing too, while L absorbs energy to stay balanced."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Metabolic Pathway Intermediates",
-   "stem": "In a pathway, enzyme 1 makes B from A, enzyme 2 makes C from B, and enzyme 3 makes D from C. A student calls B and C waste because neither is the final product. Which correction is best?",
-   "correct": "B and C are intermediates; each is a product then the next step's reactant.",
-   "distractors": [
-    "B and C are waste; only molecules at the pathway's start and end matter.",
-    "B and C are enzymes; each speeds the next reaction but is not consumed.",
-    "B and C are energy carriers; each stores heat released by the preceding enzyme."
-   ],
-   "why": "In a sequential metabolic pathway, the product of one enzyme-catalyzed step is the reactant for the next, so B and C are intermediates rather than waste. Calling only endpoints meaningful misreads pathway organization.",
-   "n": 18,
-   "options": [
-    "B and C are enzymes; each speeds the next reaction but is not consumed.",
-    "B and C are waste; only molecules at the pathway's start and end matter.",
-    "B and C are intermediates; each is a product then the next step's reactant.",
-    "B and C are energy carriers; each stores heat released by the preceding enzyme."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Energy Budgets",
-   "stem": "A student claims a cell can release more energy than it takes in because it should be highly efficient. Which statement best explains why this cannot continue?",
-   "correct": "Output above input draws on stored energy; once depleted, the cell dies.",
-   "distractors": [
-    "Output above input shows efficiency above 100%, which cells can maintain indefinitely.",
-    "Output above input is normal because heat loss creates the extra energy used.",
-    "Output above input is harmless because living things can create energy when growing."
-   ],
-   "why": "Because every transformation loses heat, useful output depends on greater input; excess output must come from stored reserves and cannot last. The claim treats high efficiency as creating energy, which the first law forbids.",
-   "n": 19,
-   "options": [
-    "Output above input shows efficiency above 100%, which cells can maintain indefinitely.",
-    "Output above input draws on stored energy; once depleted, the cell dies.",
-    "Output above input is normal because heat loss creates the extra energy used.",
-    "Output above input is harmless because living things can create energy when growing."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Common Ancestry Evidence",
-   "stem": "A student finds the same glycolytic steps in the same order in a bacterium and a human cell and concludes they must be the same species. Which interpretation is better?",
-   "correct": "Shared conserved pathway suggests common ancestry, not identical species.",
-   "distractors": [
-    "Shared conserved pathway proves both cells use the fastest metabolism.",
-    "Shared conserved pathway shows neither cell can ever change metabolism.",
-    "Shared conserved pathway means both cells live in identical environments."
-   ],
-   "why": "Conservation of the same pathway in the same order across very different organisms points to common ancestry, not identical species, fastest metabolism, or identical environments.",
-   "n": 20,
-   "options": [
-    "Shared conserved pathway suggests common ancestry, not identical species.",
-    "Shared conserved pathway shows neither cell can ever change metabolism.",
-    "Shared conserved pathway means both cells live in identical environments.",
-    "Shared conserved pathway proves both cells use the fastest metabolism."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Cell Requirement",
-   "stem": "A student says a single bacterium cannot be considered alive because it is not made of many cells like a plant. Which correction best follows from the requirements covered?",
-   "correct": "Being made of cells includes being one cell, so a bacterium qualifies.",
-   "distractors": [
-    "Being made of cells means having tissues, so a bacterium does not qualify.",
-    "A bacterium qualifies only when it joins a colony of many cells.",
-    "A bacterium qualifies only if its cells form many tissues and organs."
-   ],
-   "why": "The requirement is to be made of cells; a bacterium is a single cell and therefore meets it. Requiring many cells or tissues confuses the basic requirement with more complex organization.",
-   "n": 21,
-   "options": [
-    "A bacterium qualifies only if its cells form many tissues and organs.",
-    "Being made of cells means having tissues, so a bacterium does not qualify.",
-    "Being made of cells includes being one cell, so a bacterium qualifies.",
-    "A bacterium qualifies only when it joins a colony of many cells."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Metabolism Definition",
-   "stem": "A student studying a cell says its metabolism consists only of the reactions that break down food and release energy. Which correction is most accurate?",
-   "correct": "Metabolism includes all cellular reactions, including energy-requiring synthesis.",
-   "distractors": [
-    "Metabolism includes only reactions building molecules and storing energy.",
-    "Metabolism includes all reactions, but only heat-releasing ones count.",
-    "Metabolism includes only coupled reactions, since others waste energy."
-   ],
-   "why": "Metabolism is all the reactions in a living thing, both energy-releasing breakdown and energy-requiring building. Restricting it to breakdown mistakes one part for the whole set.",
-   "n": 22,
-   "options": [
-    "Metabolism includes all reactions, but only heat-releasing ones count.",
-    "Metabolism includes only coupled reactions, since others waste energy.",
-    "Metabolism includes all cellular reactions, including energy-requiring synthesis.",
-    "Metabolism includes only reactions building molecules and storing energy."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "First law of thermodynamics",
-   "stem": "Which measured result, if confirmed, would directly violate the first law of thermodynamics for a cell?",
-   "correct": "A cell stores 100 kJ after taking in only 80 kJ with no other source.",
-   "distractors": [
-    "A cell converts 100 kJ chemical energy into 60 kJ work and 40 kJ heat.",
-    "A cell releases 100 kJ heat after taking in 120 kJ nutrients and storing 20 kJ.",
-    "A plant stores 80 kJ after absorbing 200 kJ light and releasing 120 kJ heat."
-   ],
-   "why": "The first law says energy cannot be created, so storing 100 kJ from only 80 kJ with no other input would require creating 20 kJ. The balanced options conserve energy, while the misconception is that cells can create energy.",
-   "n": 23,
-   "options": [
-    "A cell converts 100 kJ chemical energy into 60 kJ work and 40 kJ heat.",
-    "A cell releases 100 kJ heat after taking in 120 kJ nutrients and storing 20 kJ.",
-    "A plant stores 80 kJ after absorbing 200 kJ light and releasing 120 kJ heat.",
-    "A cell stores 100 kJ after taking in only 80 kJ with no other source."
+    "12 units",
+    "3 units",
+    "18 units",
+    "6 units"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
    "unit": "Energy coupling",
-   "stem": "In a cell, reaction X releases 150 kJ and reaction Y requires 110 kJ. When X and Y are coupled, Y proceeds using energy from X. Assuming no other losses, how much energy from X remains as heat?",
-   "correct": "40 kJ of heat",
+   "stem": "In a cell, reaction P releases 30 kJ and reaction Q requires 25 kJ. When the two are coupled, Q proceeds and the cell warms slightly. Which explanation is best?",
+   "correct": "Some of P's energy leaves as heat.",
    "distractors": [
-    "150 kJ of heat",
-    "110 kJ of heat",
-    "260 kJ of heat total"
+    "Q releases the extra energy as heat.",
+    "Coupling destroys energy, violating the first law.",
+    "P and Q must share one enzyme."
    ],
-   "why": "Coupling channels 110 kJ into Y, leaving 150 minus 110, or 40 kJ, to dissipate as heat. The misconception is that all released energy can power the coupled reaction or simply disappear.",
-   "n": 24,
+   "why": "Coupling transfers energy from P to power Q, but the transfer is not perfectly efficient, so some energy leaves as heat. Coupling does not let Q release energy or require one shared enzyme.",
+   "n": 18,
    "options": [
-    "40 kJ of heat",
-    "150 kJ of heat",
-    "260 kJ of heat total",
-    "110 kJ of heat"
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Energy balance",
-   "stem": "A cell uses energy at 12 kJ per hour and takes in nutrients supplying 9 kJ per hour. It has 24 kJ of stored energy available. If these rates stay constant, how long can it continue before its stored energy runs out?",
-   "correct": "About 8 hours",
-   "distractors": [
-    "About 2 hours",
-    "About 24 hours",
-    "It never runs out"
-   ],
-   "why": "The cell spends 3 kJ more per hour than it takes in, so 24 divided by 3 gives 8 hours. The misconception is that output may exceed input indefinitely, which would exhaust stored energy.",
-   "n": 25,
-   "options": [
-    "It never runs out",
-    "About 8 hours",
-    "About 2 hours",
-    "About 24 hours"
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Metabolic pathways",
-   "stem": "In a cell, enzyme 1 converts A to B and enzyme 2 converts B to C. Enzyme 1 is removed, but B is supplied from outside. Which outcome is most likely?",
-   "correct": "C is still made because enzyme 2 uses supplied B.",
-   "distractors": [
-    "C stops because enzyme 1 is required for every later step.",
-    "C is made because enzyme 2 converts A directly to C.",
-    "B accumulates and C cannot form because pathways cannot be bypassed."
-   ],
-   "why": "The product of step 1 is the reactant of step 2, so supplying B lets enzyme 2 make C even without enzyme 1. The misconception is that a pathway cannot be entered at an intermediate.",
-   "n": 26,
-   "options": [
-    "C stops because enzyme 1 is required for every later step.",
-    "B accumulates and C cannot form because pathways cannot be bypassed.",
-    "C is still made because enzyme 2 uses supplied B.",
-    "C is made because enzyme 2 converts A directly to C."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Second law of thermodynamics",
-   "stem": "A cell captures 65% of nutrient energy in ATP and releases 35% as heat. Which statement best explains the 35%?",
-   "correct": "No transformation is 100% efficient, so some energy always dissipates as heat.",
-   "distractors": [
-    "The first law is violated because that 35% of energy is destroyed.",
-    "The released heat increases cellular order and therefore lowers total entropy everywhere.",
-    "The cell could capture all 100% if its enzymes were perfectly efficient catalysts."
-   ],
-   "why": "The second law requires energy use to increase disorder, with part always lost as heat, so no transformation is perfectly efficient. The misconceptions are that heat increases order or that perfect enzymes would eliminate the loss.",
-   "n": 27,
-   "options": [
-    "No transformation is 100% efficient, so some energy always dissipates as heat.",
-    "The released heat increases cellular order and therefore lowers total entropy everywhere.",
-    "The cell could capture all 100% if its enzymes were perfectly efficient catalysts.",
-    "The first law is violated because that 35% of energy is destroyed."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Internal environment",
-   "stem": "A cell spends energy pumping protons out so its internal pH stays near 7.2, allowing its enzymes to work. When nutrient breakdown is blocked, proton pumping slows and internal pH falls. Which two requirements of living things are most clearly linked here?",
-   "correct": "Obtaining enough energy and maintaining a stable internal environment.",
-   "distractors": [
-    "Creating new energy and the ability to grow much larger.",
-    "Taking in nutrients and being made of many cells.",
-    "Removing waste and keeping all internal conditions exactly unchanged."
-   ],
-   "why": "Proton pumping uses energy from nutrient breakdown to hold pH in the range enzymes need, linking energy acquisition with stable internal conditions. The distractors assume cells create energy or confuse stability with total constancy.",
-   "n": 28,
-   "options": [
-    "Creating new energy and the ability to grow much larger.",
-    "Taking in nutrients and being made of many cells.",
-    "Removing waste and keeping all internal conditions exactly unchanged.",
-    "Obtaining enough energy and maintaining a stable internal environment."
+    "Q releases the extra energy as heat.",
+    "P and Q must share one enzyme.",
+    "Coupling destroys energy, violating the first law.",
+    "Some of P's energy leaves as heat."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Cell requirement",
-   "stem": "A lab mixture of enzymes and nutrients performs several metabolic reactions and releases heat, but microscopic and chemical tests show it contains no cells or cell membranes. Which requirement of living things does it most clearly fail?",
-   "correct": "It is not made of cells.",
+   "unit": "Entropy accounting",
+   "stem": "A cell pumps calcium ions into a small compartment, creating a steep gradient. The surrounding medium warms slightly. A student says the cell has locally decreased disorder, so the second law is violated. Which response is best?",
+   "correct": "Total disorder still increases because heat is released.",
    "distractors": [
-    "It cannot obtain or use energy.",
-    "It cannot carry out any energy-releasing reactions.",
-    "It cannot transform energy between different forms."
+    "Total disorder decreases because ions become more ordered.",
+    "Energy is destroyed when ions move against a gradient.",
+    "The cell created energy to move the ions uphill."
    ],
-   "why": "Living things must be made of cells; a cell-free mixture may run reactions and release heat but still fails that requirement. The other options conflict with the observed metabolic reactions and heat release.",
+   "why": "The second law applies to the cell plus surroundings; heat released during pumping raises total disorder even if ions are locally ordered. Local order does not mean energy was destroyed or created.",
+   "n": 19,
+   "options": [
+    "The cell created energy to move the ions uphill.",
+    "Total disorder still increases because heat is released.",
+    "Total disorder decreases because ions become more ordered.",
+    "Energy is destroyed when ions move against a gradient."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Energy requirement",
+   "stem": "A microscopic organism takes in nutrients, releases waste, is made of cells, and keeps its internal pH near 7.2. In a sealed chamber with no new nutrients, its stored energy falls steadily and it eventually stops moving. Which requirement best explains the failure?",
+   "correct": "Obtaining more energy than it uses",
+   "distractors": [
+    "Maintaining a stable internal chemical environment",
+    "Being composed of many living cells",
+    "Removing waste before it accumulates inside"
+   ],
+   "why": "With no new nutrient input, stored energy is consumed while the organism still uses energy, so it fails the requirement that energy input exceed output. Its pH, cell structure, and waste release are not the immediate problem.",
+   "n": 20,
+   "options": [
+    "Being composed of many living cells",
+    "Removing waste before it accumulates inside",
+    "Obtaining more energy than it uses",
+    "Maintaining a stable internal chemical environment"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Energy transformation",
+   "stem": "A leaf is sealed in a transparent chamber with carbon dioxide and water and then illuminated. Starch increases in the leaf, and the chamber warms slightly. Which statement best accounts for these observations?",
+   "correct": "Light energy becomes bond energy and heat.",
+   "distractors": [
+    "The leaf creates energy stored as starch.",
+    "Light energy is destroyed as bonds form.",
+    "Starch stores no energy because it is matter."
+   ],
+   "why": "The first law says light energy is transformed, not created; some becomes chemical bonds in starch and some dissipates as heat. Claiming light is destroyed or starch lacks energy misstates conservation.",
+   "n": 21,
+   "options": [
+    "Light energy becomes bond energy and heat.",
+    "Light energy is destroyed as bonds form.",
+    "The leaf creates energy stored as starch.",
+    "Starch stores no energy because it is matter."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Pathway energy conservation",
+   "stem": "A cell can convert nutrient N to product P in one reaction that releases 80 kJ as heat, or through six enzyme-catalyzed steps that release 8 kJ as heat each and capture the rest in carrier molecules. Which statement best explains the six-step route's advantage?",
+   "correct": "It captures more energy and releases less heat.",
+   "distractors": [
+    "It creates extra energy for the cell to store.",
+    "It destroys energy so the cell will not overheat.",
+    "It hides extra energy inside the enzymes themselves."
+   ],
+   "why": "Running reactions in sequence conserves energy and lowers the energy released to the environment as heat; one reaction wastes all 80 kJ as heat. The steps do not create or destroy energy, and enzymes do not hide it.",
+   "n": 22,
+   "options": [
+    "It hides extra energy inside the enzymes themselves.",
+    "It destroys energy so the cell will not overheat.",
+    "It creates extra energy for the cell to store.",
+    "It captures more energy and releases less heat."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Entropy and the second law",
+   "stem": "For four isolated trials, a sensor reports the change in total disorder (entropy) of each cell plus its surroundings: -4, 0, +2, +7 units. Which reported change is impossible under the second law of thermodynamics?",
+   "correct": "Total disorder falls by four units",
+   "distractors": [
+    "Total disorder stays at unchanged level",
+    "Total disorder rises by two units",
+    "Total disorder rises by seven units"
+   ],
+   "why": "The second law requires total disorder of a cell plus surroundings to increase when energy is used; a decrease would reverse entropy. The -4 reading mistakes local ordering for a violation.",
+   "n": 23,
+   "options": [
+    "Total disorder stays at unchanged level",
+    "Total disorder rises by seven units",
+    "Total disorder rises by two units",
+    "Total disorder falls by four units"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Energy coupling",
+   "stem": "Four coupled pairs are tested: an exergonic reaction releases energy, an endergonic reaction requires energy, and each row gives released/required/heat (kJ) and whether product forms: Pair 1 50/40/10 yes; Pair 2 40/50/0 yes; Pair 3 60/20/40 yes; Pair 4 30/10/20 yes. Which pair's result is impossible?",
+   "correct": "Pair 2",
+   "distractors": [
+    "Pair 1",
+    "Pair 3",
+    "Pair 4"
+   ],
+   "why": "In Pair 2 the released energy is less than the energy required, and no heat is lost, so the product cannot form. The other pairs have released energy at least equal to required energy plus heat.",
+   "n": 24,
+   "options": [
+    "Pair 1",
+    "Pair 2",
+    "Pair 3",
+    "Pair 4"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Internal pH homeostasis",
+   "stem": "Four cells sit in baths at pH 7, 5, 3, and 9. Each keeps its internal pH near 7.2, and each uses ATP for proton transport at 2, 6, 10, and 5 units per minute, respectively. Which conclusion is best supported?",
+   "correct": "Proton transport costs rise with the pH gap",
+   "distractors": [
+    "Proton transport costs fall with the pH gap",
+    "Proton transport costs stay equal at every pH",
+    "Proton transport stops whenever the pH gap widens"
+   ],
+   "why": "Cells farthest from pH 7.2 spend the most ATP on proton transport, showing that holding internal pH stable requires energy. The equal-cost option assumes stability is free.",
+   "n": 25,
+   "options": [
+    "Proton transport stops whenever the pH gap widens",
+    "Proton transport costs fall with the pH gap",
+    "Proton transport costs stay equal at every pH",
+    "Proton transport costs rise with the pH gap"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Energy input and output",
+   "stem": "Four isolated cells produce and consume ATP over one hour: Cell 1 produces 90 and uses 85; Cell 2 produces 80 and uses 80; Cell 3 produces 70 and uses 75; Cell 4 produces 100 and uses 105. Which cell is the only one with a net positive ATP balance?",
+   "correct": "Cell 1",
+   "distractors": [
+    "Cell 2",
+    "Cell 3",
+    "Cell 4"
+   ],
+   "why": "Only Cell 1 produces more ATP than it consumes; equal or negative balance cannot keep the cell running because energy input must exceed output. The exact-balance option reflects the misconception that perfect balance is healthy.",
+   "n": 26,
+   "options": [
+    "Cell 2",
+    "Cell 1",
+    "Cell 3",
+    "Cell 4"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Membrane transport",
+   "stem": "A pond cell's cytoplasm contains 120 units K+, 15 units glucose, and 4 units waste; pond water contains 5 units K+, 8 units glucose, and 20 units waste. After a drug blocks membrane transport proteins, all three internal values shift toward the pond values and the cell stops working. Which conclusion is best supported?",
+   "correct": "Membrane proteins maintain internal concentrations different from pond",
+   "distractors": [
+    "Pond water keeps all cell contents equal to itself",
+    "The drug supplies energy so transport proteins stop working",
+    "Diffusion alone explains these contents without transport proteins"
+   ],
+   "why": "Before the drug, internal K+, glucose, and waste differ sharply from pond water because membrane proteins control entry and exit; blocking them collapses the gradients. The diffusion-only option ignores selective permeability.",
+   "n": 27,
+   "options": [
+    "The drug supplies energy so transport proteins stop working",
+    "Membrane proteins maintain internal concentrations different from pond",
+    "Diffusion alone explains these contents without transport proteins",
+    "Pond water keeps all cell contents equal to itself"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Waste removal",
+   "stem": "A cell produces 8 units of waste per minute. Its membrane pumps export waste at 8 units per minute at first, but after a poison blocks ATP production, export falls to 2 units per minute while production stays at 8. After 10 minutes, what is the most direct conclusion?",
+   "correct": "Waste accumulates because export now lags behind production",
+   "distractors": [
+    "Waste export is independent of the cell's energy supply",
+    "Waste production will fall to match export rate",
+    "The cell remains stable because waste is still leaving"
+   ],
+   "why": "Waste is produced faster than it is exported, so it builds up inside; the poison shows waste removal depends on energy and membrane pumps. The still-leaving option confuses any export with sufficient export.",
+   "n": 28,
+   "options": [
+    "Waste production will fall to match export rate",
+    "Waste export is independent of the cell's energy supply",
+    "The cell remains stable because waste is still leaving",
+    "Waste accumulates because export now lags behind production"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Metabolic pathway order",
+   "stem": "Three cell-free mixtures are tested. Mixture 1 has enzyme 1 only: S falls and M rises. Mixture 2 has enzyme 2 only: S is unchanged and no P forms. Mixture 3 has both enzymes: S falls, M stays low, and P rises. Which conclusion is best supported?",
+   "correct": "Enzyme 1 makes the molecule enzyme 2 consumes",
+   "distractors": [
+    "Enzyme 2 makes the molecule enzyme 1 consumes",
+    "Enzyme 1 and enzyme 2 act on unrelated molecules",
+    "Enzyme 2 blocks enzyme 1 from making its molecule"
+   ],
+   "why": "M accumulates when only enzyme 1 is present, and P appears only when both enzymes are present, so M is the intermediate made by enzyme 1 and consumed by enzyme 2. The unrelated option treats intermediates as waste.",
    "n": 29,
    "options": [
-    "It cannot carry out any energy-releasing reactions.",
-    "It is not made of cells.",
-    "It cannot transform energy between different forms.",
-    "It cannot obtain or use energy."
+    "Enzyme 1 makes the molecule enzyme 2 consumes",
+    "Enzyme 1 and enzyme 2 act on unrelated molecules",
+    "Enzyme 2 makes the molecule enzyme 1 consumes",
+    "Enzyme 2 blocks enzyme 1 from making its molecule"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Metabolism",
+   "stem": "In one hour, a cell carries out four measured reactions: glucose breakdown releases 120 kJ, protein assembly uses 50 kJ, lipid storage uses 30 kJ, and waste export uses 10 kJ. Which statement best describes the cell's metabolism?",
+   "correct": "All four reactions together are the cell's metabolism",
+   "distractors": [
+    "Only glucose breakdown counts as the cell's metabolism",
+    "Only the reactions that use energy count as metabolism",
+    "Only reactions releasing heat count as the cell's metabolism"
+   ],
+   "why": "Metabolism is all the reactions in a living thing, including both energy-releasing breakdown and energy-requiring synthesis and transport. The only-breakdown option reflects the common misconception that metabolism means catabolism alone.",
+   "n": 30,
+   "options": [
+    "Only the reactions that use energy count as metabolism",
+    "All four reactions together are the cell's metabolism",
+    "Only glucose breakdown counts as the cell's metabolism",
+    "Only reactions releasing heat count as the cell's metabolism"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
    "unit": "Conserved pathways",
-   "stem": "Archaea, Bacteria, and Eukarya normally run glycolysis and oxidative phosphorylation in the same order. Suppose a new archaeon ran them in the reverse order. Which conclusion would this most directly weaken?",
-   "correct": "These pathways have been conserved in the same order across domains.",
+   "stem": "A comparison table shows glycolysis followed by oxidative phosphorylation, in that same order, in representative Archaea, Bacteria, and Eukarya. Which conclusion about these pathways is best supported?",
+   "correct": "They were inherited from a common ancestor",
    "distractors": [
-    "These pathways are present in all three domains of living things.",
-    "Glycolysis is an ancient pathway shared by many different living things.",
-    "Oxidative phosphorylation is an energy-yielding metabolic pathway found in all three domains."
+    "They evolved independently in the three domains",
+    "They are the most efficient pathways possible",
+    "They occur only in cells with nuclei"
    ],
-   "why": "The conservation evidence includes both the pathways' presence and their same order across domains. A reversed order would weaken the same-order claim, not the mere presence of the pathways.",
-   "n": 30,
-   "options": [
-    "These pathways have been conserved in the same order across domains.",
-    "Oxidative phosphorylation is an energy-yielding metabolic pathway found in all three domains.",
-    "Glycolysis is an ancient pathway shared by many different living things.",
-    "These pathways are present in all three domains of living things."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Energy transformation",
-   "stem": "A cell regenerates ATP using energy released from glucose. The glucose was made by a plant using sunlight. A student says the cell created the energy in ATP. Which correction is best?",
-   "correct": "The cell transformed borrowed chemical energy into ATP bonds.",
-   "distractors": [
-    "The cell created new energy because ATP stores high energy.",
-    "The plant created new energy when sunlight struck its leaves.",
-    "ATP energy was destroyed when the glucose molecules were made."
-   ],
-   "why": "The first law says living things cannot create energy; ATP's energy is transformed from glucose, whose energy came from sunlight, so it is borrowed. The misconception is that organisms create or destroy energy.",
+   "why": "Finding the same pathways in the same order across all three domains supports inheritance from a common ancestor rather than separate evolution or optimal efficiency. The nucleus option wrongly equates Eukarya-only traits with all life.",
    "n": 31,
    "options": [
-    "ATP energy was destroyed when the glucose molecules were made.",
-    "The cell transformed borrowed chemical energy into ATP bonds.",
-    "The cell created new energy because ATP stores high energy.",
-    "The plant created new energy when sunlight struck its leaves."
+    "They are the most efficient pathways possible",
+    "They were inherited from a common ancestor",
+    "They occur only in cells with nuclei",
+    "They evolved independently in the three domains"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Metabolism",
-   "stem": "On a cell's metabolic map, one branch breaks down sugar and releases energy, while another builds membrane lipids and uses energy. A student asks which branch belongs to metabolism. Which answer is correct?",
-   "correct": "Both branches, because metabolism includes all reactions in the cell.",
+   "unit": "First law of thermodynamics",
+   "stem": "A sealed flask holds glucose, buffer, and yeast. Initially glucose holds 300 kJ. After one hour, glucose holds 180 kJ, heat in the flask is 70 kJ, and new yeast material holds 50 kJ. A second flask with boiled yeast shows no changes. Which conclusion is best supported?",
+   "correct": "Live yeast transformed glucose energy into heat and stored material",
    "distractors": [
-    "Only the sugar branch, because metabolism means breaking molecules down.",
-    "Only the lipid branch, because metabolism means building cell parts.",
-    "Neither branch, because metabolism only refers to reactions occurring outside cells."
+    "Live yeast created new energy while boiled yeast destroyed energy",
+    "Boiled yeast changed glucose energy into heat and stored material",
+    "Neither flask changed energy because sealed flasks conserve all matter"
    ],
-   "why": "Metabolism is all the reactions in a living thing, both those that release energy and those that require it. The misconception is that metabolism names only breakdown, only synthesis, or only extracellular reactions.",
+   "why": "The 120 kJ lost from glucose equals 70 kJ heat plus 50 kJ stored in new material, so energy was transformed, not created; boiled yeast did nothing. The created-energy option mistakes growth for energy creation.",
    "n": 32,
    "options": [
-    "Only the lipid branch, because metabolism means building cell parts.",
-    "Neither branch, because metabolism only refers to reactions occurring outside cells.",
-    "Only the sugar branch, because metabolism means breaking molecules down.",
-    "Both branches, because metabolism includes all reactions in the cell."
+    "Live yeast transformed glucose energy into heat and stored material",
+    "Boiled yeast changed glucose energy into heat and stored material",
+    "Live yeast created new energy while boiled yeast destroyed energy",
+    "Neither flask changed energy because sealed flasks conserve all matter"
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Membrane transport",
-   "stem": "A cell has one membrane transporter that brings in a nutrient and a different transporter that exports a waste. A drug blocks only the export transporter. Which outcome is most direct?",
-   "correct": "Waste builds up inside the cell while nutrient uptake continues.",
+   "unit": "Made of cells",
+   "stem": "Four samples are tested. Sample 1 is one intact bacterium. Sample 2 is a cell-free extract that releases heat while breaking down nutrients. Sample 3 is a tissue containing many cells. Sample 4 is a salt crystal that grows in solution. Which samples satisfy the requirement that living things are made of cells?",
+   "correct": "Samples 1 and 3 only",
    "distractors": [
-    "Nutrient uptake stops because both membrane transporters must work together.",
-    "The cell creates extra energy to replace the blocked export transporter.",
-    "The membrane becomes fully permeable so waste leaves by simple diffusion."
+    "Samples 1, 2, and 3",
+    "Samples 2 and 4 only",
+    "Samples 1, 2, 3, and 4"
    ],
-   "why": "The plasma membrane controls what enters and leaves; blocking only waste export lets nutrients keep entering while waste accumulates. The distractors assume linked transporters, energy creation, or spontaneous permeability.",
+   "why": "Only the intact bacterium and the tissue are made of cells; a cell-free extract and a growing crystal do not meet that requirement even if they show activity. The all-samples option treats heat release or growth as proof of life.",
    "n": 33,
    "options": [
-    "Nutrient uptake stops because both membrane transporters must work together.",
-    "The membrane becomes fully permeable so waste leaves by simple diffusion.",
-    "The cell creates extra energy to replace the blocked export transporter.",
-    "Waste builds up inside the cell while nutrient uptake continues."
+    "Samples 1, 2, 3, and 4",
+    "Samples 1 and 3 only",
+    "Samples 1, 2, and 3",
+    "Samples 2 and 4 only"
    ],
-   "answer": "D"
+   "answer": "B"
   }
  ],
  "n_sets": 1
